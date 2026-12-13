@@ -11,23 +11,21 @@ from urllib.parse import urlsplit
 
 release = import_module("release-edition")
 from evidence import get, publication_records
-import bls_lane
 import fact_lanes
 
 HOSTS = {
     "europe": {"eur-lex.europa.eu"},
     "italy": {"www.istat.it"},
-    "markets": {"www.bls.gov", "www.ecb.europa.eu", "www.federalreserve.gov"},
+    "markets": {"www.ecb.europa.eu", "www.federalreserve.gov"},
 }
 
 
 def collect(now, fetch=get):
-    with ThreadPoolExecutor(max_workers=6) as workers:
+    with ThreadPoolExecutor(max_workers=5) as workers:
         journals = [workers.submit(publication_records, now.date(), trade, fetch)
                     for trade in (False, True)]
         desks = [workers.submit(fact_lanes.ingest, agency, now, fetch)
                  for agency in ("Fed", "ECB", "Istat")]
-        bls = workers.submit(bls_lane.ingest, now, fetch)
         records = {}
         for journal in journals:
             for key, (day, eli, title) in journal.result().items():
@@ -35,7 +33,7 @@ def collect(now, fetch=get):
                 if year is None or key in records:
                     raise ValueError("Unexpected Official Journal record")
                 records[key] = {"day": str(day), "eli": eli, "year": int(year[1])}
-        for desk in (*desks, bls):
+        for desk in desks:
             for key, record in desk.result().items():
                 if key in records:
                     raise ValueError("Conflicting source identity")
