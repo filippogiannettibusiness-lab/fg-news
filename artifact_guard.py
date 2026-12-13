@@ -26,7 +26,7 @@ def inventory(path):
     with tarfile.open(path, 'r:') as edition:
         for member in edition:
             name = member.name.removeprefix('./')
-            if (len(entries) >= 160 or not (NAME.fullmatch(name) or name in {'.nojekyll','OFL.txt','dm-sans.ttf'}) or name in entries
+            if (len(entries) >= 160 or not (NAME.fullmatch(name) or name in ['.nojekyll', 'OFL.txt', 'README.md', 'about.html', 'brief-council-digital-paperwork.html', 'brief-fed-december-rate.html', 'brief-istat-third-quarter-employment.html', 'brief-italy-conversion-bill.html', 'corrections.html', 'dm-sans.ttf', 'edition.css', 'europe.html', 'evidence-check.py', 'index.html', 'italy.html', 'market-clock.js', 'market-snapshot.json', 'markets.html', 'methods.html', 'privacy.html', 'reader.css']) or name in entries
                 or not member.isreg() or not (0 < member.size <= 1_000_000 or name == '.nojekyll' and member.size == 0)):
                 raise ValueError('Unexpected tar member')
             entries[name] = edition.extractfile(member).read()

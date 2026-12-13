@@ -15,9 +15,7 @@ import tarfile
 from evidence import COUNCIL,FED,get,publication_records,rss
 import fact_lanes
 
-BASE=set("""index.html europe.html italy.html markets.html about.html methods.html corrections.html privacy.html
-brief-fed-december-rate.html brief-council-digital-paperwork.html brief-italy-conversion-bill.html
-brief-istat-third-quarter-employment.html edition.css reader.css dm-sans.ttf OFL.txt .nojekyll""".split())
+BASE=set(""".nojekyll OFL.txt README.md about.html brief-council-digital-paperwork.html brief-fed-december-rate.html brief-istat-third-quarter-employment.html brief-italy-conversion-bill.html corrections.html dm-sans.ttf edition.css europe.html evidence-check.py index.html italy.html market-clock.js market-snapshot.json markets.html methods.html privacy.html reader.css""".split())
 VARS=('FG_AUTONOMOUS_RELEASE','FG_IMPRINT_CLEARED','FG_HOST_PRIVACY_CLEARED','FG_RIGHTS_CLEARED','FG_FREE_RUNNER_VERIFIED')
 
 def allow_release(env,event):
