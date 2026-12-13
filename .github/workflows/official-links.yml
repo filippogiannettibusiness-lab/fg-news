@@ -51,6 +51,7 @@ jobs:
           python3 curate.py . "$RUNNER_TEMP/state/catalog.json" "$RUNNER_TEMP/public" "$RUNNER_TEMP/transaction/catalog.json"
           if [[ -f "$RUNNER_TEMP/transaction/catalog.json" ]]; then
             python3 curator_guard.py . "$RUNNER_TEMP/public" "$RUNNER_TEMP/transaction/catalog.json" "$RUNNER_TEMP/artifact.tar"
+            python3 preserve_routes.py "$RUNNER_TEMP/transaction/prior.tar" "$RUNNER_TEMP/artifact.tar"
             cp "$RUNNER_TEMP/artifact.tar" "$RUNNER_TEMP/transaction/candidate.tar"
             date -u +%Y-%m-%dT%H:%M:%SZ > "$RUNNER_TEMP/transaction/released-at"
             cp "$RUNNER_TEMP/state-parent" "$RUNNER_TEMP/transaction/"
