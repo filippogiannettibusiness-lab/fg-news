@@ -1,0 +1,165 @@
+name: FG News official reading links
+on:
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: Deploy the verified index to GitHub Pages
+        type: boolean
+        default: false
+  push:
+    branches: [official-index-staging]
+    paths: ['.github/workflows/official-links.yml']
+  schedule:
+    - cron: '17 */6 * * *'
+permissions: {}
+concurrency:
+  group: fg-news-autonomous-pages
+  cancel-in-progress: false
+jobs:
+  candidate:
+    if: >-
+      github.event_name != 'schedule' ||
+      (vars.FG_OFFICIAL_LINKS_RELEASE == 'yes' &&
+       vars.FG_HOST_PRIVACY_CLEARED == 'yes' &&
+       vars.FG_RIGHTS_CLEARED == 'yes' &&
+       vars.FG_FREE_RUNNER_VERIFIED == 'yes' &&
+       vars.FG_RELEASE_STOP != 'yes')
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    permissions:
+      contents: read
+    outputs:
+      ready: ${{ steps.build.outputs.ready }}
+    env:
+      FG_OFFICIAL_LINKS_RELEASE: ${{ vars.FG_OFFICIAL_LINKS_RELEASE }}
+      FG_HOST_PRIVACY_CLEARED: ${{ vars.FG_HOST_PRIVACY_CLEARED }}
+      FG_RIGHTS_CLEARED: ${{ vars.FG_RIGHTS_CLEARED }}
+      FG_FREE_RUNNER_VERIFIED: ${{ vars.FG_FREE_RUNNER_VERIFIED }}
+      FG_RELEASE_STOP: ${{ vars.FG_RELEASE_STOP }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - name: Check prior edition and validate candidate
+        id: build
+        shell: bash
+        run: |
+          git fetch --no-tags origin refs/heads/autonomous-state
+          git rev-parse FETCH_HEAD > "$RUNNER_TEMP/state-parent"
+          git worktree add --detach "$RUNNER_TEMP/state" FETCH_HEAD
+          mkdir "$RUNNER_TEMP/transaction"
+          cp "$RUNNER_TEMP/state/edition.tar" "$RUNNER_TEMP/transaction/prior.tar"
+          python3 artifact_guard.py served "$RUNNER_TEMP/transaction/prior.tar"
+          python3 curate.py . "$RUNNER_TEMP/state/catalog.json" "$RUNNER_TEMP/public" "$RUNNER_TEMP/transaction/catalog.json"
+          if [[ -f "$RUNNER_TEMP/transaction/catalog.json" ]]; then
+            python3 curator_guard.py . "$RUNNER_TEMP/public" "$RUNNER_TEMP/transaction/catalog.json" "$RUNNER_TEMP/artifact.tar"
+            cp "$RUNNER_TEMP/artifact.tar" "$RUNNER_TEMP/transaction/candidate.tar"
+            date -u +%Y-%m-%dT%H:%M:%SZ > "$RUNNER_TEMP/transaction/released-at"
+            cp "$RUNNER_TEMP/state-parent" "$RUNNER_TEMP/transaction/"
+            mkdir "$RUNNER_TEMP/rollback"
+            cp "$RUNNER_TEMP/transaction/prior.tar" "$RUNNER_TEMP/rollback/artifact.tar"
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Upload candidate for Pages
+        if: steps.build.outputs.ready == 'true'
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: candidate-pages
+          path: ${{ runner.temp }}/artifact.tar
+          if-no-files-found: error
+          retention-days: 2
+      - name: Upload exact previous artifact for Pages
+        if: steps.build.outputs.ready == 'true'
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: rollback-pages
+          path: ${{ runner.temp }}/rollback/artifact.tar
+          if-no-files-found: error
+          retention-days: 2
+      - name: Upload public-only transaction materials
+        if: steps.build.outputs.ready == 'true'
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: edition-transaction
+          path: ${{ runner.temp }}/transaction/
+          if-no-files-found: error
+          retention-days: 2
+
+  deploy:
+    needs: candidate
+    if: >-
+      needs.candidate.outputs.ready == 'true' &&
+      github.ref == 'refs/heads/main' &&
+      (github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.publish)) &&
+      vars.FG_OFFICIAL_LINKS_RELEASE == 'yes' &&
+      vars.FG_HOST_PRIVACY_CLEARED == 'yes' &&
+      vars.FG_RIGHTS_CLEARED == 'yes' &&
+      vars.FG_FREE_RUNNER_VERIFIED == 'yes' &&
+      vars.FG_RELEASE_STOP != 'yes'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    environment: github-pages
+    permissions:
+      pages: write
+      id-token: write
+    steps:
+      - uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e
+        with:
+          artifact_name: candidate-pages
+
+  persist:
+    needs: deploy
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          name: edition-transaction
+          path: ${{ runner.temp }}/transaction
+      - name: Verify published bytes and commit state
+        shell: bash
+        run: |
+          tx="$RUNNER_TEMP/transaction"
+          python3 artifact_guard.py restored "$tx/candidate.tar"
+          git fetch --no-tags origin refs/heads/autonomous-state
+          [[ "$(git rev-parse FETCH_HEAD)" == "$(cat "$tx/state-parent")" ]]
+          git worktree add --detach "$RUNNER_TEMP/state" FETCH_HEAD
+          cp "$tx/candidate.tar" "$RUNNER_TEMP/state/edition.tar"
+          cp "$tx/catalog.json" "$tx/released-at" "$RUNNER_TEMP/state/"
+          git -C "$RUNNER_TEMP/state" add edition.tar catalog.json released-at
+          git -C "$RUNNER_TEMP/state" -c user.name=github-actions -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -m "Record verified Pages run $GITHUB_RUN_ID"
+          git -C "$RUNNER_TEMP/state" push origin HEAD:refs/heads/autonomous-state
+
+  recover:
+    needs: [candidate, deploy, persist]
+    if: >-
+      always() && needs.candidate.result == 'success' &&
+      needs.candidate.outputs.ready == 'true' &&
+      needs.deploy.result != 'skipped' && needs.persist.result != 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    permissions:
+      pages: write
+      id-token: write
+    environment: github-pages
+    steps:
+      - uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e
+        with:
+          artifact_name: rollback-pages
+
+  verify-recovery:
+    needs: recover
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          name: edition-transaction
+          path: ${{ runner.temp }}/transaction
+      - name: Check restored edition and absence of candidate-only URLs
+        run: |
+          python3 artifact_guard.py restored "$RUNNER_TEMP/transaction/prior.tar" "$RUNNER_TEMP/transaction/candidate.tar"
