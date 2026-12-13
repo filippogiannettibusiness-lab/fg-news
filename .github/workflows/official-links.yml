@@ -8,7 +8,7 @@ on:
         default: false
   push:
     branches: [official-index-staging]
-    paths: ['.github/workflows/official-links.yml']
+    paths: ['.github/workflows/official-links.yml', 'curate.py']
   schedule:
     - cron: '17 */6 * * *'
 permissions: {}
