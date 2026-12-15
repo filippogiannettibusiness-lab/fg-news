@@ -20,7 +20,7 @@
 #pause{font-size:14px;min-width:39px}
 #stocks{border-left:1px solid var(--line)}
 #stocks span{color:var(--rust);padding-left:4px}
-#stock-panel iframe{display:block;width:100%;height:78px;border:0}
+#stock-panel iframe{display:block;width:100%;height:48px;border:0}
 #stock-panel p{margin:4px 0 9px;color:var(--muted);font-size:12px}
 .loading{padding-left:16px;color:var(--muted)}
 @media(max-width:650px){

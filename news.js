@@ -68,7 +68,16 @@
     pause.hidden = false;
   }
 
-  // TradingView is optional. Its script runs only in the isolated frame.
+  // Third-party code runs on the provider's origin, never in the FG News document.
+  const ticker = {
+    symbols: [
+      ['FOREXCOM:SPXUSD', 'S&P 500'], ['FOREXCOM:NSXUSD', 'Nasdaq 100'],
+      ['TVC:DJI', 'Dow Jones'], ['NASDAQ:AAPL', 'Apple'], ['NASDAQ:MSFT', 'Microsoft'],
+      ['NASDAQ:NVDA', 'Nvidia'], ['NASDAQ:AMZN', 'Amazon'], ['NASDAQ:GOOGL', 'Alphabet']
+    ].map(([proName, title]) => ({proName, title})),
+    showSymbolLogo: true, colorTheme: 'light', isTransparent: true,
+    displayMode: 'compact', locale: 'en', width: '100%', height: 46
+  };
   const panel = $('#stock-panel');
   function stocks(open) {
     stockButton.setAttribute('aria-expanded', String(open));
@@ -78,9 +87,10 @@
     if (open) {
       const frame = el('iframe');
       frame.title = 'Stock and index quotes from TradingView';
-      frame.setAttribute('sandbox', 'allow-scripts allow-popups allow-popups-to-escape-sandbox');
+      frame.setAttribute('sandbox', 'allow-same-origin allow-scripts allow-popups allow-popups-to-escape-sandbox');
       frame.referrerPolicy = 'no-referrer';
-      frame.src = 'ticker.html';
+      frame.src = 'https://www.tradingview-widget.com/embed-widget/ticker-tape/?locale=en#' +
+        encodeURIComponent(JSON.stringify(ticker));
       $('#embed').append(frame);
     }
     try { sessionStorage.setItem('fg-stocks', open ? 'on' : 'off'); } catch {}

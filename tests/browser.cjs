@@ -38,10 +38,11 @@ const fs = require('node:fs/promises');
         await page.locator('#embed iframe').waitFor();
         try {
           const widget = page.frameLocator('#embed iframe');
-          await widget.locator('iframe').first().waitFor({timeout: 12000});
+          await widget.getByText('Apple', {exact: false}).first().waitFor({state: 'attached', timeout: 12000});
           await page.waitForTimeout(3500);
           console.log('TradingView embedded frames:', page.frames().length);
         } catch { console.warn('::warning::TradingView could not load in CI. Check the market links.'); }
+        console.log('Market frame origin', page.frames()[1]?.url().split('#')[0]);
         await page.screenshot({path: 'screens/stocks.png'});
         await page.locator('#stocks').click();
         assert.equal(await page.locator('#embed iframe').count(), 0);

@@ -16,7 +16,7 @@
 .kicker time:before{content:'·';margin:0 .55em}
 .front{display:grid;grid-template-columns:1.75fr 1fr;gap:clamp(22px,2.6vw,42px);padding:26px 0 30px}
 .focus{min-width:0}
-.focus img{display:block;width:100%;height:auto;object-fit:cover;aspect-ratio:2.55}
+.focus img{display:block;width:100%;height:auto;object-fit:cover;aspect-ratio:2.33}
 .focus .kicker{margin-top:17px}
 .focus h1{font-size:clamp(39px,3.8vw,60px);font-weight:bold;letter-spacing:-.043em;line-height:1.02;text-wrap:pretty;margin:8px 0 12px}
 .summary{font:clamp(19px,1.55vw,23px)/1.37 var(--display);color:#354e50;margin:0;text-wrap:pretty}
@@ -29,7 +29,7 @@
 .latest>h2{margin-bottom:13px;display:flex;align-items:center;gap:12px}
 .latest>h2:before{content:'';background:var(--rust);width:9px;height:9px;border-radius:50%}
 .latest .story{padding:13px 0 15px}
-.latest .story h2{font-size:clamp(21px,1.78vw,27px);line-height:1.08;letter-spacing:-.028em}
+.latest .story h2{font-size:clamp(21px,1.65vw,25px);line-height:1.08;letter-spacing:-.028em}
 .latest .story:first-child{border-top:2px solid}
 .jump{border-block:1px solid var(--ink);padding:9px 0}
 .jump span{font-size:19px}
