@@ -1,0 +1,92 @@
+name: Refresh FG News
+on:
+  schedule:
+    - cron: '37 */2 * * *'
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: Publish the data update on fg-news-data
+        type: boolean
+        default: false
+  pull_request:
+    branches: [main]
+    paths: ['refresh.py', 'tests/**', '.github/workflows/refresh.yml', 'news.js', 'index.html']
+
+permissions:
+  contents: read
+
+concurrency:
+  group: fg-refresh-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    if: github.event_name == 'pull_request' || vars.FG_RELEASE_STOP != 'yes'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    outputs:
+      parent: ${{ steps.build.outputs.parent }}
+      changed: ${{ steps.build.outputs.changed }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s tests -v -b
+      - name: Read prior public data and build the next edition
+        id: build
+        shell: bash
+        run: |
+          set -euo pipefail
+          remote=$(git ls-remote --heads origin refs/heads/fg-news-data)
+          parent=""
+          if [[ -n "$remote" ]]; then
+            git fetch --no-tags --depth=1 origin refs/heads/fg-news-data
+            parent=$(git rev-parse FETCH_HEAD)
+            test "$(git ls-tree --name-only "$parent")" = edition.json
+            git show "$parent:edition.json" > "$RUNNER_TEMP/edition.json"
+          fi
+          echo "parent=$parent" >> "$GITHUB_OUTPUT"
+          python3 refresh.py "$RUNNER_TEMP/edition.json"
+          if [[ -s "$RUNNER_TEMP/edition.json" ]] && { [[ -z "$parent" ]] || ! git show "$parent:edition.json" | cmp -s - "$RUNNER_TEMP/edition.json"; }; then
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Save the checked edition
+        if: steps.build.outputs.changed == 'true' && github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || inputs.publish)
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: public-edition
+          path: ${{ runner.temp }}/edition.json
+          retention-days: 1
+          if-no-files-found: error
+
+  publish:
+    needs: collect
+    if: >-
+      needs.collect.outputs.changed == 'true' && github.ref == 'refs/heads/main' &&
+      github.event_name != 'pull_request' && (github.event_name == 'schedule' || inputs.publish) &&
+      vars.FG_RELEASE_STOP != 'yes'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          name: public-edition
+          path: ${{ runner.temp }}/checked
+      - name: Fast-forward the data branch only
+        env:
+          PARENT: ${{ needs.collect.outputs.parent }}
+        run: |
+          set -euo pipefail
+          parents=()
+          if [[ -n "$PARENT" ]]; then
+            git fetch --no-tags --depth=1 origin refs/heads/fg-news-data
+            test "$(git rev-parse FETCH_HEAD)" = "$PARENT"
+            parents=(-p "$PARENT")
+          fi
+          blob=$(git hash-object -w "$RUNNER_TEMP/checked/edition.json")
+          tree=$(printf '100644 blob %s\tedition.json\n' "$blob" | git mktree)
+          commit=$(git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit-tree "$tree" "${parents[@]}" -m "Refresh sourced briefings and reference rates")
+          git push origin "$commit:refs/heads/fg-news-data"
