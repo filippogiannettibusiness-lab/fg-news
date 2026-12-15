@@ -7,6 +7,7 @@ from email.utils import parsedate_to_datetime
 from html.parser import HTMLParser
 from importlib import import_module
 import json
+import os
 from pathlib import Path
 import re
 import time
@@ -32,7 +33,7 @@ MAX_BYTES = 2_000_000
 def download(url):
     for attempt in range(3):
         try:
-            return evidence.get(url, XML, MAX_BYTES)
+            return evidence.get(url, XML + (", text/html" if url == FEEDS["ECB"][1] else ""), MAX_BYTES)
         except OSError as exc:
             if attempt == 2 or (isinstance(exc, HTTPError) and exc.code not in
                                 (408, 429, 500, 502, 503, 504)):
@@ -137,7 +138,7 @@ def feed_items(raw, source, now):
         except (ValueError, TypeError, IndexError, OverflowError):
             continue
     if not valid:
-        raise ValueError("No recognisable official records")
+        raise ValueError("No recognised dates/links. Fields " + ",".join(n.tag for n in entries[0])[:150])
     return recent
 
 
@@ -261,6 +262,11 @@ def build(previous, now, fetch=download, archive=None):
                 items = feed_items(raw, name, now)
                 feeds_ok += 1
                 added = 0
+                if os.environ.get("GITHUB_EVENT_NAME") == "pull_request":
+                    for item in items[:15]:
+                        # Aggregate parsing diagnostics, without retaining full feed text.
+                        start = " ".join(re.findall(r"[A-Za-z]+", item["body"])[:6])
+                        print(f"{name} sample ({len(item['body'])} chars): {start}")
                 for item in items:
                     key = item["url"].rstrip("/")
                     if key in archive or key in rows:
@@ -270,7 +276,8 @@ def build(previous, now, fetch=download, archive=None):
                 print(f"{name}: {len(items)} recent, {added} new")
             except (OSError, ValueError, ET.ParseError, LookupError, TypeError,
                     InvalidOperation, OverflowError) as exc:
-                print(f"::warning::{name} unavailable ({type(exc).__name__}), keeping prior data")
+                reason = re.sub(r"[^a-zA-Z0-9 ,./()-]", "", str(exc))[:160]
+                print(f"::warning::{name} unavailable ({type(exc).__name__} {reason}), keeping prior data")
     if not feeds_ok and fx == previous.get("fx"):
         raise RuntimeError("No usable update. The previous edition remains available.")
     seen, stories = set(), []
