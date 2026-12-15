@@ -1,0 +1,115 @@
+name: Refresh FG News
+on:
+  schedule:
+    - cron: '37 */2 * * *'
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: Publish the data update on fg-news-data
+        type: boolean
+        default: false
+  pull_request:
+    branches: [main]
+    paths: ['refresh.py', 'tests/**', '.github/workflows/refresh.yml', '*.js', '*.html', '*.css', '*.svg', 'edition.json']
+
+permissions:
+  contents: read
+
+concurrency:
+  group: fg-refresh-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    if: github.event_name == 'pull_request' || vars.FG_RELEASE_STOP != 'yes'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    outputs:
+      parent: ${{ steps.build.outputs.parent }}
+      changed: ${{ steps.build.outputs.changed }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s tests -v -b
+      - name: Read prior public data and build the next edition
+        id: build
+        shell: bash
+        run: |
+          set -euo pipefail
+          remote=$(git ls-remote --heads origin refs/heads/fg-news-data)
+          parent=""
+          if [[ -n "$remote" ]]; then
+            git fetch --no-tags --depth=1 origin refs/heads/fg-news-data
+            parent=$(git rev-parse FETCH_HEAD)
+            test "$(git ls-tree --name-only "$parent")" = edition.json
+            git show "$parent:edition.json" > "$RUNNER_TEMP/edition.json"
+          fi
+          echo "parent=$parent" >> "$GITHUB_OUTPUT"
+          python3 refresh.py "$RUNNER_TEMP/edition.json"
+          if [[ -s "$RUNNER_TEMP/edition.json" ]] && { [[ -z "$parent" ]] || ! git show "$parent:edition.json" | cmp -s - "$RUNNER_TEMP/edition.json"; }; then
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Save the checked edition
+        if: steps.build.outputs.changed == 'true'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: public-edition
+          path: ${{ runner.temp }}/edition.json
+          retention-days: 1
+          if-no-files-found: error
+
+  publish:
+    needs: collect
+    if: >-
+      needs.collect.outputs.changed == 'true' && github.ref == 'refs/heads/main' &&
+      github.event_name != 'pull_request' && (github.event_name == 'schedule' || inputs.publish) &&
+      vars.FG_RELEASE_STOP != 'yes'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: public-edition
+          path: ${{ runner.temp }}/checked
+      - name: Fast-forward the data branch only
+        env:
+          PARENT: ${{ needs.collect.outputs.parent }}
+        run: |
+          set -euo pipefail
+          parents=()
+          if [[ -n "$PARENT" ]]; then
+            git fetch --no-tags --depth=1 origin refs/heads/fg-news-data
+            test "$(git rev-parse FETCH_HEAD)" = "$PARENT"
+            parents=(-p "$PARENT")
+          fi
+          blob=$(git hash-object -w "$RUNNER_TEMP/checked/edition.json")
+          tree=$(printf '100644 blob %s\tedition.json\n' "$blob" | git mktree)
+          commit=$(git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit-tree "$tree" "${parents[@]}" -m "Refresh sourced briefings and reference rates")
+          git push origin "$commit:refs/heads/fg-news-data"
+
+  preview:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Check front page in Chrome
+        run: |
+          npm install --ignore-scripts --no-save --no-audit --no-fund --no-package-lock playwright-core@1.56.1
+          python3 -m http.server 8765 --bind 127.0.0.1 &
+          trap 'kill $!' EXIT
+          node tests/browser.cjs
+      - name: Attach desktop and mobile previews
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: front-page
+          path: screens/*.png
+          retention-days: 7
+          if-no-files-found: warn

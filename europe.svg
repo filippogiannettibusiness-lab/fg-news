@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 420">
+<title>European institutions, editorial illustration</title>
+<defs>
+ <linearGradient id="light" x2="0" y2="1"><stop stop-color="#7bb3bb"/><stop offset="1" stop-color="#f6deb3"/></linearGradient>
+ <linearGradient id="fold"><stop stop-color="#163551"/><stop offset=".23" stop-color="#225884"/><stop offset=".48" stop-color="#113758"/><stop offset=".82" stop-color="#2a6596"/><stop offset="1" stop-color="#194266"/></linearGradient>
+ <pattern id="window" width="31" height="28" patternUnits="userSpaceOnUse"><path fill="#315965" d="M0 0h31v28H0z"/><path fill="#a2c2bf" d="M0 0h27v24H0z"/><path fill="#548289" d="M1 1h23L1 21z"/></pattern>
+ <pattern id="bars" width="26" height="63" patternUnits="userSpaceOnUse"><path fill="#183c48" d="M0 0h26v63H0z"/><path fill="#75a4a7" d="M0 0h19v60H0z"/><path stroke="#d4d7ba" stroke-width="3" d="M0 0v63"/></pattern>
+ <path id="star" fill="#ffce5e" d="M0-12 2.8-3.7 11.4-3.7 4.5 1.5 7 9.7 0 4.8-7 9.7-4.5 1.5-11.4-3.7-2.8-3.7Z"/>
+ <filter id="grain"><feTurbulence baseFrequency=".54" numOctaves="3" stitchTiles="stitch"/></filter>
+</defs>
+<path fill="url(#light)" d="M0 0h980v420H0z"/>
+<circle cx="640" cy="142" r="95" fill="#ffe1a0"/>
+<path fill="#f3eed4" d="M0 80h343l-194-9-67 3L0 71zm565 35h322l-68-10-131 6-80-2zM376 196h255l-92-6-111 2z" opacity=".72"/>
+<path fill="#557679" d="M0 224h90v13h76v-22h77v35h142v-27h64v55h77v-21h118v63H0z"/>
+<path d="M0 181 302 263V420H0" fill="#1d4248"/><path d="M0 196 304 273v124L0 346" fill="url(#window)"/>
+<path fill="#153543" d="M400 263 710 158v-15l142-42 128 46v273H400z"/>
+<path transform="matrix(1 -.34 0 1 415 273)" fill="url(#bars)" d="M0 0h418v303H0z"/>
+<path transform="matrix(1 .26 0 1 838 126)" fill="url(#window)" d="M0 0h170v289H0z"/>
+<path fill="#112d3b" d="M638 420V140l206-72 136 30v28L846 92l-187 65v263z"/>
+<path fill="#f8d5a5" d="M659 152 846 85l134 32v7L846 92 659 160z"/>
+<path fill="#204554" d="M840 93 980 127V420H840z" opacity=".64"/>
+<path stroke="#173641" stroke-width="9" d="M844 84v342"/>
+<path d="M405 283 843 133l148 34" stroke="#e6d4ac" stroke-width="4" fill="none"/><path d="M405 325 843 186l148 30" stroke="#e6d4ac" stroke-width="4" fill="none"/><path d="M405 367 843 239l148 26" stroke="#e6d4ac" stroke-width="4" fill="none"/><path d="M405 409 843 292l148 22" stroke="#e6d4ac" stroke-width="4" fill="none"/><path d="M405 451 843 345l148 18" stroke="#e6d4ac" stroke-width="4" fill="none"/><path d="M405 493 843 398l148 14" stroke="#e6d4ac" stroke-width="4" fill="none"/>
+<path d="m318 314 306-66v172H318z" fill="#153841"/><path transform="matrix(1 -.2 0 1 332 323)" fill="url(#window)" d="M0 0h270v170H0z"/>
+<path fill="#14313b" d="M0 345 198 308l243 58 128-17 135 26 276-66v111H0z"/>
+<path stroke="#243842" stroke-width="8" d="M141 32 91 432"/><path stroke="#fbe1b2" stroke-width="3" d="M138 32 88 432"/><circle cx="141" cy="31" r="8" fill="#d2a15a"/>
+<path fill="url(#fold)" d="M141 48C311-14 324 146 559 50L529 273C315 367 274 210 113 273Z"/>
+<path fill="#13304a" opacity=".25" d="M167 43c107-20 142 30 221 40l-27 221C231 259 230 246 141 263z"/>
+<g transform="translate(331 170) rotate(9) skewX(2)"><use href="#star" x="81.00" y="0.00"/><use href="#star" x="70.15" y="39.00"/><use href="#star" x="40.50" y="67.55"/><use href="#star" x="0.00" y="78.00"/><use href="#star" x="-40.50" y="67.55"/><use href="#star" x="-70.15" y="39.00"/><use href="#star" x="-81.00" y="0.00"/><use href="#star" x="-70.15" y="-39.00"/><use href="#star" x="-40.50" y="-67.55"/><use href="#star" x="-0.00" y="-78.00"/><use href="#star" x="40.50" y="-67.55"/><use href="#star" x="70.15" y="-39.00"/></g>
+<path fill="#e1dfc4" d="M0 387 202 347l139 34 134-15 162 47 343-77v84H0Z"/><path fill="#325557" d="M0 408 203 367l140 37 129-19 147 35H0zm760 12 220-61v61z"/>
+<path filter="url(#grain)" d="M0 0h980v420H0z" opacity=".16" style="mix-blend-mode:overlay"/>
+</svg>
