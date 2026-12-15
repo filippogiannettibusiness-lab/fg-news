@@ -7,7 +7,6 @@ from email.utils import parsedate_to_datetime
 from html.parser import HTMLParser
 from importlib import import_module
 import json
-import os
 from pathlib import Path
 import re
 import time
@@ -101,6 +100,8 @@ def canonical(source, href):
     if not href or re.search(r'[\s\\<>"\x00-\x1f]', href):
         raise ValueError("Missing or invalid URL")
     u = urlsplit(urljoin(feed, href))
+    if source == "ECB" and u.netloc == "www.ecb.europa.eu":
+        u = u._replace(path="/" + u.path.lstrip("/"))
     if (u.scheme != "https" or u.netloc != urlsplit(feed).netloc or
             not u.path.startswith(paths) or ".." in u.path or len(href) > 1024):
         raise ValueError("Unexpected publisher or path")
@@ -138,13 +139,18 @@ def feed_items(raw, source, now):
         except (ValueError, TypeError, IndexError, OverflowError):
             continue
     if not valid:
-        raise ValueError("No recognised dates/links. Fields " + ",".join(n.tag for n in entries[0])[:150])
+        first = entries[0]
+        u = urlsplit(field(first, "link"))
+        raise ValueError(f"No valid entries. Example {u.scheme} {u.netloc} {u.path[:45]} "
+                         f"date {field(first, 'pubdate')[:40]}")
     return recent
 
 
 # Match a complete institutional action, keeping modals, negatives, quantities and
 # objects intact. Unknown constructions go into the links list without a byline.
 ACTIONS = (
+    ("has established", "established"), ("establishes", "established"),
+    ("provisionally close", "provisionally closed"),
     ("has adopted", "adopted"), ("adopts", "adopted"), ("approves", "approved"),
     ("has agreed on", "agreed on"), ("agrees on", "agreed on"),
     ("extends", "extended"), ("renews", "renewed"), ("appoints", "appointed"),
@@ -157,7 +163,7 @@ ACTIONS = (
     ("has decided to", "decided to"), ("decides to", "decided to"),
 )
 ACTOR = (r"(?:The )?(?:Council(?: of the European Union| of the EU)?(?: and (?:the )?"
-         r"(?:European )?Parliament)?|EU|European Council|Federal Reserve(?: Board)?|ECB|"
+         r"(?:European )?Parliament)?|EU(?: and [A-Z][a-z]+)?|European Council|Federal Reserve(?: Board)?|ECB|"
          r"European Central Bank|Governing Council|Istat)")
 SENSITIVE = re.compile(r"[<>!]|\b(?:allegedly|alleges?|accused|unconfirmed|historic|"
                        r"groundbreaking|unprecedented|landmark|shocking|breaking|click here|"
@@ -182,13 +188,21 @@ def summarise(item):
                       sentence, flags=re.I)
     # No implicit speaker changes, additions or speculative causal explanations.
     for original, past in ACTIONS:
-        match = re.fullmatch(rf"({ACTOR}) {original} (.+)\.", sentence, re.I)
+        verb = rf"(?:{original}|{past})"
+        match = re.fullmatch(rf"({ACTOR}) {verb} (?:today )?(.+)\.", sentence, re.I)
         if match:
             actor, obj = match.groups()
             actor = re.sub(r"^The ", "the ", actor, flags=re.I)
             if not actor.startswith("the ") and actor not in ("Istat",):
                 actor = "the " + actor
-            row["summary"] = f'According to {row["source"]}, {actor} {past} {obj}.'
+            if actor.casefold() in ("the council", "the federal reserve board", "the ecb",
+                                     "the federal reserve", "istat"):
+                speaker = {"the council": "The EU Council", "the ecb": "The ECB",
+                           "the federal reserve board": "The Federal Reserve Board",
+                           "the federal reserve": "The Federal Reserve", "istat": "Istat"}
+                row["summary"] = f"{speaker[actor.casefold()]} said it {past} {obj}."
+            else:
+                row["summary"] = f'{row["source"]} reported that {actor} {past} {obj}.'
             break
     else:
         if row["source"] != "Istat" or not re.match(r"In (?:\w+ \d{4}|the (?:first|second|third|fourth) quarter)", sentence):
@@ -196,6 +210,10 @@ def summarise(item):
         row["summary"] = "Istat reported that " + sentence[0].lower() + sentence[1:]
     if identifier(row["summary"]).endswith(identifier(title)):
         return link
+    if row["source"] == "Council of the EU":
+        # Drop a redundant desk label, retaining all qualifications in the subject.
+        row["title"] = re.sub(r"^[^:]{2,36}: (?=(?:EU|Council) )", "", title)
+        row["title"] = re.sub(r"^Council ", "EU Council ", row["title"])
     return row
 
 
@@ -262,11 +280,6 @@ def build(previous, now, fetch=download, archive=None):
                 items = feed_items(raw, name, now)
                 feeds_ok += 1
                 added = 0
-                if os.environ.get("GITHUB_EVENT_NAME") == "pull_request":
-                    for item in items[:15]:
-                        # Aggregate parsing diagnostics, without retaining full feed text.
-                        start = " ".join(re.findall(r"[A-Za-z]+", item["body"])[:6])
-                        print(f"{name} sample ({len(item['body'])} chars): {start}")
                 for item in items:
                     key = item["url"].rstrip("/")
                     if key in archive or key in rows:

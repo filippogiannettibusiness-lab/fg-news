@@ -42,7 +42,7 @@ class News(unittest.TestCase):
         self.assertEqual(row["body"], BODY)
         self.assertEqual(row["url"], URL)
         brief = r.summarise(row)
-        self.assertIn("the Council adopted", brief["summary"])
+        self.assertIn("The EU Council said it adopted", brief["summary"])
         self.assertNotIn("body", brief)
 
     def test_atom(self):
@@ -66,6 +66,14 @@ class News(unittest.TestCase):
         brief = r.summarise(row)["summary"]
         self.assertIn("proposed", brief)
         self.assertIn("25 companies", brief)
+
+    def test_real_world_tenses(self):
+        for verb in ("adopted today", "approved today", "has established"):
+            row, = r.feed_items(rss(ITEM.replace("has adopted", verb)), EU, NOW)
+            self.assertIn("said it", r.summarise(row)["summary"])
+        example = "The EU and Albania provisionally closed two chapters of accession negotiations."
+        row, = r.feed_items(rss(ITEM.replace(BODY, example)), EU, NOW)
+        self.assertIn("provisionally closed", r.summarise(row)["summary"])
 
     def test_bad_rows_do_not_kill_source(self):
         bad = "".join(ITEM.replace("2026 14:30:00 +0100", value) for value in
