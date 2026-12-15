@@ -170,6 +170,46 @@ SENSITIVE = re.compile(r"[<>!]|\b(?:allegedly|alleges?|accused|unconfirmed|histo
                        r"ignore previous|yesterday|tomorrow)\b", re.I)
 
 
+def council_brief(title, sentence):
+    """Edit recognised events using explicit roles, objects and qualifications."""
+    subject = re.fullmatch(r"The EU and ([A-Z][\w-]+) provisionally closed accession "
+                           r"negotiations on (.+)\.", sentence)
+    if subject and "provisionally" in title.lower():
+        country, topics = subject.groups()
+        chapters = re.findall(r"\(chapter (\d+)\)", topics)
+        if len(chapters) == 2:
+            subjects = re.sub(r" \(chapter \d+\)", "", topics).replace(", and ", " and ")
+            return (f"{country} and EU provisionally close two chapters in membership talks",
+                    f"The Council said negotiations on {subjects} had provisionally closed. "
+                    f"These are chapters {chapters[0]} and {chapters[1]} of {country}’s EU accession talks.")
+
+    conclusions = re.fullmatch(r"The Council (?:has )?approved (?:today )?conclusions on "
+                               r"the implementation of (the .{6,90})\.", sentence)
+    if conclusions and "reaffirms importance of" in title and conclusions[1].endswith("strategy"):
+        topic = conclusions[1]
+        return (f"EU Council approves conclusions on {topic.removeprefix('the EU ')}",
+                f"The Council reiterated its support for {topic}. Its conclusions cover how the strategy is being put into practice.")
+
+    initiative = re.fullmatch(r"The Council has established a European Union Security and Defence "
+                              r"Initiative in support of (.{2,40}) \(([^)]+)\) in (.{2,62}) to "
+                              r"strengthen their security and defence capacities, helping them build "
+                              r"their capacities to address (.{3,100})\.", sentence)
+    if initiative:
+        area, name, countries, goals = initiative.groups()
+        return (f"EU sets up security initiative in {countries}",
+                f"The Council said the programme for {area}, known as {name}, "
+                f"aims to help {countries} respond to {goals}.")
+
+    sanctions = re.fullmatch(r"The Council imposed restrictive measures on (.{5,80}) "
+                            r"responsible for (.{5,150})\.", sentence)
+    if sanctions and " and " in sanctions[1]:
+        targets, reason = sanctions.groups()
+        reason = re.sub(r"recent significant cyber-attacks carried out against", "cyberattacks on", reason)
+        return (f"EU imposes sanctions on {targets}",
+                f"The Council attributed {reason} to those targeted by the sanctions.")
+    return None
+
+
 def summarise(item):
     row = {k: v for k, v in item.items() if k != "body"}
     title, body = row["title"], item["body"]
@@ -186,6 +226,10 @@ def summarise(item):
     sentence = re.sub(r"^Today,? ", "", sentence, flags=re.I)
     sentence = re.sub(r"^(The Council|The ECB|The Federal Reserve Board) today ", r"\1 ",
                       sentence, flags=re.I)
+    if row["source"] == "Council of the EU":
+        edited = council_brief(title, sentence)
+        if edited:
+            return {**row, "title": edited[0], "summary": edited[1]}
     # No implicit speaker changes, additions or speculative causal explanations.
     for original, past in ACTIONS:
         verb = rf"(?:{original}|{past})"
@@ -202,13 +246,13 @@ def summarise(item):
                            "the federal reserve": "The Federal Reserve", "istat": "Istat"}
                 row["summary"] = f"{speaker[actor.casefold()]} said it {past} {obj}."
             else:
-                row["summary"] = f'{row["source"]} reported that {actor} {past} {obj}.'
+                row["summary"] = f'According to {row["source"]}, {actor} {past} {obj}.'
             break
     else:
         if row["source"] != "Istat" or not re.match(r"In (?:\w+ \d{4}|the (?:first|second|third|fourth) quarter)", sentence):
             return link
         row["summary"] = "Istat reported that " + sentence[0].lower() + sentence[1:]
-    if identifier(row["summary"]).endswith(identifier(title)):
+    if len(row["summary"].split()) > 36 or identifier(row["summary"]).endswith(identifier(title)):
         return link
     if row["source"] == "Council of the EU":
         # Drop a redundant desk label, retaining all qualifications in the subject.
@@ -295,7 +339,8 @@ def build(previous, now, fetch=download, archive=None):
         raise RuntimeError("No usable update. The previous edition remains available.")
     seen, stories = set(), []
     for row in sorted(rows.values(), key=lambda r: r["at"], reverse=True):
-        key = identifier(row["title"])
+        # Repeated labels (e.g. monetary policy decisions) recur on later dates.
+        key = (row["at"][:10], identifier(row["title"]), identifier(row["summary"]))
         if key in seen or len(stories) >= 100:
             continue
         seen.add(key)

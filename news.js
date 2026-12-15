@@ -71,8 +71,8 @@
   // Third-party code runs on the provider's origin, never in the FG News document.
   const ticker = {
     symbols: [
-      ['FOREXCOM:SPXUSD', 'S&P 500'], ['FOREXCOM:NSXUSD', 'Nasdaq 100'],
-      ['TVC:DJI', 'Dow Jones'], ['NASDAQ:AAPL', 'Apple'], ['NASDAQ:MSFT', 'Microsoft'],
+      ['FOREXCOM:SPXUSD', 'US 500'], ['FOREXCOM:NSXUSD', 'US Tech 100'],
+      ['FOREXCOM:US30', 'US 30'], ['NASDAQ:AAPL', 'Apple'], ['NASDAQ:MSFT', 'Microsoft'],
       ['NASDAQ:NVDA', 'Nvidia'], ['NASDAQ:AMZN', 'Amazon'], ['NASDAQ:GOOGL', 'Alphabet']
     ].map(([proName, title]) => ({proName, title})),
     showSymbolLogo: true, colorTheme: 'light', isTransparent: true,
@@ -147,7 +147,7 @@
     if (!desk || !Array.isArray(rows)) return;
     const data = rows.filter(r => safe(r) && (desk === 'All' || r.desk === desk));
     const key = JSON.stringify(data);
-    if (!data.length || key === currentStories) return;
+    if (key === currentStories || !data.length) return;
     currentStories = key;
     if (!feature) {
       $('#wire').hidden = false;
@@ -174,8 +174,9 @@
         link(lead, lead.source + ' ↗'));
     }
     const list = data.filter(row => row !== lead).map(card);
-    // Keep the entire curated edition discoverable, including the former lead.
-    const all = [...list, ...older];
+    // Mix in the dated archive by publication time and keep every original link.
+    const all = [...list, ...older].sort((a, b) =>
+      Date.parse(b.querySelector('time').dateTime) - Date.parse(a.querySelector('time').dateTime));
     $('#headlines').replaceChildren(...all.slice(0, 4));
     $('#continued').replaceChildren(...all.slice(4));
   }

@@ -83,8 +83,8 @@
 @media(max-width:560px){
   .shell{width:calc(100% - 32px)}
   .mast{padding:15px 0;gap:10px}.mast .brand{font-size:clamp(38px,11vw,52px)}
-  .mast-note{font-size:11px;line-height:1.35;max-width:127px}
-  .mast-note span{display:none}
+  .mast-note{font-size:11px;line-height:1.35;max-width:107px;text-wrap:balance}.mast-note strong{display:block;white-space:nowrap}
+  .mast-note span{display:block}
   .section-nav a{font-size:clamp(12px,3.4vw,14px);padding:11px 0}
   .story-grid{grid-template-columns:1fr}.story{padding:15px 0}
   .credit{font-size:12px}.summary{font-size:18px}.focus .kicker{margin-top:12px}

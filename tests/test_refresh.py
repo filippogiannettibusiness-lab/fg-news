@@ -75,6 +75,21 @@ class News(unittest.TestCase):
         row, = r.feed_items(rss(ITEM.replace(BODY, example)), EU, NOW)
         self.assertIn("provisionally closed", r.summarise(row)["summary"])
 
+    def test_accession_chapters_are_provisional(self):
+        title = "EU and Example provisionally close negotiations on transport and farming"
+        line = ("The EU and Example provisionally closed accession negotiations "
+                "on transport (chapter 4) and farming (chapter 5).")
+        result = r.council_brief(title, line)
+        self.assertIn("provisionally", result[0])
+        self.assertIn("chapters 4 and 5", result[1])
+        self.assertIsNone(r.council_brief(title, line.replace("provisionally", "never")))
+
+    def test_attribution_for_contested_claims(self):
+        line = "The Council imposed restrictive measures on two individuals and one entity responsible for alleged interference."
+        brief = r.council_brief("Council announcement", line)
+        self.assertIn("Council attributed", brief[1])
+        self.assertIn("two individuals and one entity", brief[0])
+
     def test_bad_rows_do_not_kill_source(self):
         bad = "".join(ITEM.replace("2026 14:30:00 +0100", value) for value in
                       ("2028 14:30:00 +0100", "2024 14:30:00 +0100", "oops", "2026 14:30:00"))

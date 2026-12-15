@@ -34,12 +34,17 @@ const fs = require('node:fs/promises');
       assert(await brief.locator('p').isVisible());
       assert.equal(page.frames().length, 1);
       if (width === 1440) {
+        await brief.locator('summary').click();
         await page.locator('#stocks').click();
         await page.locator('#embed iframe').waitFor();
         try {
           const widget = page.frameLocator('#embed iframe');
           await widget.getByText('Apple', {exact: false}).first().waitFor({state: 'attached', timeout: 12000});
-          await page.waitForTimeout(3500);
+          await page.waitForTimeout(4000);
+          const marketText = await widget.locator('body').innerText();
+          console.log('Quote labels present', ['US 500', 'US Tech 100', 'US 30', 'Apple', 'Microsoft',
+            'Nvidia', 'Amazon', 'Alphabet'].filter(name => marketText.includes(name)).length);
+          console.log('Market data received', /[0-9]+[.][0-9]+/.test(marketText));
           console.log('TradingView embedded frames:', page.frames().length);
         } catch { console.warn('::warning::TradingView could not load in CI. Check the market links.'); }
         console.log('Market frame origin', page.frames()[1]?.url().split('#')[0]);
