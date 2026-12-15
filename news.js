@@ -71,8 +71,8 @@
   // Third-party code runs on the provider's origin, never in the FG News document.
   const ticker = {
     symbols: [
-      ['FOREXCOM:SPXUSD', 'US 500'], ['FOREXCOM:NSXUSD', 'US Tech 100'],
-      ['FOREXCOM:US30', 'US 30'], ['NASDAQ:AAPL', 'Apple'], ['NASDAQ:MSFT', 'Microsoft'],
+      ['CBOEEU:BIT40P', 'Cboe Italy 40'], ['CBOEEU:BDE40P', 'Cboe Germany 40'],
+      ['CBOEEU:BFR40P', 'Cboe France 40'], ['NASDAQ:AAPL', 'Apple'], ['NASDAQ:MSFT', 'Microsoft'],
       ['NASDAQ:NVDA', 'Nvidia'], ['NASDAQ:AMZN', 'Amazon'], ['NASDAQ:GOOGL', 'Alphabet']
     ].map(([proName, title]) => ({proName, title})),
     showSymbolLogo: true, colorTheme: 'light', isTransparent: true,

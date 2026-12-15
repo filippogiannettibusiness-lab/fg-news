@@ -42,7 +42,7 @@ const fs = require('node:fs/promises');
           await widget.getByText('Apple', {exact: false}).first().waitFor({state: 'attached', timeout: 12000});
           await page.waitForTimeout(4000);
           const marketText = await widget.locator('body').innerText();
-          console.log('Quote labels present', ['US 500', 'US Tech 100', 'US 30', 'Apple', 'Microsoft',
+          console.log('Quote labels present', ['Cboe Italy 40', 'Cboe Germany 40', 'Cboe France 40', 'Apple', 'Microsoft',
             'Nvidia', 'Amazon', 'Alphabet'].filter(name => marketText.includes(name)).length);
           console.log('Market data received', /[0-9]+[.][0-9]+/.test(marketText));
           console.log('TradingView embedded frames:', page.frames().length);
