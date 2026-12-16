@@ -25,13 +25,12 @@ FEEDS = {
     "Federal Reserve": ("Markets", evidence.FED, ("/newsevents/",)),
     "ECB": ("Markets", "https://www.ecb.europa.eu/rss/press.html", ("/press/",)),
     "Istat": ("Italy", "https://www.istat.it/en/feed/", ("/en/press-release/",)),
-    "UN News": ("Global", "https://news.un.org/feed/subscribe/en/news/all/rss.xml", ("/en/story/",)),
-    "UN Press": ("Global", "https://press.un.org/en/rss.xml", ("/en/",)),
+    "UN News": ("Global", "https://news.un.org/feed/subscribe/en/news/all/rss.xml", ("/en/story/", "/feed/view/en/story/")),
     "WTO": ("Global", "https://www.wto.org/library/rss/latest_news_e.xml", ("/english/news_e/",)),
     "MIT News": ("AI", "https://news.mit.edu/topic/mitartificial-intelligence2-rss.xml", ("/20",)),
     "Google DeepMind": ("AI", "https://deepmind.google/blog/rss.xml", ("/blog/", "/discover/blog/")),
     "OpenAI": ("AI", "https://openai.com/news/rss.xml", ("/index/", "/news/", "/research/")),
-    "BIS": ("Markets", "https://www.bis.org/doclist/cbspeeches.rss", ("/review/",)),
+    "BIS": ("Markets", "https://www.bis.org/doclist/cbspeeches.rss", ("/review/", "/speeches/")),
     "US SEC": ("Markets", "https://www.sec.gov/news/pressreleases.rss", ("/newsroom/press-releases/", "/news/press-release/")),
     "Fed speeches": ("Markets", "https://www.federalreserve.gov/feeds/speeches_and_testimony.xml", ("/newsevents/",)),
     "Bank of England": ("Markets", "https://www.bankofengland.co.uk/rss/news", ("/news/", "/markets/")),
@@ -116,6 +115,8 @@ def canonical(source, href):
     if (u.scheme != "https" or u.netloc != urlsplit(feed).netloc or
             not u.path.startswith(paths) or ".." in u.path or len(href) > 1024):
         raise ValueError("Unexpected publisher or path")
+    if source == "UN News":
+        u = u._replace(path=u.path.removeprefix("/feed/view"))
     # These publishers identify releases by path, not tracking parameters.
     return urlunsplit(("https", u.netloc, u.path, "", ""))
 
@@ -142,7 +143,7 @@ def feed_items(raw, source, now):
             if not 10 <= len(title) <= 240 or re.search("[<>]", title):
                 continue
             valid += 1
-            if not timedelta(0) <= now - at <= timedelta(days=7):
+            if not timedelta(0) <= now - at <= timedelta(hours=72):
                 continue
             body = "" if source in LINK_ONLY else field(item, "description", "summary", "encoded", "content")[:3000]
             recent.append({"source": source, "desk": FEEDS[source][0], "url": url,
@@ -349,14 +350,26 @@ def build(previous, now, fetch=download, archive=None):
                 print(f"::warning::{name} unavailable ({type(exc).__name__} {reason}), keeping prior data")
     if not feeds_ok and fx == previous.get("fx"):
         raise RuntimeError("No usable update. The previous edition remains available.")
-    seen, stories = set(), []
+    seen, candidates = set(), []
     for row in sorted(rows.values(), key=lambda r: r["at"], reverse=True):
         # Repeated labels (e.g. monetary policy decisions) recur on later dates.
         key = (row["at"][:10], identifier(row["title"]), identifier(row["summary"]))
-        if key in seen or len(stories) >= 100:
+        if key in seen:
             continue
         seen.add(key)
-        stories.append(row)
+        candidates.append(row)
+    # Reserve room for quieter desks, then fill remaining slots by time.
+    keep = set()
+    for desk in {cfg[0] for cfg in FEEDS.values()}:
+        group = [r for r in candidates if r["desk"] == desk]
+        keep.update(r["url"] for r in group[:6])
+        if not any(now - timestamp(r["at"]) <= timedelta(hours=72) for r in group):
+            print(f"::warning::No recent releases for {desk} in the last 72 hours")
+    for row in candidates:
+        if len(keep) >= 100:
+            break
+        keep.add(row["url"])
+    stories = [r for r in candidates if r["url"] in keep]
     print("DESKS " + " ".join(f"{desk}={sum(s['desk'] == desk for s in stories)}"
                              for desk in sorted({cfg[0] for cfg in FEEDS.values()})))
     print(f"{len(stories)} releases, {sum(bool(r['summary']) for r in stories)} automated summaries")

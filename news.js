@@ -14,7 +14,6 @@
     ["ECB", ["www.ecb.europa.eu", "Markets"]],
     ["Istat", ["www.istat.it", "Italy"]],
     ["UN News", ["news.un.org", "Global"]],
-    ["UN Press", ["press.un.org", "Global"]],
     ["WTO", ["www.wto.org", "Global"]],
     ["MIT News", ["news.mit.edu", "AI"]],
     ["Google DeepMind", ["deepmind.google", "AI"]],
@@ -294,6 +293,47 @@
     window.addEventListener('hashchange', () => { if (['#search', '#query'].includes(location.hash)) open(); });
   }
 
+  let wireLimit = pageSize;
+  function showDesk(data) {
+    const section = $('#wire');
+    if (!section || !data.length) return;
+    section.hidden = false;
+    const grid = section.querySelector('.story-grid');
+    grid.id = 'desk-stories';
+    const controls = el('div', 'pager');
+    const status = el('span');
+    status.setAttribute('role', 'status');
+    const next = el('button', '', 'Load more');
+    const less = el('button', '', 'Show fewer');
+    for (const button of [next, less]) {
+      button.type = 'button';
+      button.setAttribute('aria-controls', grid.id);
+    }
+    const display = () => {
+      const shown = Math.min(wireLimit, data.length);
+      grid.replaceChildren(...data.slice(0, shown).map(card));
+      status.textContent = shown + ' of ' + data.length + ' stories';
+      controls.hidden = data.length <= pageSize;
+      next.hidden = shown === data.length;
+      less.hidden = shown <= pageSize;
+    };
+    next.onclick = () => {
+      const start = wireLimit;
+      wireLimit += pageSize;
+      display();
+      grid.children[start]?.querySelector('a').focus({preventScroll: true});
+    };
+    less.onclick = () => {
+      wireLimit = pageSize;
+      display();
+      next.focus();
+    };
+    controls.append(status, next, less);
+    section.querySelector('.pager')?.remove();
+    section.append(controls);
+    display();
+  }
+
   function render(rows) {
     if (!desk || !Array.isArray(rows)) return;
     const data = rows.filter(r => safe(r) && (desk === 'All' || r.desk === desk));
@@ -301,10 +341,7 @@
     if (key === currentStories || (!data.length && currentStories)) return;
     currentStories = key;
     if (!feature) {
-      if (data.length && $('#wire')) {
-        $('#wire').hidden = false;
-        $('#wire .story-grid').replaceChildren(...data.map(card));
-      }
+      showDesk(data);
       return;
     }
     if (!query) return;

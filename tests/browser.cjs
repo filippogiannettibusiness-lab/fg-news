@@ -101,6 +101,28 @@ const fs = require('node:fs/promises');
         assert.equal(await page.locator('#matches article').count(), 1);
         assert.equal(await page.locator('#matches h2').innerText(), 'Archived release 99');
       }
+      if (width === 390) {
+        for (const [desk, source, origin] of [
+          ['Global', 'UN News', 'https://news.un.org/en/story/'],
+          ['Markets', 'US SEC', 'https://www.sec.gov/newsroom/press-releases/'],
+          ['AI', 'MIT News', 'https://news.mit.edu/2026/']
+        ]) {
+          const stories = Array.from({length: 9}, (_, i) => ({
+            source, desk, url: origin + i, title: desk + ' update ' + i,
+            at: new Date(Date.now() - 60000 * (i + 1)).toISOString(), summary: ''
+          }));
+          stories.push({...stories[0], url: 'https://other.invalid/news'});
+          await page.route('https://raw.githubusercontent.com/**', r => r.fulfill({ json: {version: 1, stories} }));
+          await page.goto('http://127.0.0.1:8765/' + desk.toLowerCase() + '.html');
+          await page.locator('#wire .pager').getByText('6 of 9 stories').waitFor({timeout: 5000});
+          await page.getByText('Load more').click();
+          assert.equal(await page.locator('#wire article').count(), 9);
+          assert.equal(await page.locator('#wire h2 a').first().getAttribute('href'), origin + '0');
+          await page.getByText('Show fewer').click();
+          assert.equal(await page.locator('#wire article').count(), 6);
+          assert.equal(await page.evaluate(() => document.body.scrollWidth), width);
+        }
+      }
       assert.deepEqual(errors, []);
       await page.close();
       console.log('Front page OK at', width);
