@@ -5,7 +5,13 @@
 <script src="news.js" defer></script>
 </head>
 <body><a class="skip" href="#main">Skip to content</a><header class="shell"><div class="mast"><a class="brand" href="index.html" aria-label="FG News home">FG<span>News</span><i>.</i></a><p>Independent perspectives<br>on international affairs</p>
-  <div class="mast-note"><strong>Non-commercial</strong><span>Free to read</span></div></div><nav class="section-nav" aria-label="Main navigation"><a href="index.html" aria-current="page">Home</a><a href="global.html">Global</a><a href="europe.html">Europe</a><a href="italy.html">Italy</a><a href="markets.html">Markets</a><a href="ai.html">AI</a><a class="info" href="about.html">About</a><a href="methods.html">Methods</a><a href="corrections.html">Corrections</a><a href="privacy.html">Privacy</a></nav></header>
+  <div class="mast-note"><strong>Non-commercial</strong><span>Free to read</span></div></div><nav class="section-nav" aria-label="Main navigation"><a href="index.html" aria-current="page">Home</a><a href="global.html">Global</a><a href="europe.html">Europe</a><a href="italy.html">Italy</a><a href="markets.html">Markets</a><a href="ai.html">AI</a><a class="info" href="about.html">About</a><a href="privacy.html">Privacy</a><a class="open-search" href="#search" aria-label="Search news" aria-expanded="false" aria-controls="search" hidden><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></svg><span>Search</span></a></nav>
+  <form role="search" id="search" hidden>
+    <label for="query">Search FG News</label>
+    <input type="search" id="query" placeholder="Search news, topics or sources" maxlength="160" autocomplete="off" enterkeyhint="search">
+    <button type="button" id="close-search">Close</button>
+  </form>
+</header>
 <aside class="shell tape" aria-label="Market data">
   <div class="strip">
     <a class="rates-label" href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html">
@@ -24,6 +30,11 @@
   <noscript><a href="https://www.tradingview.com/markets/indices/">Indices on TradingView</a></noscript>
 </aside>
 <main class="shell home" id="main" tabindex="-1" data-desk="All">
+<section class="results" aria-labelledby="results-title" hidden>
+  <h1 id="results-title">Search results</h1>
+  <p id="result-count" role="status"></p>
+  <div class="story-grid" id="matches"></div>
+</section>
 <section class="front" aria-label="Top stories">
   <article class="focus" id="feature">
     <img src="europe.svg" width="980" height="420" alt="Illustration of the European flag in Brussels">
@@ -98,5 +109,10 @@
 <article class="story"><p class="kicker">Council of the EU / <time datetime="2026-12-11">2026-12-11</time></p><h2><a href="brief-council-digital-paperwork.html">EU Council adopts digital paperwork regulation</a></h2><p>EU ministers formally adopted a regulation on 11 December that changes six EU product regimes. The changes concern digital documentation and common specifications for products.</p></article>
 <article class="story"><p class="kicker">Italian Parliament / <time datetime="2026-12-11">2026-12-11</time></p><h2><a href="brief-italy-conversion-bill.html">Italian Senate schedules debate on security decree conversion bill</a></h2><p>Italy’s Chamber of Deputies approved conversion bill C.3159 on 10 December. It concerns the October decree on public security and juvenile crime.</p></article>
 <article class="story"><p class="kicker">Federal Reserve / <time datetime="2026-12-09">2026-12-09</time></p><h2><a href="brief-fed-december-rate.html">Fed raises its policy rate range to 4.00–4.25%</a></h2><p>The Federal Open Market Committee raised the target range for the federal funds rate by 25 basis points on 9 December. The new range is 4.00% to 4.25%. The committee approved the statement by a 12–0 vote.</p></article></div></section>
+<div class="pager" hidden>
+  <span id="progress" role="status"></span>
+  <button type="button" id="load-more">Load more</button>
+  <button type="button" id="show-fewer" hidden>Show fewer</button>
+</div>
 </main>
-<footer class="shell"><div><a class="footbrand" href="index.html">FG News.</a><p>Independent, non-commercial and free to read.</p></div><nav aria-label="Publication information"><a href="about.html">About</a><a href="methods.html">Methods</a><a href="corrections.html">Corrections</a><a href="privacy.html">Privacy</a></nav></footer></body></html>
+<footer class="shell"><div><a class="footbrand" href="index.html">FG News.</a><p>Independent, non-commercial and free to read.</p></div><nav aria-label="Publication information"><a href="about.html">About</a><a href="privacy.html">Privacy</a></nav></footer></body></html>
