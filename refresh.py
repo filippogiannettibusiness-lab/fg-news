@@ -1,5 +1,7 @@
 """Build the public FG News data file. This process has no publishing credentials."""
 import argparse
+import gzip
+import io
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta, timezone
 from decimal import Decimal, InvalidOperation
@@ -10,6 +12,7 @@ import json
 from pathlib import Path
 import re
 import time
+import zlib
 from urllib.error import HTTPError
 from urllib.parse import urljoin, urlsplit, urlunsplit
 import xml.etree.ElementTree as ET
@@ -25,8 +28,18 @@ FEEDS = {
     "Federal Reserve": ("Markets", evidence.FED, ("/newsevents/",)),
     "ECB": ("Markets", "https://www.ecb.europa.eu/rss/press.html", ("/press/",)),
     "Istat": ("Italy", "https://www.istat.it/en/feed/", ("/en/press-release/",)),
+    "UN News": ("Global", "https://news.un.org/feed/subscribe/en/news/all/rss.xml", ("/en/story/", "/feed/view/en/story/")),
+    "WTO": ("Global", "https://www.wto.org/library/rss/latest_news_e.xml", ("/english/news_e/",)),
+    "MIT News": ("AI", "https://news.mit.edu/topic/mitartificial-intelligence2-rss.xml", ("/20",)),
+    "Google DeepMind": ("AI", "https://deepmind.google/blog/rss.xml", ("/blog/", "/discover/blog/")),
+    "OpenAI": ("AI", "https://openai.com/news/rss.xml", ("/index/", "/news/", "/research/")),
+    "BIS": ("Markets", "https://www.bis.org/doclist/cbspeeches.rss", ("/review/", "/speeches/")),
+    "US SEC": ("Markets", "https://www.sec.gov/news/pressreleases.rss", ("/newsroom/press-releases/", "/news/press-release/")),
+    "Fed speeches": ("Markets", "https://www.federalreserve.gov/feeds/speeches_and_testimony.xml", ("/newsevents/",)),
+    "Bank of England": ("Markets", "https://www.bankofengland.co.uk/rss/news", ("/news/", "/markets/")),
 }
-MAX_BYTES = 2_000_000
+LINK_ONLY = frozenset(FEEDS) - {"Council of the EU", "Federal Reserve", "ECB", "Istat"}
+MAX_BYTES = 4_000_000
 
 
 def download(url):
@@ -41,6 +54,15 @@ def download(url):
 
 
 def document(raw):
+    if len(raw) > MAX_BYTES:
+        raise ValueError("Oversized input")
+    if raw.startswith(b"\x1f\x8b"):
+        # Some publishers send gzip despite an identity request. Bound both sizes.
+        try:
+            with gzip.GzipFile(fileobj=io.BytesIO(raw)) as stream:
+                raw = stream.read(MAX_BYTES + 1)
+        except (OSError, EOFError, zlib.error) as exc:
+            raise ValueError("Invalid gzip feed") from exc
     if len(raw) > MAX_BYTES or re.search(br"<!\s*(DOCTYPE|ENTITY)", raw.replace(b"\0", b""), re.I):
         raise ValueError("Invalid XML")
     root = ET.fromstring(raw)
@@ -105,7 +127,9 @@ def canonical(source, href):
     if (u.scheme != "https" or u.netloc != urlsplit(feed).netloc or
             not u.path.startswith(paths) or ".." in u.path or len(href) > 1024):
         raise ValueError("Unexpected publisher or path")
-    # These four publishers identify releases by path, not tracking parameters.
+    if source == "UN News":
+        u = u._replace(path=u.path.removeprefix("/feed/view"))
+    # These publishers identify releases by path, not tracking parameters.
     return urlunsplit(("https", u.netloc, u.path, "", ""))
 
 
@@ -118,7 +142,7 @@ def feed_items(raw, source, now):
     if root.tag not in ("rss", "feed", "rdf"):
         raise ValueError("Not a news feed")
     entries = [e for e in root.iter() if e.tag in ("item", "entry")]
-    if not 1 <= len(entries) <= 500:
+    if not 1 <= len(entries) <= 3500:
         raise ValueError("Unexpected number of announcements")
     valid, recent = 0, []
     for item in entries:
@@ -133,7 +157,7 @@ def feed_items(raw, source, now):
             valid += 1
             if not timedelta(0) <= now - at <= timedelta(hours=72):
                 continue
-            body = field(item, "description", "summary", "encoded", "content")[:3000]
+            body = "" if source in LINK_ONLY else field(item, "description", "summary", "encoded", "content")[:3000]
             recent.append({"source": source, "desk": FEEDS[source][0], "url": url,
                            "at": at.isoformat(), "title": title, "body": body})
         except (ValueError, TypeError, IndexError, OverflowError):
@@ -330,21 +354,36 @@ def build(previous, now, fetch=download, archive=None):
                         continue
                     rows[key] = summarise(item)
                     added += 1
-                print(f"{name}: {len(items)} recent, {added} new")
+                newest = max((i['at'] for i in items), default="none")
+                print(f"{name}: {len(items)} recent, {added} new, latest {newest}")
             except (OSError, ValueError, ET.ParseError, LookupError, TypeError,
                     InvalidOperation, OverflowError) as exc:
                 reason = re.sub(r"[^a-zA-Z0-9 ,./()-]", "", str(exc))[:160]
                 print(f"::warning::{name} unavailable ({type(exc).__name__} {reason}), keeping prior data")
     if not feeds_ok and fx == previous.get("fx"):
         raise RuntimeError("No usable update. The previous edition remains available.")
-    seen, stories = set(), []
+    seen, candidates = set(), []
     for row in sorted(rows.values(), key=lambda r: r["at"], reverse=True):
         # Repeated labels (e.g. monetary policy decisions) recur on later dates.
         key = (row["at"][:10], identifier(row["title"]), identifier(row["summary"]))
-        if key in seen or len(stories) >= 100:
+        if key in seen:
             continue
         seen.add(key)
-        stories.append(row)
+        candidates.append(row)
+    # Reserve room for quieter desks, then fill remaining slots by time.
+    keep = set()
+    for desk in {cfg[0] for cfg in FEEDS.values()}:
+        group = [r for r in candidates if r["desk"] == desk]
+        keep.update(r["url"] for r in group[:6])
+        if not any(now - timestamp(r["at"]) <= timedelta(hours=72) for r in group):
+            print(f"::warning::No recent releases for {desk} in the last 72 hours")
+    for row in candidates:
+        if len(keep) >= 100:
+            break
+        keep.add(row["url"])
+    stories = [r for r in candidates if r["url"] in keep]
+    print("DESKS " + " ".join(f"{desk}={sum(s['desk'] == desk for s in stories)}"
+                             for desk in sorted({cfg[0] for cfg in FEEDS.values()})))
     print(f"{len(stories)} releases, {sum(bool(r['summary']) for r in stories)} automated summaries")
     return {"version": 1, "fx": fx, "stories": stories}
 
