@@ -236,7 +236,7 @@
       draw();
       form.hidden = true;
       searchLink.setAttribute('aria-expanded', 'false');
-      if (location.hash === '#search') history.replaceState(null, '', location.pathname + location.search);
+      if (['#search', '#query'].includes(location.hash)) history.replaceState(null, '', location.pathname + location.search);
       searchLink.focus();
     };
     searchLink.onclick = event => {
@@ -273,8 +273,13 @@
       more.focus();
       more.scrollIntoView({block: 'center'});
     };
-    if (location.hash === '#search') open();
-    window.addEventListener('hashchange', () => { if (location.hash === '#search') open(); });
+    if (location.hash === '#search') {
+      // The browser can move focus to a fragment after deferred scripts run.
+      // Let the input own the fragment so it keeps keyboard focus.
+      history.replaceState(null, '', '#query');
+      open();
+    } else if (location.hash === '#query') open();
+    window.addEventListener('hashchange', () => { if (['#search', '#query'].includes(location.hash)) open(); });
   }
 
   function render(rows) {
