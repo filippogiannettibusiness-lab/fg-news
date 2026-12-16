@@ -8,10 +8,21 @@
     if (text) node.textContent = text;
     return node;
   };
-  const host = new Map([
-    ['Council of the EU', 'www.consilium.europa.eu'],
-    ['Federal Reserve', 'www.federalreserve.gov'],
-    ['Istat', 'www.istat.it'], ['ECB', 'www.ecb.europa.eu']
+  const publishers = new Map([
+    ["Council of the EU", ["www.consilium.europa.eu", "Europe"]],
+    ["Federal Reserve", ["www.federalreserve.gov", "Markets"]],
+    ["ECB", ["www.ecb.europa.eu", "Markets"]],
+    ["Istat", ["www.istat.it", "Italy"]],
+    ["UN News", ["news.un.org", "Global"]],
+    ["UN Press", ["press.un.org", "Global"]],
+    ["WTO", ["www.wto.org", "Global"]],
+    ["MIT News", ["news.mit.edu", "AI"]],
+    ["Google DeepMind", ["deepmind.google", "AI"]],
+    ["OpenAI", ["openai.com", "AI"]],
+    ["BIS", ["www.bis.org", "Markets"]],
+    ["US SEC", ["www.sec.gov", "Markets"]],
+    ["Fed speeches", ["www.federalreserve.gov", "Markets"]],
+    ["Bank of England", ["www.bankofengland.co.uk", "Markets"]]
   ]);
   const clock = new Intl.DateTimeFormat('en-GB', {
     day: 'numeric', month: 'short', year: 'numeric', hour: '2-digit',
@@ -102,8 +113,9 @@
   function safe(row) {
     try {
       const link = new URL(row.url);
+      const source = publishers.get(row.source);
       return link.protocol === 'https:' && !link.username && !link.password &&
-        host.get(row.source) === link.host && ['Europe', 'Markets', 'Italy'].includes(row.desk) &&
+        source && source[0] === link.host && source[1] === row.desk &&
         typeof row.summary === 'string' && typeof row.title === 'string' &&
         row.title.length > 0 && row.title.length <= 240 && row.summary.length <= 900 &&
         Date.parse(row.at) <= Date.now() + 300000;

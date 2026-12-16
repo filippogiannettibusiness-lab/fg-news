@@ -25,8 +25,19 @@ FEEDS = {
     "Federal Reserve": ("Markets", evidence.FED, ("/newsevents/",)),
     "ECB": ("Markets", "https://www.ecb.europa.eu/rss/press.html", ("/press/",)),
     "Istat": ("Italy", "https://www.istat.it/en/feed/", ("/en/press-release/",)),
+    "UN News": ("Global", "https://news.un.org/feed/subscribe/en/news/all/rss.xml", ("/en/story/",)),
+    "UN Press": ("Global", "https://press.un.org/en/rss.xml", ("/en/",)),
+    "WTO": ("Global", "https://www.wto.org/library/rss/latest_news_e.xml", ("/english/news_e/",)),
+    "MIT News": ("AI", "https://news.mit.edu/topic/mitartificial-intelligence2-rss.xml", ("/20",)),
+    "Google DeepMind": ("AI", "https://deepmind.google/blog/rss.xml", ("/blog/", "/discover/blog/")),
+    "OpenAI": ("AI", "https://openai.com/news/rss.xml", ("/index/", "/news/", "/research/")),
+    "BIS": ("Markets", "https://www.bis.org/doclist/cbspeeches.rss", ("/review/",)),
+    "US SEC": ("Markets", "https://www.sec.gov/news/pressreleases.rss", ("/newsroom/press-releases/", "/news/press-release/")),
+    "Fed speeches": ("Markets", "https://www.federalreserve.gov/feeds/speeches_and_testimony.xml", ("/newsevents/",)),
+    "Bank of England": ("Markets", "https://www.bankofengland.co.uk/rss/news", ("/news/", "/markets/")),
 }
-MAX_BYTES = 2_000_000
+LINK_ONLY = frozenset(FEEDS) - {"Council of the EU", "Federal Reserve", "ECB", "Istat"}
+MAX_BYTES = 4_000_000
 
 
 def download(url):
@@ -105,7 +116,7 @@ def canonical(source, href):
     if (u.scheme != "https" or u.netloc != urlsplit(feed).netloc or
             not u.path.startswith(paths) or ".." in u.path or len(href) > 1024):
         raise ValueError("Unexpected publisher or path")
-    # These four publishers identify releases by path, not tracking parameters.
+    # These publishers identify releases by path, not tracking parameters.
     return urlunsplit(("https", u.netloc, u.path, "", ""))
 
 
@@ -118,7 +129,7 @@ def feed_items(raw, source, now):
     if root.tag not in ("rss", "feed", "rdf"):
         raise ValueError("Not a news feed")
     entries = [e for e in root.iter() if e.tag in ("item", "entry")]
-    if not 1 <= len(entries) <= 500:
+    if not 1 <= len(entries) <= 3500:
         raise ValueError("Unexpected number of announcements")
     valid, recent = 0, []
     for item in entries:
@@ -131,9 +142,9 @@ def feed_items(raw, source, now):
             if not 10 <= len(title) <= 240 or re.search("[<>]", title):
                 continue
             valid += 1
-            if not timedelta(0) <= now - at <= timedelta(hours=72):
+            if not timedelta(0) <= now - at <= timedelta(days=7):
                 continue
-            body = field(item, "description", "summary", "encoded", "content")[:3000]
+            body = "" if source in LINK_ONLY else field(item, "description", "summary", "encoded", "content")[:3000]
             recent.append({"source": source, "desk": FEEDS[source][0], "url": url,
                            "at": at.isoformat(), "title": title, "body": body})
         except (ValueError, TypeError, IndexError, OverflowError):
@@ -330,7 +341,8 @@ def build(previous, now, fetch=download, archive=None):
                         continue
                     rows[key] = summarise(item)
                     added += 1
-                print(f"{name}: {len(items)} recent, {added} new")
+                newest = max((i['at'] for i in items), default="none")
+                print(f"{name}: {len(items)} recent, {added} new, latest {newest}")
             except (OSError, ValueError, ET.ParseError, LookupError, TypeError,
                     InvalidOperation, OverflowError) as exc:
                 reason = re.sub(r"[^a-zA-Z0-9 ,./()-]", "", str(exc))[:160]
@@ -345,6 +357,8 @@ def build(previous, now, fetch=download, archive=None):
             continue
         seen.add(key)
         stories.append(row)
+    print("DESKS " + " ".join(f"{desk}={sum(s['desk'] == desk for s in stories)}"
+                             for desk in sorted({cfg[0] for cfg in FEEDS.values()})))
     print(f"{len(stories)} releases, {sum(bool(r['summary']) for r in stories)} automated summaries")
     return {"version": 1, "fx": fx, "stories": stories}
 
