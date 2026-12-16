@@ -4,6 +4,8 @@ Independent international affairs. This repository serves the English edition on
 
 ## How updates work
 
+The front page shows a lead, four headlines and six more stories. Load more adds six at a time. Search works in the browser across the current edition and the dated archive, including stories outside the visible page.
+
 - The dated HTML editions and their anchors stay available even when scripts or a network request fail. Shared styles and artwork live in this repository.
 - The **FG News evidence check** keeps its existing read-only role. The separate **Refresh FG News** workflow checks the Council of the EU, Federal Reserve, ECB and Istat feeds every two hours at minute 37 UTC. The schedule starts on the default branch. The first release creates the public `fg-news-data` branch with just `edition.json`. Further releases are fast-forwards to that branch. No new Pages build is necessary for routine data updates.
 - The home page and relevant desks load a reviewed snapshot from this branch first, then check the [rolling edition](https://raw.githubusercontent.com/filippogiannettibusiness-lab/fg-news/fg-news-data/edition.json) on GitHub when the page becomes visible and every ten minutes. Before the first release the rolling URL may return 404. The bundled snapshot is then used. The Global and AI desks continue to use their existing dated stories.
@@ -15,7 +17,7 @@ Independent international affairs. This repository serves the English edition on
 
 Use **Actions → Refresh FG News → Run workflow** on `main`. Leave **publish** unchecked for a preview, or select it to release a checked update. Each changed build attaches its public data for one day. Pull requests also run the browser checks and attach preview images. Only the publish job on `main` has write access. It needs permission to create and update `fg-news-data`. The built-in GitHub Actions token is sufficient if repository policies allow that branch. The workflow never pushes to `main`.
 
-Set the repository Actions variable `FG_RELEASE_STOP` to `yes` to stop further automatic publication. Existing data remains visible. To correct a rolling item, edit its record in the data branch, keeping its URL, and add a dated note following the corrections policy. Update the bundled snapshot too if it contains the same item. Older revisions remain in Git.
+Set the repository Actions variable `FG_RELEASE_STOP` to `yes` to stop further automatic publication. Existing data remains visible. To correct a rolling item, edit its record in the data branch, keeping its URL, and add a dated note to the brief explaining the change and linking to the supporting source. Update the bundled snapshot too if it contains the same item. Older revisions remain in Git.
 
 ## Local checks
 

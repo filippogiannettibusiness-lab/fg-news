@@ -142,27 +142,165 @@
   const desk = $('#main').dataset.desk;
   const feature = $('#feature');
   const initial = feature && feature.cloneNode(true);
-  const saved = feature && [...$('#headlines').children, ...$('#continued').children];
+  const saved = feature && [...document.querySelectorAll('.home .story')];
+  const pageSize = 6;
+  const searchLink = $('.open-search');
+  const query = $('#query');
+  const more = $('#load-more');
+  const fewer = $('#show-fewer');
+  const archiveText = new Map();
+  let articles = [], searchItems = [], homeLimit = pageSize, searchLimit = pageSize;
+  let indexing;
+
+  function asCard(hero) {
+    const item = el('article', 'story');
+    const heading = el('h2');
+    heading.append(hero.querySelector('h1 a').cloneNode(true));
+    item.append(hero.querySelector('.kicker').cloneNode(true), heading);
+    return item;
+  }
+
+  function byDate(a, b) {
+    return Date.parse(b.querySelector('time').dateTime) - Date.parse(a.querySelector('time').dateTime);
+  }
+
+  function normalise(text) {
+    return text.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase()
+      .replace(/['’]/g, '').replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+  }
+
+  // Fetch each local edition once, only when someone uses search. Headlines
+  // and current briefs remain searchable even if an archive page is offline.
+  async function indexArchive() {
+    const pages = new Map();
+    for (const story of [initial, ...saved]) {
+      const url = new URL(story.querySelector('a').href);
+      if (url.origin !== location.origin) continue;
+      const anchor = url.hash.slice(1);
+      url.hash = '';
+      if (!pages.has(url.href)) pages.set(url.href, []);
+      pages.get(url.href).push(anchor);
+    }
+    await Promise.allSettled([...pages].map(async ([url, anchors]) => {
+      const response = await fetch(url, {signal: AbortSignal.timeout(7000)});
+      if (!response.ok) return;
+      const doc = new DOMParser().parseFromString(await response.text(), 'text/html');
+      for (const anchor of anchors) {
+        const node = anchor ? doc.getElementById(anchor) : doc.querySelector('main');
+        if (node) archiveText.set(url + (anchor ? '#' + anchor : ''), normalise(node.textContent));
+      }
+    }));
+    if (query.value.trim()) draw();
+  }
+
+  function draw() {
+    const term = query.value.trim();
+    const searching = Boolean(term);
+    const words = normalise(term).split(' ');
+    let items = articles.slice(4);
+    if (searching) {
+      items = searchItems.filter(({node, text}) => {
+        const corpus = text + ' ' + (archiveText.get(node.querySelector('a').href) || '');
+        return words[0] && words.every(word => corpus.includes(word));
+      }).map(item => item.node);
+      $('#result-count').textContent = items.length
+        ? items.length + (items.length === 1 ? ' result' : ' results') + ' for “' + term + '”'
+        : 'No results for “' + term + '”. Try another keyword or source.';
+    }
+    if (!searching) $('#matches').replaceChildren();
+    $('.front').hidden = searching;
+    $('#more').hidden = searching;
+    $('.results').hidden = !searching;
+    const target = searching ? $('#matches') : $('#continued');
+    const limit = searching ? searchLimit : homeLimit;
+    const visible = Math.min(limit, items.length);
+    target.replaceChildren(...items.slice(0, visible));
+    $('.pager').hidden = items.length <= pageSize;
+    more.hidden = visible === items.length;
+    fewer.hidden = visible <= pageSize;
+    for (const button of [more, fewer]) button.setAttribute('aria-controls', target.id);
+    const offset = searching ? 0 : 5;
+    $('#progress').textContent = (visible + offset) + ' of ' + (items.length + offset) + ' stories';
+  }
+
+  function enableReader() {
+    const form = $('#search');
+    const open = () => {
+      form.hidden = false;
+      searchLink.setAttribute('aria-expanded', 'true');
+      query.focus();
+    };
+    const close = () => {
+      query.value = '';
+      searchLimit = pageSize;
+      draw();
+      form.hidden = true;
+      searchLink.setAttribute('aria-expanded', 'false');
+      if (['#search', '#query'].includes(location.hash)) history.replaceState(null, '', location.pathname + location.search);
+      searchLink.focus();
+    };
+    searchLink.onclick = event => {
+      event.preventDefault();
+      if (form.hidden) open();
+      else close();
+    };
+    $('#close-search').onclick = close;
+    form.onsubmit = event => {
+      event.preventDefault();
+      if (query.value.trim()) $('#matches a')?.focus();
+    };
+    form.onkeydown = event => {
+      if (event.key === 'Escape') { event.preventDefault(); close(); }
+    };
+    query.oninput = () => {
+      searchLimit = pageSize;
+      if (query.value.trim()) indexing ??= indexArchive();
+      draw();
+    };
+    more.onclick = () => {
+      const searching = Boolean(query.value.trim());
+      const target = searching ? $('#matches') : $('#continued');
+      const firstNew = target.childElementCount;
+      if (searching) searchLimit += pageSize;
+      else homeLimit += pageSize;
+      draw();
+      target.children[firstNew]?.querySelector('a').focus({preventScroll: true});
+    };
+    fewer.onclick = () => {
+      if (query.value.trim()) searchLimit = pageSize;
+      else homeLimit = pageSize;
+      draw();
+      more.focus();
+      more.scrollIntoView({block: 'center'});
+    };
+    if (location.hash === '#search') {
+      // The browser can move focus to a fragment after deferred scripts run.
+      // Let the input own the fragment so it keeps keyboard focus.
+      history.replaceState(null, '', '#query');
+      open();
+    } else if (location.hash === '#query') open();
+    window.addEventListener('hashchange', () => { if (['#search', '#query'].includes(location.hash)) open(); });
+  }
+
   function render(rows) {
     if (!desk || !Array.isArray(rows)) return;
     const data = rows.filter(r => safe(r) && (desk === 'All' || r.desk === desk));
     const key = JSON.stringify(data);
-    if (key === currentStories || !data.length) return;
+    if (key === currentStories || (!data.length && currentStories)) return;
     currentStories = key;
     if (!feature) {
-      $('#wire').hidden = false;
-      $('#wire .story-grid').replaceChildren(...data.map(card));
+      if (data.length && $('#wire')) {
+        $('#wire').hidden = false;
+        $('#wire .story-grid').replaceChildren(...data.map(card));
+      }
       return;
     }
+    if (!query) return;
     const lead = data.find(r => r.summary && Date.parse(r.at) > Date.parse(initial.querySelector('time').dateTime));
     const older = saved.slice();
     feature.replaceChildren(...initial.cloneNode(true).children);
     if (lead) {
-      const prev = el('article', 'story');
-      const title = el('h2');
-      title.append(initial.querySelector('h1 a').cloneNode(true));
-      prev.append(initial.querySelector('.kicker').cloneNode(true), title);
-      older.unshift(prev);
+      older.unshift(asCard(initial));
       if (lead.desk !== 'Europe') {
         feature.querySelector('img').src = 'world.svg';
         feature.querySelector('img').alt = 'Illustration of the globe';
@@ -174,11 +312,21 @@
         link(lead, lead.source + ' ↗'));
     }
     const list = data.filter(row => row !== lead).map(card);
-    // Mix in the dated archive by publication time and keep every original link.
-    const all = [...list, ...older].sort((a, b) =>
-      Date.parse(b.querySelector('time').dateTime) - Date.parse(a.querySelector('time').dateTime));
-    $('#headlines').replaceChildren(...all.slice(0, 4));
-    $('#continued').replaceChildren(...all.slice(4));
+    articles = [...list, ...older].sort(byDate);
+    const leadCard = lead ? card(lead) : asCard(initial);
+    searchItems = [leadCard, ...articles].sort(byDate).map(story => ({
+      node: story.cloneNode(true),
+      text: normalise(story.textContent + ' ' + (story === leadCard ? feature.querySelector('.summary').textContent : ''))
+    }));
+    $('#headlines').replaceChildren(...articles.slice(0, 4));
+    draw();
+  }
+
+  if (searchLink) searchLink.hidden = false;
+  if (feature && query) {
+    document.querySelectorAll('.home .desk:not(#more)').forEach(section => section.remove());
+    render([]);
+    enableReader();
   }
 
   async function load(url) {

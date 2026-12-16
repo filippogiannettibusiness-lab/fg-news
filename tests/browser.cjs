@@ -15,7 +15,7 @@ const fs = require('node:fs/promises');
       await page.route('https://raw.githubusercontent.com/**', r => r.abort());
       await page.goto('http://127.0.0.1:8765/index.html');
       await page.locator('.quotes').first().waitFor({timeout: 5000});
-      assert.equal(await page.locator('h1').count(), 1);
+      assert.equal(await page.locator('h1:visible').count(), 1);
       assert.equal(await page.locator('#headlines article').count(), 4);
       assert.equal(await page.locator('.quotes').first().locator('.quote').count(), data.fx.quotes.length);
       assert.equal(await page.evaluate(() => document.body.scrollWidth), width);
@@ -51,6 +51,55 @@ const fs = require('node:fs/promises');
         await page.screenshot({path: 'screens/stocks.png'});
         await page.locator('#stocks').click();
         assert.equal(await page.locator('#embed iframe').count(), 0);
+      }
+      assert.equal(await page.locator('a[href="methods.html"],a[href="corrections.html"]').count(), 0);
+      assert.equal(await page.locator('#continued article').count(), 6);
+      await page.locator('#load-more').click();
+      assert.equal(await page.locator('#continued article').count(), 12);
+      await page.locator('.open-search').click();
+      await page.locator('#query').fill('baric');
+      assert(await page.locator('#matches a[href$="#serbia-baric"]').isVisible());
+      assert(await page.locator('.front').isHidden());
+      assert.equal(await page.locator('h1:visible').count(), 1);
+      assert.equal(await page.locator('h1:visible').innerText(), 'Search results');
+      await page.locator('#query').fill('Radio Moldova');
+      await page.locator('#matches a[href$="#europe-transnistria"]').waitFor({timeout: 5000});
+      await page.locator('#query').fill('Europe');
+      assert.equal(await page.locator('#matches article').count(), 6);
+      if (width === 390 || width === 1440) await page.screenshot({path: 'screens/search-' + width + '.png'});
+      await page.locator('#load-more').click();
+      assert.equal(await page.locator('#matches article').count(), 12);
+      await page.locator('#query').fill('fgnews-no-matches-2026');
+      assert.match(await page.locator('#result-count').innerText(), /No results/);
+      assert(await page.locator('.pager').isHidden());
+      assert.equal(await page.evaluate(() => document.body.scrollWidth), width);
+      await page.locator('#query').press('Escape');
+      assert.equal(await page.locator('#continued article').count(), 12);
+      await page.locator('#show-fewer').click();
+      assert.equal(await page.locator('#continued article').count(), 6);
+      for (let i = 0; i < 10 && await page.locator('#load-more').isVisible(); i++) {
+        await page.locator('#load-more').click();
+      }
+      const links = await page.locator('main article h1 a,main article h2 a').evaluateAll(nodes => nodes.map(a => a.href));
+      assert.equal(links.length, new Set(links).size);
+      assert.equal(links.length, 27 + data.stories.length);
+      assert(await page.locator('#load-more').isHidden());
+      await page.goto('http://127.0.0.1:8765/italy.html');
+      await page.locator('.open-search').click();
+      await page.locator('#query').waitFor({timeout: 5000});
+      assert(await page.locator('#query').evaluate(node => document.activeElement === node));
+      if (width === 390) {
+        const sample = data.stories[0];
+        const stories = Array.from({length: 100}, (_, i) => ({
+          ...sample, url: sample.url + '?story=' + i, title: 'Archived release ' + i,
+          at: new Date(Date.now() - 60000 * (i + 1)).toISOString()
+        }));
+        await page.route('https://raw.githubusercontent.com/**', r => r.fulfill({ json: {version: 1, stories} }));
+        await page.reload();
+        await page.locator('#progress').filter({hasText: '11 of 127'}).waitFor({timeout: 5000});
+        await page.locator('#query').fill('Archived release 99');
+        assert.equal(await page.locator('#matches article').count(), 1);
+        assert.equal(await page.locator('#matches h2').innerText(), 'Archived release 99');
       }
       assert.deepEqual(errors, []);
       await page.close();
