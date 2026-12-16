@@ -70,6 +70,8 @@ jobs:
       vars.FG_RELEASE_STOP != 'yes'
     runs-on: ubuntu-24.04
     timeout-minutes: 3
+    outputs:
+      revision: ${{ steps.release.outputs.revision }}
     permissions:
       contents: write
     steps:
@@ -79,6 +81,7 @@ jobs:
           name: public-edition
           path: ${{ runner.temp }}/checked
       - name: Fast-forward the data branch only
+        id: release
         env:
           PARENT: ${{ needs.collect.outputs.parent }}
         run: |
@@ -93,6 +96,22 @@ jobs:
           tree=$(printf '100644 blob %s\tedition.json\n' "$blob" | git mktree)
           commit=$(git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit-tree "$tree" "${parents[@]}" -m "Refresh sourced briefings and reference rates")
           git push origin "$commit:refs/heads/fg-news-data"
+          echo "revision=$commit" >> "$GITHUB_OUTPUT"
+
+  social:
+    needs: publish
+    if: >-
+      needs.publish.result == 'success' && needs.publish.outputs.revision != '' &&
+      (vars.FG_SOCIAL_MODE == 'draft' || vars.FG_SOCIAL_MODE == 'review' || vars.FG_SOCIAL_MODE == 'live')
+    permissions:
+      contents: write
+    uses: ./.github/workflows/social.yml
+    with:
+      revision: ${{ needs.publish.outputs.revision }}
+    secrets:
+      OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+      IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+      LI_ACCESS_TOKEN: ${{ secrets.LI_ACCESS_TOKEN }}
 
   preview:
     if: github.event_name == 'pull_request'

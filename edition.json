@@ -1,53 +1,405 @@
 {
   "version": 1,
   "fx": {
-    "day": "2026-12-15",
-    "previous": "2026-12-14",
-    "checked": "2026-12-15T16:00:29.149527+00:00",
+    "day": "2026-12-16",
+    "previous": "2026-12-15",
+    "checked": "2026-12-16T15:19:50.716355+00:00",
     "quotes": [
       {
         "code": "USD",
-        "rate": "1.0733",
-        "pct": "-0.20"
+        "rate": "1.0704",
+        "pct": "-0.27"
       },
       {
         "code": "GBP",
-        "rate": "0.83685",
-        "pct": "+0.18"
+        "rate": "0.83885",
+        "pct": "+0.24"
       },
       {
         "code": "JPY",
-        "rate": "173.92",
-        "pct": "-0.09"
+        "rate": "173.42",
+        "pct": "-0.29"
       },
       {
         "code": "CHF",
-        "rate": "0.9321",
-        "pct": "+0.16"
+        "rate": "0.9326",
+        "pct": "+0.05"
       },
       {
         "code": "CAD",
-        "rate": "1.549",
-        "pct": "-0.11"
+        "rate": "1.5461",
+        "pct": "-0.19"
       },
       {
         "code": "AUD",
-        "rate": "1.6661",
-        "pct": "+0.47"
+        "rate": "1.6723",
+        "pct": "+0.37"
       },
       {
         "code": "CNY",
-        "rate": "7.1896",
-        "pct": "-0.10"
+        "rate": "7.1843",
+        "pct": "-0.07"
       },
       {
         "code": "SEK",
-        "rate": "11.3465",
-        "pct": "+0.49"
+        "rate": "11.3685",
+        "pct": "+0.19"
       }
     ]
   },
   "stories": [
+    {
+      "source": "Council of the EU",
+      "desk": "Europe",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/16/european-council-conclusions-16-december-2026/",
+      "at": "2026-12-16T22:22:00+00:00",
+      "title": "European Council conclusions, 16 December 2026",
+      "summary": ""
+    },
+    {
+      "source": "Council of the EU",
+      "desk": "Europe",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/16/pablo-hernandez-de-cos-appointed-president-of-the-european-central-bank/",
+      "at": "2026-12-16T21:45:00+00:00",
+      "title": "Pablo Hernández de Cos appointed President of the European Central Bank",
+      "summary": "According to Council of the EU, the European Council appointed Pablo Hernández de Cos as the next President of the ECB."
+    },
+    {
+      "source": "Council of the EU",
+      "desk": "Europe",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/16/eu-priorities-for-2027-competitiveness-resilience-and-affordability/",
+      "at": "2026-12-16T21:30:00+00:00",
+      "title": "EU priorities for 2027: competitiveness, resilience and affordability",
+      "summary": ""
+    },
+    {
+      "source": "Council of the EU",
+      "desk": "Europe",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/16/joint-press-release-following-the-eu-india-leaders-meeting/",
+      "at": "2026-12-16T20:05:00+00:00",
+      "title": "Joint press release following the EU-India Leaders' meeting",
+      "summary": ""
+    },
+    {
+      "source": "Google DeepMind",
+      "desk": "AI",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "at": "2026-12-16T20:03:38+00:00",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "summary": ""
+    },
+    {
+      "source": "Google DeepMind",
+      "desk": "AI",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "at": "2026-12-16T16:00:35+00:00",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "summary": ""
+    },
+    {
+      "source": "Council of the EU",
+      "desk": "Europe",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/16/press-remarks-by-president-antonio-costa-ahead-of-the-eu-india-leaders-meeting/",
+      "at": "2026-12-16T15:35:00+00:00",
+      "title": "Press remarks by President António Costa ahead of the EU-India Leaders’ meeting",
+      "summary": ""
+    },
+    {
+      "source": "US SEC",
+      "desk": "Markets",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested",
+      "at": "2026-12-16T14:30:24+00:00",
+      "title": "SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election",
+      "summary": ""
+    },
+    {
+      "source": "Bank of England",
+      "desk": "Markets",
+      "url": "https://www.bankofengland.co.uk/news/2026/december/index-linked-treasury-stock-dec-2026",
+      "at": "2026-12-16T14:30:00+00:00",
+      "title": "Index-linked Treasury Stock",
+      "summary": ""
+    },
+    {
+      "source": "Fed speeches",
+      "desk": "Markets",
+      "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm",
+      "at": "2026-12-16T14:00:00+00:00",
+      "title": "Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy",
+      "summary": ""
+    },
+    {
+      "source": "Council of the EU",
+      "desk": "Europe",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/16/eusm-lebanon-council-appoints-the-heads-of-civilian-and-military-pillars-of-newly-established-eu-support-mission/",
+      "at": "2026-12-16T12:03:00+00:00",
+      "title": "EUSM Lebanon: Council appoints the Heads of civilian and military pillars of newly established EU support mission",
+      "summary": ""
+    },
+    {
+      "source": "UN News",
+      "desk": "Global",
+      "url": "https://news.un.org/en/story/2026/12/1169018",
+      "at": "2026-12-16T12:00:00+00:00",
+      "title": "Haiti: Over 30,000 displaced in two weeks as violence grips the capital",
+      "summary": ""
+    },
+    {
+      "source": "UN News",
+      "desk": "Global",
+      "url": "https://news.un.org/en/story/2026/12/1169017",
+      "at": "2026-12-16T12:00:00+00:00",
+      "title": "Two Nepalese peacekeepers killed after Israeli military strikes UN position in the Golan",
+      "summary": ""
+    },
+    {
+      "source": "UN News",
+      "desk": "Global",
+      "url": "https://news.un.org/en/story/2026/12/1169016",
+      "at": "2026-12-16T12:00:00+00:00",
+      "title": "UN rights chief urges enforceable global rules as AI agents risk ‘covering their tracks’",
+      "summary": ""
+    },
+    {
+      "source": "UN News",
+      "desk": "Global",
+      "url": "https://news.un.org/en/story/2026/12/1169015",
+      "at": "2026-12-16T12:00:00+00:00",
+      "title": "From AI to global conflicts, Guterres reflects on a ‘decade of extremes’",
+      "summary": ""
+    },
+    {
+      "source": "UN News",
+      "desk": "Global",
+      "url": "https://news.un.org/en/story/2026/12/1169013",
+      "at": "2026-12-16T12:00:00+00:00",
+      "title": "Security Council LIVE: How do we make peace last?",
+      "summary": ""
+    },
+    {
+      "source": "UN News",
+      "desk": "Global",
+      "url": "https://news.un.org/en/story/2026/12/1169012",
+      "at": "2026-12-16T12:00:00+00:00",
+      "title": "Ukraine: War and cold forced nearly 4 million to flee",
+      "summary": ""
+    },
+    {
+      "source": "UN News",
+      "desk": "Global",
+      "url": "https://news.un.org/en/story/2026/12/1169011",
+      "at": "2026-12-16T12:00:00+00:00",
+      "title": "Bhutan certified malaria-free by WHO",
+      "summary": ""
+    },
+    {
+      "source": "Council of the EU",
+      "desk": "Europe",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/16/council-and-parliament-agree-on-updated-rules-for-weights-and-dimensions-of-heavy-duty-vehicles/",
+      "at": "2026-12-16T11:25:00+00:00",
+      "title": "Council and Parliament agree on updated rules for weights and dimensions of heavy-duty vehicles",
+      "summary": ""
+    },
+    {
+      "source": "Council of the EU",
+      "desk": "Europe",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/16/fair-labour-mobility-council-agrees-position-on-strengthening-the-european-labour-authority/",
+      "at": "2026-12-16T11:02:00+00:00",
+      "title": "Fair labour mobility: Council agrees position on strengthening the European Labour Authority",
+      "summary": ""
+    },
+    {
+      "source": "Istat",
+      "desk": "Italy",
+      "url": "https://www.istat.it/en/press-release/foreign-trade-and-industrial-import-prices-october-2025-2/",
+      "at": "2026-12-16T10:30:56+00:00",
+      "title": "Foreign trade and industrial import prices – October 2025",
+      "summary": ""
+    },
+    {
+      "source": "Bank of England",
+      "desk": "Markets",
+      "url": "https://www.bankofengland.co.uk/news/2026/december/statement-announcing-governors-interview",
+      "at": "2026-12-16T10:00:00+00:00",
+      "title": "Announcement of the publication of the Governor's interview transcript",
+      "summary": ""
+    },
+    {
+      "source": "Istat",
+      "desk": "Italy",
+      "url": "https://www.istat.it/en/press-release/consumer-prices-november-2026/",
+      "at": "2026-12-16T09:00:10+00:00",
+      "title": "Consumer prices – November 2026",
+      "summary": ""
+    },
+    {
+      "source": "Council of the EU",
+      "desk": "Europe",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/16/fishing-opportunities-for-2027-in-eu-and-non-eu-waters-council-reaches-agreement/",
+      "at": "2026-12-16T02:07:00+00:00",
+      "title": "Fishing opportunities for 2027 in EU and non-EU waters: Council reaches agreement",
+      "summary": ""
+    },
+    {
+      "source": "BIS",
+      "desk": "Markets",
+      "url": "https://www.bis.org/speeches/20261216-strengthening-investor-confidence-foreign-exchange-reform-and-papua-new-guineas-response-fatf-grey-listing",
+      "at": "2026-12-16T00:00:00+00:00",
+      "title": "Strengthening investor confidence - foreign exchange reform and Papua New Guinea’s Response to FATF grey-listing",
+      "summary": ""
+    },
+    {
+      "source": "BIS",
+      "desk": "Markets",
+      "url": "https://www.bis.org/speeches/20261216-2026-financial-stability-review-launch",
+      "at": "2026-12-16T00:00:00+00:00",
+      "title": "2026 Financial Stability Review Launch",
+      "summary": ""
+    },
+    {
+      "source": "BIS",
+      "desk": "Markets",
+      "url": "https://www.bis.org/speeches/20261216-managing-australias-official-reserve-assets",
+      "at": "2026-12-16T00:00:00+00:00",
+      "title": "Managing Australia’s Official Reserve Assets",
+      "summary": ""
+    },
+    {
+      "source": "BIS",
+      "desk": "Markets",
+      "url": "https://www.bis.org/speeches/20261216-supervision-and-regulation",
+      "at": "2026-12-16T00:00:00+00:00",
+      "title": "Supervision and regulation",
+      "summary": ""
+    },
+    {
+      "source": "Council of the EU",
+      "desk": "Europe",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/15/g20-summit-doral-declaration-miami-united-states-14-15-december-2026/",
+      "at": "2026-12-15T21:22:00+00:00",
+      "title": "G20 summit - Doral Declaration - Miami, United States, 14-15 December 2026",
+      "summary": ""
+    },
+    {
+      "source": "Council of the EU",
+      "desk": "Europe",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/15/remarks-by-president-antonio-costa-at-g20-session-ii-energy-abundance/",
+      "at": "2026-12-15T18:23:00+00:00",
+      "title": "Remarks by President António Costa at G20 Session II: \"Energy Abundance\"",
+      "summary": ""
+    },
+    {
+      "source": "Google DeepMind",
+      "desk": "AI",
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "at": "2026-12-15T18:01:30+00:00",
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "summary": ""
+    },
+    {
+      "source": "US SEC",
+      "desk": "Markets",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-133-sec-hosts-examinations-summit-cftc-finra-nfa",
+      "at": "2026-12-15T18:00:14+00:00",
+      "title": "SEC Hosts Examinations Summit With CFTC, FINRA and NFA",
+      "summary": ""
+    },
+    {
+      "source": "OpenAI",
+      "desk": "AI",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "at": "2026-12-15T18:00:00+00:00",
+      "title": "Dynamic Weird Machine Programming",
+      "summary": ""
+    },
+    {
+      "source": "OpenAI",
+      "desk": "AI",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "at": "2026-12-15T18:00:00+00:00",
+      "title": "The judgement bubble",
+      "summary": ""
+    },
+    {
+      "source": "Google DeepMind",
+      "desk": "AI",
+      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "at": "2026-12-15T17:53:30+00:00",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "summary": ""
+    },
+    {
+      "source": "Council of the EU",
+      "desk": "Europe",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/15/media-advisory-eu-india-leaders-meeting-and-european-council-meeting-of-16-december-2026/",
+      "at": "2026-12-15T17:40:00+00:00",
+      "title": "Media advisory - EU-India Leaders' meeting and European Council meeting of 16 December 2026",
+      "summary": ""
+    },
+    {
+      "source": "UN News",
+      "desk": "Global",
+      "url": "https://news.un.org/en/story/2026/12/1169009",
+      "at": "2026-12-15T12:00:00+00:00",
+      "title": "Be ‘clear-eyed’ about AI risks, embrace opportunities: General Assembly President",
+      "summary": ""
+    },
+    {
+      "source": "UN News",
+      "desk": "Global",
+      "url": "https://news.un.org/en/story/2026/12/1169010",
+      "at": "2026-12-15T12:00:00+00:00",
+      "title": "Cuba facing its ‘most difficult year’ in decades",
+      "summary": ""
+    },
+    {
+      "source": "UN News",
+      "desk": "Global",
+      "url": "https://news.un.org/en/story/2026/12/1169008",
+      "at": "2026-12-15T12:00:00+00:00",
+      "title": "Security Council LIVE: Young peacebuilders need a seat at the table, funding and protection",
+      "summary": ""
+    },
+    {
+      "source": "UN News",
+      "desk": "Global",
+      "url": "https://news.un.org/en/story/2026/12/1169007",
+      "at": "2026-12-15T12:00:00+00:00",
+      "title": "Occupied Ukraine: Russia used schools to erode children’s identity, UN inquiry finds",
+      "summary": ""
+    },
+    {
+      "source": "UN News",
+      "desk": "Global",
+      "url": "https://news.un.org/en/story/2026/12/1169006",
+      "at": "2026-12-15T12:00:00+00:00",
+      "title": "Security Council LIVE: ‘Libya must not become an arena for external conflict’",
+      "summary": ""
+    },
+    {
+      "source": "UN News",
+      "desk": "Global",
+      "url": "https://news.un.org/en/story/2026/12/1169005",
+      "at": "2026-12-15T12:00:00+00:00",
+      "title": "AI is outpacing the rules, UN chief warns as global internet forum opens in Nairobi",
+      "summary": ""
+    },
+    {
+      "source": "UN News",
+      "desk": "Global",
+      "url": "https://news.un.org/en/story/2026/12/1169003",
+      "at": "2026-12-15T12:00:00+00:00",
+      "title": "Child homicide rates in Latin America and Caribbean triple global average",
+      "summary": ""
+    },
+    {
+      "source": "Fed speeches",
+      "desk": "Markets",
+      "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261215a.htm",
+      "at": "2026-12-15T12:00:00+00:00",
+      "title": "Bowman, Introductory Remarks",
+      "summary": ""
+    },
     {
       "source": "Council of the EU",
       "desk": "Europe",
@@ -63,6 +415,14 @@
       "at": "2026-12-15T10:05:00+00:00",
       "title": "EU sets up security initiative in Mauritania and Chad",
       "summary": "The Council said the programme for Sahel countries, known as EUSDI Sahel, aims to help Mauritania and Chad respond to terrorism, organised crime and irregular migration."
+    },
+    {
+      "source": "Google DeepMind",
+      "desk": "AI",
+      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "at": "2026-12-15T09:55:26+00:00",
+      "title": "Gemini Decision 2: A frontier decision model",
+      "summary": ""
     },
     {
       "source": "Council of the EU",
@@ -89,6 +449,126 @@
       "summary": "The Council said negotiations on intellectual property law and fisheries and aquaculture had provisionally closed. These are chapters 7 and 13 of Albania’s EU accession talks."
     },
     {
+      "source": "OpenAI",
+      "desk": "AI",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "at": "2026-12-15T06:00:00+00:00",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "summary": ""
+    },
+    {
+      "source": "BIS",
+      "desk": "Markets",
+      "url": "https://www.bis.org/speeches/20261215-modernising-uk-financial-markets-experimentation-adoption",
+      "at": "2026-12-15T00:00:00+00:00",
+      "title": "Modernising UK financial markets - from experimentation to adoption",
+      "summary": ""
+    },
+    {
+      "source": "BIS",
+      "desk": "Markets",
+      "url": "https://www.bis.org/speeches/20261215-address-africanenda-foundation-siips-2026-report-launch",
+      "at": "2026-12-15T00:00:00+00:00",
+      "title": "Address - AfricaNenda Foundation SIIPS 2026 Report launch",
+      "summary": ""
+    },
+    {
+      "source": "BIS",
+      "desk": "Markets",
+      "url": "https://www.bis.org/speeches/20261215-supervisory-perspective-innovation-resilience-and-public-trust",
+      "at": "2026-12-15T00:00:00+00:00",
+      "title": "A supervisory perspective on innovation, resilience and public trust",
+      "summary": ""
+    },
+    {
+      "source": "BIS",
+      "desk": "Markets",
+      "url": "https://www.bis.org/speeches/20261215-banking-sector-resilience-and-risks-financial-stability",
+      "at": "2026-12-15T00:00:00+00:00",
+      "title": "Banking sector resilience and risks to financial stability",
+      "summary": ""
+    },
+    {
+      "source": "BIS",
+      "desk": "Markets",
+      "url": "https://www.bis.org/speeches/20261215-central-bank-eswatini-foreign-exchange-support-and-retail-bond-programmes",
+      "at": "2026-12-15T00:00:00+00:00",
+      "title": "The Central Bank of Eswatini Foreign Exchange Support and Retail Bond Programmes",
+      "summary": ""
+    },
+    {
+      "source": "BIS",
+      "desk": "Markets",
+      "url": "https://www.bis.org/speeches/20261215-future-money-and-finance-europe",
+      "at": "2026-12-15T00:00:00+00:00",
+      "title": "The future of money and finance in Europe",
+      "summary": ""
+    },
+    {
+      "source": "BIS",
+      "desk": "Markets",
+      "url": "https://www.bis.org/speeches/20261215-remarks-annual-financial-markets-cocktail-function",
+      "at": "2026-12-15T00:00:00+00:00",
+      "title": "Remarks at the Annual Financial Markets Cocktail Function",
+      "summary": ""
+    },
+    {
+      "source": "BIS",
+      "desk": "Markets",
+      "url": "https://www.bis.org/speeches/20261215-monetary-policy-decision",
+      "at": "2026-12-15T00:00:00+00:00",
+      "title": "Monetary Policy Decision",
+      "summary": ""
+    },
+    {
+      "source": "BIS",
+      "desk": "Markets",
+      "url": "https://www.bis.org/speeches/20261215-opening-remarks-16th-workshop-exchange-rates",
+      "at": "2026-12-15T00:00:00+00:00",
+      "title": "Opening remarks - 16th workshop on exchange rates",
+      "summary": ""
+    },
+    {
+      "source": "BIS",
+      "desk": "Markets",
+      "url": "https://www.bis.org/speeches/20261215-keynote-address-standard-chartered-banks-annual-global-research-briefing",
+      "at": "2026-12-15T00:00:00+00:00",
+      "title": "Keynote address - Standard Chartered Bank’s Annual Global Research Briefing",
+      "summary": ""
+    },
+    {
+      "source": "BIS",
+      "desk": "Markets",
+      "url": "https://www.bis.org/speeches/20261215-introductory-remarks-governing-board-swiss-national-bank-news-conference",
+      "at": "2026-12-15T00:00:00+00:00",
+      "title": "Introductory remarks by the Governing Board, Swiss National Bank news conference",
+      "summary": ""
+    },
+    {
+      "source": "BIS",
+      "desk": "Markets",
+      "url": "https://www.bis.org/speeches/20261215-continuous-improvement-financial-stability-analysis",
+      "at": "2026-12-15T00:00:00+00:00",
+      "title": "Continuous improvement in financial stability analysis",
+      "summary": ""
+    },
+    {
+      "source": "BIS",
+      "desk": "Markets",
+      "url": "https://www.bis.org/speeches/20261215-knowledge-innovation-role-finance",
+      "at": "2026-12-15T00:00:00+00:00",
+      "title": "From knowledge to innovation - the role of finance",
+      "summary": ""
+    },
+    {
+      "source": "BIS",
+      "desk": "Markets",
+      "url": "https://www.bis.org/speeches/20261215-bank-resilience-age-ai-and-emerging-risks-cryptography",
+      "at": "2026-12-15T00:00:00+00:00",
+      "title": "Bank resilience in the age of AI and emerging risks to cryptography",
+      "summary": ""
+    },
+    {
       "source": "Council of the EU",
       "desk": "Europe",
       "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/remarks-by-president-costa-at-the-beginning-of-the-meeting-with-prime-minister-of-canada-mark-carney-and-president-of-the-european-commission-ursula-von-der-leyen/",
@@ -97,11 +577,59 @@
       "summary": ""
     },
     {
+      "source": "Fed speeches",
+      "desk": "Markets",
+      "url": "https://www.federalreserve.gov/newsevents/testimony/bowman20261215a.htm",
+      "at": "2026-12-14T21:00:00+00:00",
+      "title": "Bowman, Supervision and Regulation",
+      "summary": ""
+    },
+    {
       "source": "Council of the EU",
       "desk": "Europe",
       "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/european-council-of-16-december-2026-invitation-letter-by-president-antonio-costa-to-the-members-of-the-european-council/",
       "at": "2026-12-14T20:00:00+00:00",
       "title": "European Council of 16 December 2026 - Invitation letter by President António Costa to the members of the European Council",
+      "summary": ""
+    },
+    {
+      "source": "OpenAI",
+      "desk": "AI",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "at": "2026-12-14T20:00:00+00:00",
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "summary": ""
+    },
+    {
+      "source": "MIT News",
+      "desk": "AI",
+      "url": "https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214",
+      "at": "2026-12-14T18:00:00+00:00",
+      "title": "Dan Huttenlocher to step down as dean of the MIT Schwarzman College of Computing",
+      "summary": ""
+    },
+    {
+      "source": "OpenAI",
+      "desk": "AI",
+      "url": "https://openai.com/index/meet-skydive",
+      "at": "2026-12-14T18:00:00+00:00",
+      "title": "Meet Skydive",
+      "summary": ""
+    },
+    {
+      "source": "OpenAI",
+      "desk": "AI",
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "at": "2026-12-14T18:00:00+00:00",
+      "title": "Is insurance the answer?",
+      "summary": ""
+    },
+    {
+      "source": "US SEC",
+      "desk": "Markets",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee",
+      "at": "2026-12-14T16:45:00+00:00",
+      "title": "SEC Approves 2027 PCAOB Budget and Accounting Support Fee",
       "summary": ""
     },
     {
@@ -118,6 +646,70 @@
       "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
       "at": "2026-12-14T15:00:00+00:00",
       "title": "ECB adopts opinions on appointment of its future President and two Executive Board members",
+      "summary": ""
+    },
+    {
+      "source": "UN News",
+      "desk": "Global",
+      "url": "https://news.un.org/en/story/2026/12/1169002",
+      "at": "2026-12-14T12:00:00+00:00",
+      "title": "Syria finds two more suspected chemical bombs, watchdog tells Security Council",
+      "summary": ""
+    },
+    {
+      "source": "UN News",
+      "desk": "Global",
+      "url": "https://news.un.org/en/story/2026/12/1169001",
+      "at": "2026-12-14T12:00:00+00:00",
+      "title": "World News in Brief: Ukraine war ‘waged against civilians’, DR Congo fighting disrupts health care, Afghanistan winter hardship",
+      "summary": ""
+    },
+    {
+      "source": "UN News",
+      "desk": "Global",
+      "url": "https://news.un.org/en/story/2026/12/1169000",
+      "at": "2026-12-14T12:00:00+00:00",
+      "title": "‘Imperfect, yes. But indispensable’: Guterres reflects on a decade leading the UN",
+      "summary": ""
+    },
+    {
+      "source": "UN News",
+      "desk": "Global",
+      "url": "https://news.un.org/en/story/2026/12/1168998",
+      "at": "2026-12-14T12:00:00+00:00",
+      "title": "Security Council LIVE: Ukraine under fire",
+      "summary": ""
+    },
+    {
+      "source": "UN News",
+      "desk": "Global",
+      "url": "https://news.un.org/en/story/2026/12/1168997",
+      "at": "2026-12-14T12:00:00+00:00",
+      "title": "Escalating violence in Sudan’s Blue Nile displaces thousands",
+      "summary": ""
+    },
+    {
+      "source": "UN News",
+      "desk": "Global",
+      "url": "https://news.un.org/en/story/2026/12/1168996",
+      "at": "2026-12-14T12:00:00+00:00",
+      "title": "El Niño threatens more than 2 million children in Burundi",
+      "summary": ""
+    },
+    {
+      "source": "UN News",
+      "desk": "Global",
+      "url": "https://news.un.org/en/story/2026/12/1168995",
+      "at": "2026-12-14T12:00:00+00:00",
+      "title": "Serbia: UN official calls for investigation after deadly blast",
+      "summary": ""
+    },
+    {
+      "source": "OpenAI",
+      "desk": "AI",
+      "url": "https://openai.com/index/preserving-human-understanding",
+      "at": "2026-12-14T12:00:00+00:00",
+      "title": "Preserving human understanding in the age of superintelligence",
       "summary": ""
     },
     {
@@ -151,6 +743,14 @@
       "at": "2026-12-14T10:39:00+00:00",
       "title": "EU imposes sanctions on eight individuals and three entities",
       "summary": "The Council attributed Russian hybrid activities, including foreign information manipulation and interference to those targeted by the sanctions."
+    },
+    {
+      "source": "WTO",
+      "desk": "Global",
+      "url": "https://www.wto.org/english/news_e/news26_e/pres_14dec26_585_e.htm",
+      "at": "2026-12-14T00:00:00+00:00",
+      "title": "Norway commits NOK 20 million to promote safe trade, food security in developing countries",
+      "summary": ""
     },
     {
       "source": "Council of the EU",

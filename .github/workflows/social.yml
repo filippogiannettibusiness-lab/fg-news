@@ -1,0 +1,107 @@
+name: FG Social
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        description: "example = Montenegro, latest = source article, custom = own JSON, publish = send approved JSON"
+        required: true
+        default: example
+        type: choice
+        options: [example, latest, custom, publish]
+      article:
+        description: "For latest only. Original publisher URL from the current edition. Blank selects the latest."
+        type: string
+      brief:
+        description: "For custom or publish only. Paste one complete brief.json without any tokens."
+        type: string
+  workflow_call:
+    inputs:
+      revision:
+        required: true
+        type: string
+    secrets:
+      OPENAI_API_KEY:
+        required: false
+      IG_ACCESS_TOKEN:
+        required: false
+      LI_ACCESS_TOKEN:
+        required: false
+  pull_request:
+    paths: ['social/**', '.github/workflows/social.yml', 'tests/test_social.py']
+
+permissions:
+  contents: read
+
+jobs:
+  compose:
+    if: github.event_name == 'pull_request' || github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    outputs:
+      count: ${{ steps.build.outputs.count }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Install layout tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends python3-reportlab fonts-liberation libgdk-pixbuf2.0-bin librsvg2-common poppler-utils
+      - name: Check delivery logic offline
+        run: /usr/bin/python3 -m unittest discover -s social -p 'test_*.py' -v
+      - name: Read the public edition
+        if: inputs.action == 'latest' || inputs.revision != ''
+        env:
+          REV: ${{ inputs.revision }}
+        run: git fetch --no-tags --depth=2 origin "${REV:-refs/heads/fg-news-data}"
+      - name: Build carousels
+        id: build
+        env:
+          ACTION: ${{ inputs.revision && 'new' || inputs.action || 'example' }}
+          REVISION: ${{ inputs.revision }}
+          BRIEF: ${{ inputs.brief }}
+          ARTICLE: ${{ inputs.article }}
+          FG_LIMIT: ${{ vars.FG_LIMIT }}
+          FG_MODEL: ${{ vars.FG_MODEL }}
+          FG_AI: ${{ vars.FG_AI }}
+          OPENAI_API_KEY: ${{ github.event_name != 'pull_request' && vars.FG_AI == 'yes' && secrets.OPENAI_API_KEY || '' }}
+        run: /usr/bin/python3 -m social.prepare
+      - name: Save public previews
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: FG-News-Social
+          path: drafts/
+          retention-days: 7
+          if-no-files-found: warn
+  share:
+    needs: compose
+    if: >-
+      github.event_name != 'pull_request' && github.ref == 'refs/heads/main' &&
+      needs.compose.outputs.count != '0' && vars.FG_RELEASE_STOP != 'yes' &&
+      ((inputs.action == 'publish' && (vars.FG_SOCIAL_MODE == 'review' || vars.FG_SOCIAL_MODE == 'live')) ||
+      (inputs.revision != '' && vars.FG_SOCIAL_MODE == 'live'))
+    permissions:
+      contents: write
+    concurrency:
+      group: fg-social-delivery
+      cancel-in-progress: false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+        with:
+          name: FG-News-Social
+          path: drafts
+      - name: Send selected posts and record receipts
+        env:
+          ACTION: ${{ inputs.revision && 'new' || inputs.action }}
+          FG_SOCIAL_MODE: ${{ vars.FG_SOCIAL_MODE }}
+          FG_CHANNELS: ${{ vars.FG_CHANNELS }}
+          IG_USER_ID: ${{ vars.IG_USER_ID }}
+          LI_AUTHOR: ${{ vars.LI_AUTHOR }}
+          LI_VERSION: ${{ vars.LI_VERSION }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          LI_ACCESS_TOKEN: ${{ secrets.LI_ACCESS_TOKEN }}
+        run: python3 -m social.share
