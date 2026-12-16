@@ -49,6 +49,14 @@
   },
   "stories": [
     {
+      "source": "Istat",
+      "desk": "Italy",
+      "url": "https://www.istat.it/en/press-release/consumer-prices-november-2026/",
+      "at": "2026-12-16T09:00:10+00:00",
+      "title": "Consumer prices – November 2026",
+      "summary": ""
+    },
+    {
       "source": "Council of the EU",
       "desk": "Europe",
       "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/16/fishing-opportunities-for-2027-in-eu-and-non-eu-waters-council-reaches-agreement/",
