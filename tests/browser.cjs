@@ -29,12 +29,8 @@ const fs = require('node:fs/promises');
         assert.equal(await movement(), 'none');
         await page.locator('#pause').click();
       }
-      const brief = page.locator('details').first();
-      await brief.locator('summary').click();
-      assert(await brief.locator('p').isVisible());
       assert.equal(page.frames().length, 1);
       if (width === 1440) {
-        await brief.locator('summary').click();
         await page.locator('#stocks').click();
         await page.locator('#embed iframe').waitFor();
         try {
@@ -77,9 +73,12 @@ const fs = require('node:fs/promises');
       assert.equal(await page.locator('#continued article').count(), 12);
       await page.locator('#show-fewer').click();
       assert.equal(await page.locator('#continued article').count(), 6);
-      for (let i = 0; i < 10 && await page.locator('#load-more').isVisible(); i++) {
+      for (let i = 0; i < 25 && await page.locator('#load-more').isVisible(); i++) {
         await page.locator('#load-more').click();
       }
+      const brief = page.locator('details').first();
+      await brief.locator('summary').click();
+      assert(await brief.locator('p').isVisible());
       const links = await page.locator('main article h1 a,main article h2 a').evaluateAll(nodes => nodes.map(a => a.href));
       assert.equal(links.length, new Set(links).size);
       assert.equal(links.length, 27 + data.stories.length);
