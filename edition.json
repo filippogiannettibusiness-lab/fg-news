@@ -49,6 +49,22 @@
   },
   "stories": [
     {
+      "source": "Council of the EU",
+      "desk": "Europe",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/16/fair-labour-mobility-council-agrees-position-on-strengthening-the-european-labour-authority/",
+      "at": "2026-12-16T11:02:00+00:00",
+      "title": "Fair labour mobility: Council agrees position on strengthening the European Labour Authority",
+      "summary": ""
+    },
+    {
+      "source": "Istat",
+      "desk": "Italy",
+      "url": "https://www.istat.it/en/press-release/foreign-trade-and-industrial-import-prices-october-2025-2/",
+      "at": "2026-12-16T10:30:56+00:00",
+      "title": "Foreign trade and industrial import prices – October 2025",
+      "summary": ""
+    },
+    {
       "source": "Istat",
       "desk": "Italy",
       "url": "https://www.istat.it/en/press-release/consumer-prices-november-2026/",
