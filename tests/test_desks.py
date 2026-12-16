@@ -37,3 +37,10 @@ class Desks(unittest.TestCase):
         self.assertEqual(len(stories),100)
         self.assertEqual(stories[0]['desk'],'Global')
         self.assertEqual(sum(row['desk']=='AI' for row in stories),6)
+
+    def test_compressed_feeds(self):
+        import gzip
+        self.assertEqual(r.document(gzip.compress(b'<rss/>')).tag, 'rss')
+        for raw in [gzip.compress(b'<!DOCTYPE rss><rss/>'), gzip.compress(b'x'*(r.MAX_BYTES+1)), b'\x1f\x8b!']:
+            with self.assertRaises(ValueError):
+                r.document(raw)

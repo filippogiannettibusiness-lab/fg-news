@@ -1,5 +1,7 @@
 """Build the public FG News data file. This process has no publishing credentials."""
 import argparse
+import gzip
+import io
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta, timezone
 from decimal import Decimal, InvalidOperation
@@ -10,6 +12,7 @@ import json
 from pathlib import Path
 import re
 import time
+import zlib
 from urllib.error import HTTPError
 from urllib.parse import urljoin, urlsplit, urlunsplit
 import xml.etree.ElementTree as ET
@@ -51,6 +54,15 @@ def download(url):
 
 
 def document(raw):
+    if len(raw) > MAX_BYTES:
+        raise ValueError("Oversized input")
+    if raw.startswith(b"\x1f\x8b"):
+        # Some publishers send gzip despite an identity request. Bound both sizes.
+        try:
+            with gzip.GzipFile(fileobj=io.BytesIO(raw)) as stream:
+                raw = stream.read(MAX_BYTES + 1)
+        except (OSError, EOFError, zlib.error) as exc:
+            raise ValueError("Invalid gzip feed") from exc
     if len(raw) > MAX_BYTES or re.search(br"<!\s*(DOCTYPE|ENTITY)", raw.replace(b"\0", b""), re.I):
         raise ValueError("Invalid XML")
     root = ET.fromstring(raw)
