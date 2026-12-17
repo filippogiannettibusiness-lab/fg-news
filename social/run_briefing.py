@@ -12,6 +12,7 @@ from social import share
 from social.briefing import ROME, compose, select
 from social.buffer import Buffer, SetupError
 from social.prepare import identity
+from social.profiles import public_url
 
 REPO = 'filippogiannettibusiness-lab/fg-news'
 NETWORKS = ('instagram', 'linkedin')
@@ -52,6 +53,7 @@ def guard(action, env):
 
 
 def direct_check(networks):
+    channels = {}
     if 'instagram' in networks:
         if not (os.getenv('IG_ACCESS_TOKEN') and os.getenv('IG_USER_ID', '').isdigit()):
             raise SetupError('Servono IG_USER_ID e IG_ACCESS_TOKEN.')
@@ -59,11 +61,14 @@ def direct_check(networks):
                             os.environ['IG_ACCESS_TOKEN'])
         if str(account['user_id']) != os.environ['IG_USER_ID']:
             raise SetupError('ID e account Instagram diversi.')
+        channels['instagram'] = {'name': account.get('username')}
     if 'linkedin' in networks:
         if not (os.getenv('LI_ACCESS_TOKEN') and
                 re.fullmatch(r'urn:li:organization:\d+', os.getenv('LI_AUTHOR', ''))):
             raise SetupError('Servono LI_ACCESS_TOKEN e la URN della pagina in LI_AUTHOR.')
+        channels['linkedin'] = {'serviceId': os.environ['LI_AUTHOR'].split(':')[-1]}
         note('LinkedIn diretto · configurazione locale presente. Autorizzazione verificabile al primo invio.')
+    return channels
 
 
 def deliver(network, keys, folder, title, provider, channel):
@@ -82,7 +87,7 @@ def deliver(network, keys, folder, title, provider, channel):
         post, status = share.linkedin(folder, title), 'sent'
     if not re.fullmatch(r'[A-Za-z0-9:_-]{1,160}', str(post)):
         raise ValueError('Malformed receipt')
-    share.record_batch(keys, network, f'{status} {post}')
+    share.record_batch(keys, network, f'{status} {post}', profile=public_url(network, channel))
     if status != 'sent':
         raise SetupError(f'Stato Buffer {status}. Controlla il post prima di riprovare.')
     note(f'**{network}** · invio confermato.')
@@ -132,8 +137,7 @@ def main(action):
             if token:
                 raise SetupError('Scegli un solo metodo tra Buffer e invio diretto.')
             provider = None
-            direct_check(targets)
-            channels = dict.fromkeys(targets)
+            channels = direct_check(targets)
         else:
             provider = Buffer(token)
             channels = provider.destinations(targets)

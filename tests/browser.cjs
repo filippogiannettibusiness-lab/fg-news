@@ -122,6 +122,27 @@ const fs = require('node:fs/promises');
           assert.equal(await page.evaluate(() => document.body.scrollWidth), width);
         }
       }
+      // Only verified public page links may appear. No profile requests on load.
+      assert.equal(await page.locator('footer nav a[href^="https:"]').count(), 0);
+      const profiles = {instagram: 'https://www.instagram.com/fg_news_test/',
+                        linkedin: 'https://www.linkedin.com/company/fg-news-test/'};
+      await page.route('https://raw.githubusercontent.com/**',
+                       r => r.fulfill({ json: {...data, profiles} }));
+      await page.goto('http://127.0.0.1:8765/about.html');
+      for (const [name, url] of Object.entries(profiles)) {
+        const link = page.locator('footer .social-' + name);
+        await link.waitFor({timeout: 5000});
+        assert.equal(await link.getAttribute('href'), url);
+        assert.equal(await link.getAttribute('rel'), 'me noopener noreferrer');
+      }
+      assert.equal(await page.evaluate(() => document.body.scrollWidth), width);
+      await page.route('https://raw.githubusercontent.com/**', r => r.fulfill({
+        json: {...data, profiles: {instagram: 'https://www.instagram.com.invalid/x/',
+                                   linkedin: 'https://www.linkedin.com/in/personal/'}}
+      }));
+      await Promise.all([page.waitForResponse('https://raw.githubusercontent.com/**'), page.reload()]);
+      await page.waitForLoadState('networkidle');
+      assert.equal(await page.locator('footer nav a[href^="https:"]').count(), 0);
       assert.deepEqual(errors, []);
       await page.close();
       console.log('Front page OK at', width);

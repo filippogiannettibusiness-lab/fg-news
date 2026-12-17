@@ -13,7 +13,7 @@ ORGS = 'query Organizations { account { organizations { id } } }'
 CHANNELS = """
 query Destinations($input: ChannelsInput!) {
   channels(input: $input) {
-    id organizationId service type name displayName allowedActions
+    id organizationId service serviceId type name displayName externalLink allowedActions
     isDisconnected isLocked isQueuePaused
   }
 }"""

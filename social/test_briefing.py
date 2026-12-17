@@ -8,7 +8,7 @@ import unittest
 from unittest.mock import Mock, patch
 
 from refresh import UTC
-from social import briefing, buffer, share
+from social import briefing, buffer, share, profiles
 from social import run_briefing as runner
 
 NOW = datetime(2026, 12, 17, 15, 15, tzinfo=UTC)
@@ -153,6 +153,30 @@ class Accounts(unittest.TestCase):
             share.NoRedirect().redirect_request(None, None, 302, '', {}, 'https://unrelated.invalid/')
 
 
+class Profiles(unittest.TestCase):
+    def test_only_canonical_account_urls(self):
+        ig, li = 'instagram', 'linkedin'
+        self.assertEqual(profiles.public_url(ig, {'name': '@fg.news'}),
+                         'https://www.instagram.com/fg.news/')
+        self.assertEqual(profiles.public_url(li, {'serviceId': '123'}),
+                         'https://www.linkedin.com/company/123/')
+        for wrong in ['https://www.linkedin.com/in/personal/', 'https://www.linkedin.com.invalid/company/fg/',
+                      'https://linkedin.com@other.invalid/company/fg/', 'https://invalid/company/fg/',
+                      'javascript:alert(1)', 'http://www.linkedin.com/company/fg/']:
+            self.assertIsNone(profiles.public_url(li, {'externalLink': wrong}))
+        self.assertIsNone(profiles.public_url(ig, {'externalLink': 'https://www.instagram.com/p/123/'}))
+
+    def test_expose_links_only(self):
+        ledger = {'_profiles': {'linkedin': 'https://linkedin.com/company/fg-news/?ref=tracking',
+                                'instagram': 'https://other.invalid/'}, 'key': 'private'}
+        with tempfile.TemporaryDirectory() as tmp, patch.object(profiles, 'read_ledger', return_value=('', ledger)):
+            path = Path(tmp) / 'edition.json'
+            path.write_text('{"stories":[]}')
+            profiles.attach(path)
+            self.assertEqual(json.loads(path.read_text()), {
+                'stories': [], 'profiles': {'linkedin': 'https://www.linkedin.com/company/fg-news/'}})
+
+
 class Ledger(unittest.TestCase):
     @patch.dict(os.environ, {}, clear=True)
     def test_real_git_partial_delivery_and_rerun(self):
@@ -163,13 +187,15 @@ class Ledger(unittest.TestCase):
                 share.git('remote', 'add', 'origin', str(Path(tmp) / 'remote.git'))
                 client = Mock()
                 client.send.side_effect = [TimeoutError(), ('id-li', 'sent')]
-                args = (stories(), NOW, client, TARGETS, Path('out'))
+                channels = {'instagram': channel('instagram'), 'linkedin': channel('linkedin', serviceId='123')}
+                args = (stories(), NOW, client, channels, Path('out'))
                 with self.assertRaises(runner.SetupError):
                     runner.release(*args)
                 self.assertEqual(client.send.call_count, 2)
                 rev, ledger = share.read_ledger()
-                self.assertEqual(len(ledger), 8)
-                self.assertEqual(set(ledger.values()), {'reserved', 'sent id-li'})
+                self.assertEqual(ledger['_profiles'], {'linkedin': 'https://www.linkedin.com/company/123/'})
+                self.assertEqual(len(ledger), 9)
+                self.assertEqual({v for k, v in ledger.items() if k != '_profiles'}, {'reserved', 'sent id-li'})
                 self.assertEqual(share.git('ls-tree', '--name-only', rev), 'ledger.json')
                 runner.release(*args)
                 self.assertEqual(client.send.call_count, 2)

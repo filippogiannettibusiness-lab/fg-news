@@ -108,7 +108,7 @@ def read_ledger():
         raise ValueError('Malformed social ledger')
     return parent,ledger
 
-def record_batch(keys,network,status,folder=None):
+def record_batch(keys,network,status,folder=None,profile=None):
     # A briefing is one post. Claim the slot and every source in one fast-forward.
     parent,ledger=read_ledger()
     names=[network+'-'+key for key in keys]
@@ -119,6 +119,8 @@ def record_batch(keys,network,status,folder=None):
         raise RuntimeError('Missing reservation')
     for item in names:
         ledger[item]=status
+    if profile and status.startswith('sent '):
+        ledger.setdefault('_profiles', {})[network] = profile
     entries=[]
     def add(name,data):
         blob=git('hash-object','-w','--stdin',data=data)
