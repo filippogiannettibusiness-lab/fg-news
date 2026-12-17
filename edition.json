@@ -49,6 +49,22 @@
   },
   "stories": [
     {
+      "source": "BIS",
+      "desk": "Markets",
+      "url": "https://www.bis.org/speeches/20261217-financial-stability-age-ai",
+      "at": "2026-12-17T00:00:00+00:00",
+      "title": "Financial stability in the age of AI",
+      "summary": ""
+    },
+    {
+      "source": "BIS",
+      "desk": "Markets",
+      "url": "https://www.bis.org/speeches/20261217-undiscovered-country",
+      "at": "2026-12-17T00:00:00+00:00",
+      "title": "Undiscovered country",
+      "summary": ""
+    },
+    {
       "source": "Council of the EU",
       "desk": "Europe",
       "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/remarks-by-president-antonio-costa-at-the-press-conference-following-the-european-council-meeting-of-16-december-2026/",
