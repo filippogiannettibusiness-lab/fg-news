@@ -49,6 +49,22 @@
   },
   "stories": [
     {
+      "source": "ECB",
+      "desk": "Markets",
+      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+      "at": "2026-12-17T13:15:00+00:00",
+      "title": "Monetary policy decisions",
+      "summary": ""
+    },
+    {
+      "source": "Bank of England",
+      "desk": "Markets",
+      "url": "https://www.bankofengland.co.uk/news/2026/december/mpc-dates-for-2028",
+      "at": "2026-12-17T12:00:00+00:00",
+      "title": "Monetary Policy Committee dates for 2028",
+      "summary": ""
+    },
+    {
       "source": "Council of the EU",
       "desk": "Europe",
       "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/",
@@ -830,14 +846,6 @@
       "url": "https://www.wto.org/english/news_e/news26_e/pres_14dec26_585_e.htm",
       "at": "2026-12-14T00:00:00+00:00",
       "title": "Norway commits NOK 20 million to promote safe trade, food security in developing countries",
-      "summary": ""
-    },
-    {
-      "source": "Council of the EU",
-      "desk": "Europe",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/13/joint-read-out-from-president-antonio-costa-and-president-ursula-von-der-leyen-following-their-meeting-with-president-xi-jinping-miami-13-december-2026/",
-      "at": "2026-12-13T18:25:00+00:00",
-      "title": "Joint read-out from President António Costa and President Ursula von der Leyen following their meeting with President Xi Jinping, Miami, 13 December 2026",
       "summary": ""
     }
   ]
