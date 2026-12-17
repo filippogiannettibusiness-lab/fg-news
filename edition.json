@@ -49,6 +49,14 @@
   },
   "stories": [
     {
+      "source": "OpenAI",
+      "desk": "AI",
+      "url": "https://openai.com/index/global-post-election-report",
+      "at": "2026-12-17T17:00:00+00:00",
+      "title": "Global post-election report",
+      "summary": ""
+    },
+    {
       "source": "Council of the EU",
       "desk": "Europe",
       "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/simplification-council-greenlights-law-to-cut-red-tape-for-small-packaging-producers/",
@@ -441,6 +449,14 @@
       "summary": ""
     },
     {
+      "source": "WTO",
+      "desk": "Global",
+      "url": "https://www.wto.org/english/news_e/news26_e/fish_16dec26_588_e.htm",
+      "at": "2026-12-16T00:00:00+00:00",
+      "title": "Chair takes stock of 2026 work on fisheries subsidies and looks ahead to 2027",
+      "summary": ""
+    },
+    {
       "source": "Council of the EU",
       "desk": "Europe",
       "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/15/g20-summit-doral-declaration-miami-united-states-14-15-december-2026/",
@@ -830,22 +846,6 @@
       "url": "https://news.un.org/en/story/2026/12/1169001",
       "at": "2026-12-14T12:00:00+00:00",
       "title": "World News in Brief: Ukraine war ‘waged against civilians’, DR Congo fighting disrupts health care, Afghanistan winter hardship",
-      "summary": ""
-    },
-    {
-      "source": "UN News",
-      "desk": "Global",
-      "url": "https://news.un.org/en/story/2026/12/1169000",
-      "at": "2026-12-14T12:00:00+00:00",
-      "title": "‘Imperfect, yes. But indispensable’: Guterres reflects on a decade leading the UN",
-      "summary": ""
-    },
-    {
-      "source": "UN News",
-      "desk": "Global",
-      "url": "https://news.un.org/en/story/2026/12/1168998",
-      "at": "2026-12-14T12:00:00+00:00",
-      "title": "Security Council LIVE: Ukraine under fire",
       "summary": ""
     }
   ]
