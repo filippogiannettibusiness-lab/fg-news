@@ -1,0 +1,114 @@
+name: FG News · Instagram & LinkedIn
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/briefing.yml', 'social/briefing.py', 'social/buffer.py', 'social/run_briefing.py']
+  schedule:
+    - cron: '17 7,17 * * *'
+  workflow_dispatch:
+    inputs:
+      action:
+        description: "preview = files only · check = read-only account test · publish = PUBLIC post"
+        type: choice
+        options: [preview, check, publish]
+        default: preview
+        required: true
+
+permissions:
+  contents: read
+
+env:
+  FG_CHANNELS: ${{ vars.FG_CHANNELS }}
+  FG_BUFFER_INSTAGRAM_ID: ${{ vars.FG_BUFFER_INSTAGRAM_ID }}
+  FG_BUFFER_LINKEDIN_ID: ${{ vars.FG_BUFFER_LINKEDIN_ID }}
+  FG_BRIEFING_DIRECT: ${{ vars.FG_BRIEFING_DIRECT }}
+  FG_SOCIAL_MODE: ${{ vars.FG_SOCIAL_MODE }}
+  FG_RELEASE_STOP: ${{ vars.FG_RELEASE_STOP }}
+  IG_USER_ID: ${{ vars.IG_USER_ID }}
+  LI_AUTHOR: ${{ vars.LI_AUTHOR }}
+  LI_VERSION: ${{ vars.LI_VERSION }}
+
+jobs:
+  preview:
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'push' || inputs.action == 'preview')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Install layout tools and verify offline
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends python3-reportlab fonts-liberation libgdk-pixbuf2.0-bin librsvg2-common poppler-utils
+          /usr/bin/python3 -m unittest discover -s social -p 'test_*.py' -v
+      - name: Preview the public edition without credentials
+        run: |
+          git fetch --no-tags --depth=1 origin refs/heads/fg-news-data
+          git show FETCH_HEAD:edition.json > rolling.json
+          /usr/bin/python3 -m social.run_briefing preview
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: FG-News-Instagram-LinkedIn
+          path: briefings/preview/
+          if-no-files-found: warn
+          retention-days: 7
+
+  check:
+    if: github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch' && inputs.action == 'check'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends python3-reportlab fonts-liberation
+      - name: Verify the destinations without uploading or publishing
+        env:
+          FG_BUFFER_LIVE_KEY: ${{ secrets.FG_BUFFER_LIVE_KEY }}
+          IG_ACCESS_TOKEN: ${{ vars.FG_BRIEFING_DIRECT == 'yes' && secrets.IG_ACCESS_TOKEN || '' }}
+          LI_ACCESS_TOKEN: ${{ vars.FG_BRIEFING_DIRECT == 'yes' && secrets.LI_ACCESS_TOKEN || '' }}
+        run: /usr/bin/python3 -m social.run_briefing check
+
+  delivery:
+    if: >-
+      github.repository == 'filippogiannettibusiness-lab/fg-news' && github.ref == 'refs/heads/main' &&
+      (github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.action == 'publish')) &&
+      vars.FG_RELEASE_STOP != 'yes' && (vars.FG_SOCIAL_MODE == '' || vars.FG_SOCIAL_MODE == 'live')
+    permissions:
+      contents: write
+    concurrency:
+      group: fg-social-delivery
+      cancel-in-progress: false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: Leave the scheduler dormant until explicitly configured
+        id: gate
+        env:
+          ENABLED: ${{ secrets.FG_BUFFER_LIVE_KEY != '' || vars.FG_BRIEFING_DIRECT == 'yes' }}
+        run: |
+          if [ "$ENABLED" = true ]; then
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "In attesa della chiave FG_BUFFER_LIVE_KEY. Nessun invio." >> "$GITHUB_STEP_SUMMARY"
+            if [ "$GITHUB_EVENT_NAME" = workflow_dispatch ]; then exit 1; fi
+          fi
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        if: steps.gate.outputs.ready == 'true'
+      - name: Load only data from the rolling branch
+        if: steps.gate.outputs.ready == 'true'
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends python3-reportlab fonts-liberation libgdk-pixbuf2.0-bin librsvg2-common poppler-utils
+          git fetch --no-tags --depth=1 origin refs/heads/fg-news-data
+          git show FETCH_HEAD:edition.json > rolling.json
+      - name: Deliver and record each channel independently
+        if: steps.gate.outputs.ready == 'true'
+        env:
+          FG_BUFFER_LIVE_KEY: ${{ secrets.FG_BUFFER_LIVE_KEY }}
+          IG_ACCESS_TOKEN: ${{ vars.FG_BRIEFING_DIRECT == 'yes' && secrets.IG_ACCESS_TOKEN || '' }}
+          LI_ACCESS_TOKEN: ${{ vars.FG_BRIEFING_DIRECT == 'yes' && secrets.LI_ACCESS_TOKEN || '' }}
+        run: /usr/bin/python3 -m social.run_briefing publish

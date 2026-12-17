@@ -15,17 +15,15 @@ for face, font in [('Serif','LiberationSerif-Bold'), ('Body','LiberationSans-Reg
     path = next(Path('/usr/share/fonts/truetype').glob('liberation*/' + font + '.ttf'))
     fonts.registerFont(TTFont(face, str(path)))
 
-def render(d, folder):
-    folder.mkdir(parents=True, exist_ok=True)
-    date = datetime.fromisoformat(d['at']).astimezone(ZoneInfo('Europe/Rome')).strftime('%d %b %Y')
+def artwork(d, folder):
     img = 'europe' if d['desk'] == 'Europe' else 'world'
     picture = folder.parent / (img + '.png')
     if not picture.exists():
         subprocess.run(['gdk-pixbuf-thumbnailer','-s','1800',str(BASE.parent / (img+'.svg')),str(picture)],check=True)
-    target = folder / 'LinkedIn.pdf'
-    c = Canvas(str(target),pagesize=(540,675))
-    c.setTitle(d['headline'])
-    c.setAuthor('FG News')
+    return picture
+
+
+def tools(c, d):
     def box(x,y,w,h,color):
         c.setFillColor(HexColor(color))
         c.rect(x,1350-y-h,w,h,stroke=0,fill=1)
@@ -51,19 +49,37 @@ def render(d, folder):
                     line(v,68,y+i*step,fs,face,col)
                 return
         raise ValueError('Copy exceeds the layout')
-    def head(i,dark=False):
+    def head(i,dark=False,desk=None):
+        date = datetime.fromisoformat(d['at']).astimezone(ZoneInfo('Europe/Rome')).strftime('%d %b %Y')
         c.scale(.5,.5)
         fg,accent=(CREAM,GOLD) if dark else (INK,RED)
         box(0,0,1080,1350,INK if dark else CREAM)
         line('FG',66,107,65,'Bold',fg)
         line('News',160,107,65,'Body',fg)
         line('.',323,107,76,'Bold',accent)
-        line(d['desk'].upper(),1012,98,30,'Bold',accent,'right')
+        line((desk or d['desk']).upper(),1012,98,30,'Bold',accent,'right')
         box(68,139,944,3,fg)
         box(68,1227,944,2,AQUA if dark else GREY)
         line(d['source']+'   /   '+date,68,1286,31,'Bold',fg,width=808)
         line(f'{i} / 3',1012,1286,31,'Bold',fg,'right')
         c.linkURL(d['url'],(68,30,820,122),relative=1,thickness=0)
+    return head, line, box, block
+
+
+def export(c, target, folder):
+    c.save()
+    subprocess.run(['pdftocairo','-jpeg','-jpegopt','quality=95','-r','144',str(target),str(folder/'Instagram')],check=True)
+
+
+def render(d, folder):
+    folder.mkdir(parents=True, exist_ok=True)
+    date = datetime.fromisoformat(d['at']).astimezone(ZoneInfo('Europe/Rome')).strftime('%d %b %Y')
+    picture = artwork(d, folder)
+    target = folder / 'LinkedIn.pdf'
+    c = Canvas(str(target),pagesize=(540,675))
+    c.setTitle(d['headline'])
+    c.setAuthor('FG News')
+    head, line, box, block = tools(c, d)
     head(1)
     c.drawImage(str(picture),0,707,width=1080,height=463,mask='auto')
     line(d['kicker'].upper(),68,731,34,'Bold',RED)
@@ -99,8 +115,7 @@ def render(d, folder):
     block(d['explanation'],917,51,66,4,'Body',INK)
     line('AI-assisted briefing  /  FG News',68,1176,35,'Body',GREY)
     c.showPage()
-    c.save()
-    subprocess.run(['pdftocairo','-jpeg','-jpegopt','quality=95','-r','144',str(target),str(folder/'Instagram')],check=True)
+    export(c, target, folder)
     caption = '\n\nSource · '+d['source']+', '+date+'\nFG News · AI-assisted briefing'
     for channel in ['instagram','linkedin']:
         text = d[channel]+caption+('\n'+d['url'] if channel=='linkedin' else '')

@@ -1,5 +1,7 @@
 # FG Social · guida pratica
 
+**Per collegare le pagine con una sola chiave, segui [Attivazione di Instagram e LinkedIn](ATTIVAZIONE.md).** La rassegna mattutina e serale funziona senza API OpenAI. Questa guida riguarda il flusso separato degli approfondimenti su una singola notizia.
+
 FG Social crea tre immagini JPEG da 1080 × 1350 per Instagram, un documento PDF per LinkedIn, due didascalie in inglese e i testi alternativi. La configurazione iniziale non invia post e non usa servizi a pagamento. Si può provare anche senza un profilo social.
 
 Il repository è pubblico. Considera pubblici i materiali, i campi del modulo, i registri delle esecuzioni e le anteprime scaricabili. Inserisci solo contenuti destinati alla diffusione. Le chiavi vanno esclusivamente in **Secrets**.
