@@ -1,53 +1,69 @@
 {
   "version": 1,
   "fx": {
-    "day": "2026-12-16",
-    "previous": "2026-12-15",
-    "checked": "2026-12-16T15:19:50.716355+00:00",
+    "day": "2026-12-17",
+    "previous": "2026-12-16",
+    "checked": "2026-12-17T15:20:42.833058+00:00",
     "quotes": [
       {
         "code": "USD",
-        "rate": "1.0704",
-        "pct": "-0.27"
+        "rate": "1.0711",
+        "pct": "+0.07"
       },
       {
         "code": "GBP",
-        "rate": "0.83885",
-        "pct": "+0.24"
+        "rate": "0.83848",
+        "pct": "-0.04"
       },
       {
         "code": "JPY",
-        "rate": "173.42",
-        "pct": "-0.29"
+        "rate": "172.65",
+        "pct": "-0.44"
       },
       {
         "code": "CHF",
-        "rate": "0.9326",
-        "pct": "+0.05"
+        "rate": "0.9302",
+        "pct": "-0.26"
       },
       {
         "code": "CAD",
-        "rate": "1.5461",
-        "pct": "-0.19"
+        "rate": "1.5465",
+        "pct": "+0.03"
       },
       {
         "code": "AUD",
-        "rate": "1.6723",
-        "pct": "+0.37"
+        "rate": "1.6631",
+        "pct": "-0.55"
       },
       {
         "code": "CNY",
-        "rate": "7.1843",
-        "pct": "-0.07"
+        "rate": "7.1818",
+        "pct": "-0.03"
       },
       {
         "code": "SEK",
-        "rate": "11.3685",
-        "pct": "+0.19"
+        "rate": "11.3355",
+        "pct": "-0.29"
       }
     ]
   },
   "stories": [
+    {
+      "source": "Bank of England",
+      "desk": "Markets",
+      "url": "https://www.bankofengland.co.uk/news/2026/december/the-governor-interview-transcript-17-december-2026",
+      "at": "2026-12-17T15:00:00+00:00",
+      "title": "Transcript of the Governor's pooled broadcast interview given on 17 December 2026",
+      "summary": ""
+    },
+    {
+      "source": "ECB",
+      "desk": "Markets",
+      "url": "https://www.ecb.europa.eu/press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
+      "at": "2026-12-17T14:00:00+00:00",
+      "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement",
+      "summary": ""
+    },
     {
       "source": "ECB",
       "desk": "Markets",
@@ -134,6 +150,14 @@
       "url": "https://www.bis.org/speeches/20261217-cross-currents-us-economy-and-outlook-monetary-policy",
       "at": "2026-12-17T00:00:00+00:00",
       "title": "Cross currents in the US economy and outlook for monetary policy",
+      "summary": ""
+    },
+    {
+      "source": "WTO",
+      "desk": "Global",
+      "url": "https://www.wto.org/english/news_e/news26_e/dsb_17dec26_587_e.htm",
+      "at": "2026-12-17T00:00:00+00:00",
+      "title": "Panel to review additional duties imposed by the United States on products from Brazil",
       "summary": ""
     },
     {
@@ -822,30 +846,6 @@
       "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/human-rights-and-democracy-council-endorses-eu-action-plan-for-2028-2034/",
       "at": "2026-12-14T11:15:00+00:00",
       "title": "Human rights and democracy: Council endorses EU Action Plan for 2028-2034",
-      "summary": ""
-    },
-    {
-      "source": "Council of the EU",
-      "desk": "Europe",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/statement-by-the-high-representative-on-behalf-of-the-eu-on-russia-s-intensifying-hybrid-activity-against-the-eu-and-its-member-states/",
-      "at": "2026-12-14T11:00:00+00:00",
-      "title": "Statement by the High Representative on behalf of the EU on Russia’s intensifying hybrid activity against the EU and its member states",
-      "summary": ""
-    },
-    {
-      "source": "Council of the EU",
-      "desk": "Europe",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/russian-hybrid-threats-eu-lists-eight-individuals-and-three-entities-over-information-manipulation-and-interference-fimi/",
-      "at": "2026-12-14T10:39:00+00:00",
-      "title": "EU imposes sanctions on eight individuals and three entities",
-      "summary": "The Council attributed Russian hybrid activities, including foreign information manipulation and interference to those targeted by the sanctions."
-    },
-    {
-      "source": "WTO",
-      "desk": "Global",
-      "url": "https://www.wto.org/english/news_e/news26_e/pres_14dec26_585_e.htm",
-      "at": "2026-12-14T00:00:00+00:00",
-      "title": "Norway commits NOK 20 million to promote safe trade, food security in developing countries",
       "summary": ""
     }
   ]
