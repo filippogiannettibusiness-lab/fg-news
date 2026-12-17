@@ -378,12 +378,38 @@
     enableReader();
   }
 
+  // Read only links confirmed by the publisher. No embeds, pixels or social API calls.
+  function showProfiles(profiles) {
+    const nav = $('footer nav');
+    if (!nav) return;
+    const services = [
+      ['instagram', 'Instagram', /^https:\/\/www\.instagram\.com\/[a-zA-Z0-9_][a-zA-Z0-9_.]{0,29}\/$/],
+      ['linkedin', 'LinkedIn', /^https:\/\/www\.linkedin\.com\/company\/[a-zA-Z0-9_-]{1,120}\/$/]
+    ];
+    for (const [service, label, pattern] of services) {
+      const current = nav.querySelector('.social-' + service);
+      const url = profiles?.[service];
+      if (typeof url !== 'string' || !pattern.test(url)) {
+        current?.remove();
+        continue;
+      }
+      if (current?.href === url) continue;
+      const link = el('a', 'social-' + service, label);
+      link.href = url;
+      link.rel = 'me noopener noreferrer';
+      link.target = '_blank';
+      if (current) current.replaceWith(link);
+      else nav.append(link);
+    }
+  }
+
   async function load(url) {
     const response = await fetch(url, {cache: 'no-cache', referrerPolicy: 'no-referrer',
                                       credentials: 'omit', signal: AbortSignal.timeout(10000)});
     if (!response.ok) throw new Error('Edition unavailable');
     const data = await response.json();
     if (data.version !== 1) return;
+    showProfiles(data.profiles);
     showRates(data.fx);
     render(data.stories);
   }

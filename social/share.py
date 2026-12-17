@@ -21,7 +21,7 @@ def api(url, token, body=None, method=None, version=None):
         body=json.dumps(body).encode()
         headers['Content-Type']='application/json'
     elif isinstance(body,bytes):
-        headers['Content-Type']='application/pdf'
+        headers['Content-Type']=('application/pdf' if method=='PUT' else 'application/x-www-form-urlencoded')
     req=Request(url,data=body,headers=headers,method=method)
     with build_opener(NoRedirect()).open(req, timeout=60) as response:
         payload=response.read()
@@ -95,7 +95,7 @@ REF='refs/heads/fg-social-media'
 def git(*args,data=None):
     return subprocess.check_output(['git',*args],input=data).decode().strip()
 
-def record(key,network,status,folder):
+def read_ledger():
     current=git('ls-remote','--heads','origin',REF)
     parent=current.split()[0] if current else ''
     ledger={}
@@ -104,25 +104,40 @@ def record(key,network,status,folder):
         if git('rev-parse','FETCH_HEAD')!=parent:
             raise RuntimeError('Conflicting publication')
         ledger=json.loads(git('show',parent+':ledger.json'))
-    entry=network+'-'+key
-    if status=='reserved' and entry in ledger:
-        print('Already reserved or published:',entry)
+    if not isinstance(ledger,dict):
+        raise ValueError('Malformed social ledger')
+    return parent,ledger
+
+def record_batch(keys,network,status,folder=None,profile=None):
+    # A briefing is one post. Claim the slot and every source in one fast-forward.
+    parent,ledger=read_ledger()
+    names=[network+'-'+key for key in keys]
+    if status=='reserved' and any(item in ledger for item in names):
+        print('Already reserved or published:',names[0])
         return None
-    ledger[entry]=status
+    if status!='reserved' and any(ledger.get(item)!='reserved' for item in names):
+        raise RuntimeError('Missing reservation')
+    for item in names:
+        ledger[item]=status
+    if profile and status.startswith('sent '):
+        ledger.setdefault('_profiles', {})[network] = profile
     entries=[]
     def add(name,data):
         blob=git('hash-object','-w','--stdin',data=data)
         entries.append('100644 blob '+blob+'\t'+name+'\n')
     add('ledger.json',json.dumps(ledger,sort_keys=True,indent=2).encode())
-    if network=='instagram' and status=='reserved':
+    if folder is not None and network=='instagram' and status=='reserved':
         for i in range(1,4):
             add(str(i)+'.jpg',(folder/f'Instagram-{i}.jpg').read_bytes())
     tree=git('mktree',data=''.join(entries).encode())
     args=['-p',parent] if parent else []
     rev=git('-c','user.name=FG News','-c','user.email=41898282+github-actions[bot]@users.noreply.github.com',
-            'commit-tree',tree,*args,'-m','Social delivery '+entry)
+            'commit-tree',tree,*args,'-m','Social delivery '+names[0])
     git('push','origin',rev+':'+REF)
     return rev
+
+def record(key,network,status,folder):
+    return record_batch([key],network,status,folder)
 
 def main():
     mode=os.getenv('FG_SOCIAL_MODE')

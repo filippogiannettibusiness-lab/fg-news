@@ -29,6 +29,10 @@ Use **Actions → Refresh FG News → Run workflow** on `main`. Leave **publish*
 
 Set the repository Actions variable `FG_RELEASE_STOP` to `yes` to stop further automatic publication. Existing data remains visible. To correct a rolling item, edit its record in the data branch, keeping its URL, and add a dated note to the brief explaining the change and linking to the supporting source. Update the bundled snapshot too if it contains the same item. Older revisions remain in Git.
 
+## Instagram and LinkedIn
+
+The [social briefing](social/ATTIVAZIONE.md) selects three recent stories for a morning or evening carousel. The [workflow](https://github.com/filippogiannettibusiness-lab/fg-news/actions/workflows/briefing.yml) supports credential-free previews and read-only channel checks. Adding the dedicated live secret opts into scheduled public delivery through Buffer. The [single-story tools](social/README.md) remain available separately.
+
 ## Local checks
 
 Use Python 3.11 or newer. The collector uses the standard library.
