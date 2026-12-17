@@ -49,6 +49,22 @@
   },
   "stories": [
     {
+      "source": "Council of the EU",
+      "desk": "Europe",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/",
+      "at": "2026-12-17T10:20:00+00:00",
+      "title": "22nd package of sanctions: EU extends sanctions for three more years and cuts off Russia’s financial networks, revenue streams, and access to the EU",
+      "summary": ""
+    },
+    {
+      "source": "Istat",
+      "desk": "Italy",
+      "url": "https://www.istat.it/en/press-release/house-prices-provisional-q3-2026/",
+      "at": "2026-12-17T10:00:57+00:00",
+      "title": "House prices (provisional)- Q3 2026",
+      "summary": ""
+    },
+    {
       "source": "BIS",
       "desk": "Markets",
       "url": "https://www.bis.org/speeches/20261217-financial-stability-age-ai",
