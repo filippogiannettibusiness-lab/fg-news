@@ -49,6 +49,38 @@
   },
   "stories": [
     {
+      "source": "Council of the EU",
+      "desk": "Europe",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/simplification-council-greenlights-law-to-cut-red-tape-for-small-packaging-producers/",
+      "at": "2026-12-17T16:43:00+00:00",
+      "title": "EU Council greenlights law to cut red tape for small packaging producers",
+      "summary": "The EU Council said it adopted a new regulation suspending extended producer responsibility for small packaging producers."
+    },
+    {
+      "source": "Council of the EU",
+      "desk": "Europe",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/media-advisory-accession-conferences-with-ukraine-republic-of-moldova-and-albania-of-18-december-2026/",
+      "at": "2026-12-17T16:25:00+00:00",
+      "title": "Media advisory - Accession conferences with Ukraine, Republic of Moldova and Albania of 18 December 2026",
+      "summary": ""
+    },
+    {
+      "source": "Federal Reserve",
+      "desk": "Markets",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
+      "at": "2026-12-17T16:00:00+00:00",
+      "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+      "summary": ""
+    },
+    {
+      "source": "Federal Reserve",
+      "desk": "Markets",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
+      "at": "2026-12-17T16:00:00+00:00",
+      "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+      "summary": ""
+    },
+    {
       "source": "Bank of England",
       "desk": "Markets",
       "url": "https://www.bankofengland.co.uk/news/2026/december/the-governor-interview-transcript-17-december-2026",
@@ -78,6 +110,22 @@
       "url": "https://www.bankofengland.co.uk/news/2026/december/mpc-dates-for-2028",
       "at": "2026-12-17T12:00:00+00:00",
       "title": "Monetary Policy Committee dates for 2028",
+      "summary": ""
+    },
+    {
+      "source": "UN News",
+      "desk": "Global",
+      "url": "https://news.un.org/en/story/2026/12/1169019",
+      "at": "2026-12-17T12:00:00+00:00",
+      "title": "Security Council LIVE: From Golan to Gaza, Middle East remains on edge",
+      "summary": ""
+    },
+    {
+      "source": "UN News",
+      "desk": "Global",
+      "url": "https://news.un.org/en/story/2026/12/1169020",
+      "at": "2026-12-17T12:00:00+00:00",
+      "title": "UN rights chief warns of humanitarian catastrophe in besieged Taiz",
       "summary": ""
     },
     {
@@ -798,54 +846,6 @@
       "url": "https://news.un.org/en/story/2026/12/1168998",
       "at": "2026-12-14T12:00:00+00:00",
       "title": "Security Council LIVE: Ukraine under fire",
-      "summary": ""
-    },
-    {
-      "source": "UN News",
-      "desk": "Global",
-      "url": "https://news.un.org/en/story/2026/12/1168997",
-      "at": "2026-12-14T12:00:00+00:00",
-      "title": "Escalating violence in Sudan’s Blue Nile displaces thousands",
-      "summary": ""
-    },
-    {
-      "source": "UN News",
-      "desk": "Global",
-      "url": "https://news.un.org/en/story/2026/12/1168996",
-      "at": "2026-12-14T12:00:00+00:00",
-      "title": "El Niño threatens more than 2 million children in Burundi",
-      "summary": ""
-    },
-    {
-      "source": "UN News",
-      "desk": "Global",
-      "url": "https://news.un.org/en/story/2026/12/1168995",
-      "at": "2026-12-14T12:00:00+00:00",
-      "title": "Serbia: UN official calls for investigation after deadly blast",
-      "summary": ""
-    },
-    {
-      "source": "OpenAI",
-      "desk": "AI",
-      "url": "https://openai.com/index/preserving-human-understanding",
-      "at": "2026-12-14T12:00:00+00:00",
-      "title": "Preserving human understanding in the age of superintelligence",
-      "summary": ""
-    },
-    {
-      "source": "Council of the EU",
-      "desk": "Europe",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/cyber-attacks-council-lists-four-iranian-individuals-and-entity-over-recent-hacks-against-france-and-the-eu/",
-      "at": "2026-12-14T11:21:00+00:00",
-      "title": "EU imposes sanctions on three individuals and one entity",
-      "summary": "The Council attributed cyberattacks on France’s food supply chain to those targeted by the sanctions."
-    },
-    {
-      "source": "Council of the EU",
-      "desk": "Europe",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/human-rights-and-democracy-council-endorses-eu-action-plan-for-2028-2034/",
-      "at": "2026-12-14T11:15:00+00:00",
-      "title": "Human rights and democracy: Council endorses EU Action Plan for 2028-2034",
       "summary": ""
     }
   ]
