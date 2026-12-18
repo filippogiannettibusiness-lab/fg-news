@@ -49,6 +49,14 @@
   },
   "stories": [
     {
+      "source": "US SEC",
+      "desk": "Markets",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
+      "at": "2026-12-18T21:12:39+00:00",
+      "title": "SEC Rescinds Regulation NMS Rules 611 and 610(e)",
+      "summary": ""
+    },
+    {
       "source": "MIT News",
       "desk": "AI",
       "url": "https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218",
@@ -262,6 +270,14 @@
       "url": "https://openai.com/index/market-beyond-your-means",
       "at": "2026-12-18T00:00:00+00:00",
       "title": "Market beyond your means",
+      "summary": ""
+    },
+    {
+      "source": "OpenAI",
+      "desk": "AI",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "at": "2026-12-18T00:00:00+00:00",
+      "title": "From better models to faster inference with Etched",
       "summary": ""
     },
     {
@@ -831,22 +847,6 @@
       "at": "2026-12-15T12:00:00+00:00",
       "title": "Bowman, Introductory Remarks",
       "summary": ""
-    },
-    {
-      "source": "Council of the EU",
-      "desk": "Europe",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/15/council-reaffirms-importance-of-eu-s-maritime-security-strategy/",
-      "at": "2026-12-15T11:36:00+00:00",
-      "title": "EU Council approves conclusions on maritime security strategy",
-      "summary": "The Council reiterated its support for the EU maritime security strategy. Its conclusions cover how the strategy is being put into practice."
-    },
-    {
-      "source": "Council of the EU",
-      "desk": "Europe",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/15/sahel-council-establishes-a-new-eu-security-and-defence-initiative-in-mauritania-and-chad-to-support-their-security-needs/",
-      "at": "2026-12-15T10:05:00+00:00",
-      "title": "EU sets up security initiative in Mauritania and Chad",
-      "summary": "The Council said the programme for Sahel countries, known as EUSDI Sahel, aims to help Mauritania and Chad respond to terrorism, organised crime and irregular migration."
     }
   ],
   "profiles": {
