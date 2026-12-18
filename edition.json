@@ -51,6 +51,54 @@
     {
       "source": "Istat",
       "desk": "Italy",
+      "url": "https://www.istat.it/en/press-release/violence-against-women-from-childhood-to-adulthood-year-2025/",
+      "at": "2026-12-18T13:08:00+00:00",
+      "title": "Violence against women from childhood to adulthood – Year 2025",
+      "summary": ""
+    },
+    {
+      "source": "Council of the EU",
+      "desk": "Europe",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/18/enlargement-eu-and-albania-provisionally-close-negotiations-on-trans-european-networks/",
+      "at": "2026-12-18T12:25:00+00:00",
+      "title": "EU and Albania provisionally close negotiations on trans-European networks",
+      "summary": "According to Council of the EU, the EU and Albania provisionally closed accession negotiations on trans-European networks (chapter 21)."
+    },
+    {
+      "source": "Council of the EU",
+      "desk": "Europe",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/18/guatemala-council-upholds-restrictive-measures-for-another-year/",
+      "at": "2026-12-18T12:00:00+00:00",
+      "title": "Guatemala: Council upholds restrictive measures for another year",
+      "summary": ""
+    },
+    {
+      "source": "Istat",
+      "desk": "Italy",
+      "url": "https://www.istat.it/en/press-release/istat-poverty-statistics-year-2025/",
+      "at": "2026-12-18T11:35:58+00:00",
+      "title": "Istat poverty statistics – Year 2025",
+      "summary": ""
+    },
+    {
+      "source": "Council of the EU",
+      "desk": "Europe",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/18/european-peace-facility-council-adopts-20-million-package-to-support-the-army-of-the-republic-of-north-macedonia/",
+      "at": "2026-12-18T11:20:00+00:00",
+      "title": "EU Council adopts €20 million package to support the Army of the Republic of North Macedonia",
+      "summary": "The EU Council said it adopted the fourth bilateral assistance measure under the European Peace Facility (EPF) to strengthen the operational readiness of the army of the Republic of North Macedonia."
+    },
+    {
+      "source": "Council of the EU",
+      "desk": "Europe",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/18/enlargement-eu-and-moldova-open-negotiations-on-two-remaining-clusters/",
+      "at": "2026-12-18T11:15:00+00:00",
+      "title": "EU and Moldova open negotiations on two remaining clusters",
+      "summary": "According to Council of the EU, the EU and Moldova opened negotiations on the EU acquis related to green agenda and sustainable connectivity (cluster 4) and resources, agriculture and cohesion (cluster 5)."
+    },
+    {
+      "source": "Istat",
+      "desk": "Italy",
       "url": "https://www.istat.it/en/press-release/production-in-the-construction-sector-october-2026/",
       "at": "2026-12-18T10:03:49+00:00",
       "title": "Production in the construction sector – October 2026",
@@ -798,54 +846,6 @@
       "url": "https://www.bis.org/speeches/20261215-introductory-remarks-governing-board-swiss-national-bank-news-conference",
       "at": "2026-12-15T00:00:00+00:00",
       "title": "Introductory remarks by the Governing Board, Swiss National Bank news conference",
-      "summary": ""
-    },
-    {
-      "source": "BIS",
-      "desk": "Markets",
-      "url": "https://www.bis.org/speeches/20261215-continuous-improvement-financial-stability-analysis",
-      "at": "2026-12-15T00:00:00+00:00",
-      "title": "Continuous improvement in financial stability analysis",
-      "summary": ""
-    },
-    {
-      "source": "BIS",
-      "desk": "Markets",
-      "url": "https://www.bis.org/speeches/20261215-knowledge-innovation-role-finance",
-      "at": "2026-12-15T00:00:00+00:00",
-      "title": "From knowledge to innovation - the role of finance",
-      "summary": ""
-    },
-    {
-      "source": "BIS",
-      "desk": "Markets",
-      "url": "https://www.bis.org/speeches/20261215-bank-resilience-age-ai-and-emerging-risks-cryptography",
-      "at": "2026-12-15T00:00:00+00:00",
-      "title": "Bank resilience in the age of AI and emerging risks to cryptography",
-      "summary": ""
-    },
-    {
-      "source": "Council of the EU",
-      "desk": "Europe",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/remarks-by-president-costa-at-the-beginning-of-the-meeting-with-prime-minister-of-canada-mark-carney-and-president-of-the-european-commission-ursula-von-der-leyen/",
-      "at": "2026-12-14T22:40:00+00:00",
-      "title": "Remarks by President Costa at the beginning of the meeting with Prime Minister of Canada, Mark Carney, and President of the European Commission, Ursula von der Leyen",
-      "summary": ""
-    },
-    {
-      "source": "Fed speeches",
-      "desk": "Markets",
-      "url": "https://www.federalreserve.gov/newsevents/testimony/bowman20261215a.htm",
-      "at": "2026-12-14T21:00:00+00:00",
-      "title": "Bowman, Supervision and Regulation",
-      "summary": ""
-    },
-    {
-      "source": "Council of the EU",
-      "desk": "Europe",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/european-council-of-16-december-2026-invitation-letter-by-president-antonio-costa-to-the-members-of-the-european-council/",
-      "at": "2026-12-14T20:00:00+00:00",
-      "title": "European Council of 16 December 2026 - Invitation letter by President António Costa to the members of the European Council",
       "summary": ""
     }
   ]
