@@ -49,11 +49,43 @@
   },
   "stories": [
     {
+      "source": "MIT News",
+      "desk": "AI",
+      "url": "https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218",
+      "at": "2026-12-18T16:00:00+00:00",
+      "title": "Concerto Biosciences is tapping into the power of microbial communities",
+      "summary": ""
+    },
+    {
+      "source": "Fed speeches",
+      "desk": "Markets",
+      "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261218a.htm",
+      "at": "2026-12-18T16:00:00+00:00",
+      "title": "Bowman, Opening Remarks",
+      "summary": ""
+    },
+    {
+      "source": "Council of the EU",
+      "desk": "Europe",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/18/council-approves-eu-uk-fishing-deal-for-2027/",
+      "at": "2026-12-18T15:35:00+00:00",
+      "title": "EU Council approves EU-UK fishing deal for 2027",
+      "summary": "The EU Council said it approved EU-UK agreement on fishing opportunities for jointly managed stocks for 2027."
+    },
+    {
       "source": "ECB",
       "desk": "Markets",
       "url": "https://www.ecb.europa.eu/press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
       "at": "2026-12-18T14:00:00+00:00",
       "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+      "summary": ""
+    },
+    {
+      "source": "US SEC",
+      "desk": "Markets",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-135-sec-publishes-updated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-offerings",
+      "at": "2026-12-18T13:50:00+00:00",
+      "title": "SEC Publishes Updated Market Statistics, Highlighting Increases in Proceeds Raised From IPO and Follow-On Offerings",
       "summary": ""
     },
     {
@@ -78,6 +110,22 @@
       "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/18/guatemala-council-upholds-restrictive-measures-for-another-year/",
       "at": "2026-12-18T12:00:00+00:00",
       "title": "Guatemala: Council upholds restrictive measures for another year",
+      "summary": ""
+    },
+    {
+      "source": "UN News",
+      "desk": "Global",
+      "url": "https://news.un.org/en/story/2026/12/1169027",
+      "at": "2026-12-18T12:00:00+00:00",
+      "title": "Afghanistan: ‘More and more children are going to die’ as clinics close",
+      "summary": ""
+    },
+    {
+      "source": "UN News",
+      "desk": "Global",
+      "url": "https://news.un.org/en/story/2026/12/1169025",
+      "at": "2026-12-18T12:00:00+00:00",
+      "title": "Anti-migrant sentiment growing worldwide: IOM chief",
       "summary": ""
     },
     {
@@ -143,6 +191,14 @@
       "at": "2026-12-18T09:00:00+00:00",
       "title": "Turnover of industry and services – October 2026",
       "summary": "Istat reported that in September 2026 the calendar adjusted industry turnover index was up 5.6% in value year over year."
+    },
+    {
+      "source": "OpenAI",
+      "desk": "AI",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "at": "2026-12-18T08:00:00+00:00",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "summary": ""
     },
     {
       "source": "BIS",
@@ -790,62 +846,6 @@
       "url": "https://openai.com/index/enterprise-ai-in-2027",
       "at": "2026-12-15T06:00:00+00:00",
       "title": "AI use is accelerating. So is the gap between companies.",
-      "summary": ""
-    },
-    {
-      "source": "BIS",
-      "desk": "Markets",
-      "url": "https://www.bis.org/speeches/20261215-modernising-uk-financial-markets-experimentation-adoption",
-      "at": "2026-12-15T00:00:00+00:00",
-      "title": "Modernising UK financial markets - from experimentation to adoption",
-      "summary": ""
-    },
-    {
-      "source": "BIS",
-      "desk": "Markets",
-      "url": "https://www.bis.org/speeches/20261215-address-africanenda-foundation-siips-2026-report-launch",
-      "at": "2026-12-15T00:00:00+00:00",
-      "title": "Address - AfricaNenda Foundation SIIPS 2026 Report launch",
-      "summary": ""
-    },
-    {
-      "source": "BIS",
-      "desk": "Markets",
-      "url": "https://www.bis.org/speeches/20261215-supervisory-perspective-innovation-resilience-and-public-trust",
-      "at": "2026-12-15T00:00:00+00:00",
-      "title": "A supervisory perspective on innovation, resilience and public trust",
-      "summary": ""
-    },
-    {
-      "source": "BIS",
-      "desk": "Markets",
-      "url": "https://www.bis.org/speeches/20261215-banking-sector-resilience-and-risks-financial-stability",
-      "at": "2026-12-15T00:00:00+00:00",
-      "title": "Banking sector resilience and risks to financial stability",
-      "summary": ""
-    },
-    {
-      "source": "BIS",
-      "desk": "Markets",
-      "url": "https://www.bis.org/speeches/20261215-central-bank-eswatini-foreign-exchange-support-and-retail-bond-programmes",
-      "at": "2026-12-15T00:00:00+00:00",
-      "title": "The Central Bank of Eswatini Foreign Exchange Support and Retail Bond Programmes",
-      "summary": ""
-    },
-    {
-      "source": "BIS",
-      "desk": "Markets",
-      "url": "https://www.bis.org/speeches/20261215-future-money-and-finance-europe",
-      "at": "2026-12-15T00:00:00+00:00",
-      "title": "The future of money and finance in Europe",
-      "summary": ""
-    },
-    {
-      "source": "BIS",
-      "desk": "Markets",
-      "url": "https://www.bis.org/speeches/20261215-remarks-annual-financial-markets-cocktail-function",
-      "at": "2026-12-15T00:00:00+00:00",
-      "title": "Remarks at the Annual Financial Markets Cocktail Function",
       "summary": ""
     }
   ]
