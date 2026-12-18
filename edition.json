@@ -201,6 +201,14 @@
       "summary": ""
     },
     {
+      "source": "OpenAI",
+      "desk": "AI",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "at": "2026-12-18T08:00:00+00:00",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "summary": ""
+    },
+    {
       "source": "BIS",
       "desk": "Markets",
       "url": "https://www.bis.org/speeches/20261218-monetary-policy-age-ai-and-supply-shocks",
@@ -222,6 +230,14 @@
       "url": "https://www.bis.org/speeches/20261218-we-have-kept-policy-rate-unchanged",
       "at": "2026-12-18T00:00:00+00:00",
       "title": "We have kept the policy rate unchanged",
+      "summary": ""
+    },
+    {
+      "source": "OpenAI",
+      "desk": "AI",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "at": "2026-12-18T00:00:00+00:00",
+      "title": "Market beyond your means",
       "summary": ""
     },
     {
@@ -831,22 +847,10 @@
       "at": "2026-12-15T09:20:00+00:00",
       "title": "European Peace Facility: Council adopts assistance measures for Bosnia and Herzegovina, Ghana and Montenegro worth €95 million",
       "summary": ""
-    },
-    {
-      "source": "Council of the EU",
-      "desk": "Europe",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/15/enlargement-eu-and-albania-provisionally-close-negotiations-on-intellectual-property-law-and-fisheries-and-aquaculture/",
-      "at": "2026-12-15T08:26:00+00:00",
-      "title": "Albania and EU provisionally close two chapters in membership talks",
-      "summary": "The Council said negotiations on intellectual property law and fisheries and aquaculture had provisionally closed. These are chapters 7 and 13 of Albania’s EU accession talks."
-    },
-    {
-      "source": "OpenAI",
-      "desk": "AI",
-      "url": "https://openai.com/index/enterprise-ai-in-2027",
-      "at": "2026-12-15T06:00:00+00:00",
-      "title": "AI use is accelerating. So is the gap between companies.",
-      "summary": ""
     }
-  ]
+  ],
+  "profiles": {
+    "instagram": "https://www.instagram.com/fgnews24/",
+    "linkedin": "https://www.linkedin.com/company/147138527/"
+  }
 }
