@@ -97,30 +97,27 @@ def release(rows, now, provider, channels, folder):
     _, ledger = share.read_ledger()
     issue = now.astimezone(ROME)
     slot = 'briefing-' + issue.strftime('%Y%m%d') + ('-am' if issue.hour < 12 else '-pm')
-    plans = {}
-    for network in channels:
-        prefix = network + '-'
-        if prefix + slot in ledger:
-            note(f'{network} · fascia già registrata. Nessun reinvio.')
-            continue
-        seen = {key[len(prefix):] for key in ledger if key.startswith(prefix)}
-        chosen = select(rows, now, seen)
-        if not chosen:
-            note(f'{network} · meno di tre notizie nuove nelle ultime 24 ore. Nessun invio.')
-            continue
-        keys = (slot, *(identity(r['url']) for r in chosen))
-        plans.setdefault(keys, (chosen, []))[1].append(network)
-
+    # One edition per slot. Never reselect different stories for a missing
+    # channel if its peer already claimed this slot on an earlier run.
+    if any(f'{network}-{slot}' in ledger for network in channels):
+        note('Fascia già registrata. Nessun reinvio.')
+        return
+    seen = {key.split('-', 1)[1] for key in ledger
+            if '-' in key and key.split('-', 1)[0] in channels}
+    chosen = select(rows, now, seen)
+    if not chosen:
+        note('Meno di tre notizie nuove nelle ultime 24 ore. Nessun invio.')
+        return
+    keys = (slot, *(identity(r['url']) for r in chosen))
+    dest = folder / '-'.join(channels)
+    title = compose(chosen, dest, issue)
     failures = []
-    for keys, (chosen, networks) in plans.items():
-        dest = folder / '-'.join(networks)
-        title = compose(chosen, dest, issue)
-        for network in networks:
-            try:
-                deliver(network, keys, dest, title, provider, channels[network])
-            except Exception as exc:
-                note(f'**{network}** · {describe(exc)}')
-                failures.append(network)
+    for network, channel in channels.items():
+        try:
+            deliver(network, keys, dest, title, provider, channel)
+        except Exception as exc:
+            note(f'**{network}** · {describe(exc)}')
+            failures.append(network)
     if failures:
         raise SetupError('Invio non confermato. Controlla i canali e ledger.json su fg-social-media.')
 

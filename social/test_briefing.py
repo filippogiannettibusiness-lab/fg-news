@@ -69,6 +69,8 @@ class Edition(unittest.TestCase):
             self.assertNotIn('https://', (folder / 'instagram.txt').read_text())
             for row in rows:
                 self.assertIn(row['url'], (folder / 'linkedin.txt').read_text())
+                self.assertIn(row['title'], (folder / 'instagram.txt').read_text())
+                self.assertIn(row['source'], (folder / 'instagram.txt').read_text())
             self.assertEqual(len(list(folder.glob('*.jpg'))), 3)
             self.assertTrue((folder / 'LinkedIn.pdf').read_bytes().startswith(b'%PDF'))
             client = buffer.Buffer('test')
@@ -178,6 +180,23 @@ class Profiles(unittest.TestCase):
 
 
 class Ledger(unittest.TestCase):
+    def test_one_edition_even_when_histories_differ(self):
+        rows = stories()
+        old = briefing.identity(rows[0]['url'])
+        ledger = {'linkedin-' + old: 'sent previous'}
+        with patch.object(share, 'read_ledger', return_value=('', ledger)), \
+                patch.object(runner, 'compose', return_value='Title') as compose, \
+                patch.object(runner, 'deliver') as deliver:
+            runner.release(rows, NOW, Mock(), TARGETS, Path('out'))
+            compose.assert_called_once()
+            self.assertEqual(deliver.call_count, 2)
+            first, second = deliver.call_args_list
+            self.assertEqual(first.args[1:4], second.args[1:4])
+            self.assertNotIn(old, first.args[1])
+            ledger['linkedin-' + first.args[1][0]] = 'sent linked'
+            runner.release(rows, NOW, Mock(), TARGETS, Path('out'))
+            self.assertEqual(deliver.call_count, 2)
+
     @patch.dict(os.environ, {}, clear=True)
     def test_real_git_partial_delivery_and_rerun(self):
         with tempfile.TemporaryDirectory() as tmp, chdir(tmp), patch.object(runner, 'compose', return_value='Title'):

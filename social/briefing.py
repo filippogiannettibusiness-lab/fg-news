@@ -107,7 +107,8 @@ def compose(rows, folder, issue):
                 fit(line, summary, 974, 1196, 'Body', 43, 29, body)
         c.showPage()
         alt.append(f"{desk}. {headline} {summary} — {source}, {local:%d %b %Y}, {when}")
-        instagram.append(f"{desk} · {source}\n{summary or headline}")
+        instagram.append(f"{desk} · {headline}\n{source}" +
+                         (f"\n{summary}" if summary and summary != headline else ""))
         linkedin.append(f"{desk} · {headline}\n{source} · {row['url']}")
     export(c, target, folder)
     instagram.append('Full coverage at FG News.')
