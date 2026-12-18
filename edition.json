@@ -1,53 +1,61 @@
 {
   "version": 1,
   "fx": {
-    "day": "2026-12-17",
-    "previous": "2026-12-16",
-    "checked": "2026-12-17T15:20:42.833058+00:00",
+    "day": "2026-12-18",
+    "previous": "2026-12-17",
+    "checked": "2026-12-18T15:19:10.681443+00:00",
     "quotes": [
       {
         "code": "USD",
-        "rate": "1.0711",
-        "pct": "+0.07"
+        "rate": "1.0704",
+        "pct": "-0.07"
       },
       {
         "code": "GBP",
-        "rate": "0.83848",
-        "pct": "-0.04"
+        "rate": "0.83648",
+        "pct": "-0.24"
       },
       {
         "code": "JPY",
-        "rate": "172.65",
-        "pct": "-0.44"
+        "rate": "172.87",
+        "pct": "+0.13"
       },
       {
         "code": "CHF",
-        "rate": "0.9302",
-        "pct": "-0.26"
+        "rate": "0.9293",
+        "pct": "-0.10"
       },
       {
         "code": "CAD",
-        "rate": "1.5465",
-        "pct": "+0.03"
+        "rate": "1.5453",
+        "pct": "-0.08"
       },
       {
         "code": "AUD",
-        "rate": "1.6631",
-        "pct": "-0.55"
+        "rate": "1.6548",
+        "pct": "-0.50"
       },
       {
         "code": "CNY",
-        "rate": "7.1818",
-        "pct": "-0.03"
+        "rate": "7.1757",
+        "pct": "-0.08"
       },
       {
         "code": "SEK",
-        "rate": "11.3355",
-        "pct": "-0.29"
+        "rate": "11.283",
+        "pct": "-0.46"
       }
     ]
   },
   "stories": [
+    {
+      "source": "ECB",
+      "desk": "Markets",
+      "url": "https://www.ecb.europa.eu/press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
+      "at": "2026-12-18T14:00:00+00:00",
+      "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+      "summary": ""
+    },
     {
       "source": "Istat",
       "desk": "Italy",
@@ -135,6 +143,30 @@
       "at": "2026-12-18T09:00:00+00:00",
       "title": "Turnover of industry and services – October 2026",
       "summary": "Istat reported that in September 2026 the calendar adjusted industry turnover index was up 5.6% in value year over year."
+    },
+    {
+      "source": "BIS",
+      "desk": "Markets",
+      "url": "https://www.bis.org/speeches/20261218-monetary-policy-age-ai-and-supply-shocks",
+      "at": "2026-12-18T00:00:00+00:00",
+      "title": "Monetary policy in the age of AI and supply shocks",
+      "summary": ""
+    },
+    {
+      "source": "BIS",
+      "desk": "Markets",
+      "url": "https://www.bis.org/speeches/20261218-trading-room-bank-france-100-years-old-100-years-heart-markets-building-trust",
+      "at": "2026-12-18T00:00:00+00:00",
+      "title": "The trading room at the Bank of France is 100 years old – “100 years at the heart of the markets, building trust”",
+      "summary": ""
+    },
+    {
+      "source": "BIS",
+      "desk": "Markets",
+      "url": "https://www.bis.org/speeches/20261218-we-have-kept-policy-rate-unchanged",
+      "at": "2026-12-18T00:00:00+00:00",
+      "title": "We have kept the policy rate unchanged",
+      "summary": ""
     },
     {
       "source": "MIT News",
@@ -814,38 +846,6 @@
       "url": "https://www.bis.org/speeches/20261215-remarks-annual-financial-markets-cocktail-function",
       "at": "2026-12-15T00:00:00+00:00",
       "title": "Remarks at the Annual Financial Markets Cocktail Function",
-      "summary": ""
-    },
-    {
-      "source": "BIS",
-      "desk": "Markets",
-      "url": "https://www.bis.org/speeches/20261215-monetary-policy-decision",
-      "at": "2026-12-15T00:00:00+00:00",
-      "title": "Monetary Policy Decision",
-      "summary": ""
-    },
-    {
-      "source": "BIS",
-      "desk": "Markets",
-      "url": "https://www.bis.org/speeches/20261215-opening-remarks-16th-workshop-exchange-rates",
-      "at": "2026-12-15T00:00:00+00:00",
-      "title": "Opening remarks - 16th workshop on exchange rates",
-      "summary": ""
-    },
-    {
-      "source": "BIS",
-      "desk": "Markets",
-      "url": "https://www.bis.org/speeches/20261215-keynote-address-standard-chartered-banks-annual-global-research-briefing",
-      "at": "2026-12-15T00:00:00+00:00",
-      "title": "Keynote address - Standard Chartered Bank’s Annual Global Research Briefing",
-      "summary": ""
-    },
-    {
-      "source": "BIS",
-      "desk": "Markets",
-      "url": "https://www.bis.org/speeches/20261215-introductory-remarks-governing-board-swiss-national-bank-news-conference",
-      "at": "2026-12-15T00:00:00+00:00",
-      "title": "Introductory remarks by the Governing Board, Swiss National Bank news conference",
       "summary": ""
     }
   ]
