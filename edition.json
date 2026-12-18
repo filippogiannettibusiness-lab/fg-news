@@ -49,6 +49,22 @@
   },
   "stories": [
     {
+      "source": "ECB",
+      "desk": "Markets",
+      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
+      "at": "2026-12-18T09:00:00+00:00",
+      "title": "ECB wage tracker at 2.7% in 2027",
+      "summary": ""
+    },
+    {
+      "source": "Istat",
+      "desk": "Italy",
+      "url": "https://www.istat.it/en/press-release/turnover-of-industry-and-services-october-2026/",
+      "at": "2026-12-18T09:00:00+00:00",
+      "title": "Turnover of industry and services – October 2026",
+      "summary": "Istat reported that in September 2026 the calendar adjusted industry turnover index was up 5.6% in value year over year."
+    },
+    {
       "source": "MIT News",
       "desk": "AI",
       "url": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217",
@@ -830,22 +846,6 @@
       "url": "https://openai.com/index/meet-skydive",
       "at": "2026-12-14T18:00:00+00:00",
       "title": "Meet Skydive",
-      "summary": ""
-    },
-    {
-      "source": "OpenAI",
-      "desk": "AI",
-      "url": "https://openai.com/index/is-insurance-the-answer",
-      "at": "2026-12-14T18:00:00+00:00",
-      "title": "Is insurance the answer?",
-      "summary": ""
-    },
-    {
-      "source": "US SEC",
-      "desk": "Markets",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee",
-      "at": "2026-12-14T16:45:00+00:00",
-      "title": "SEC Approves 2027 PCAOB Budget and Accounting Support Fee",
       "summary": ""
     }
   ]
