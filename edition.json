@@ -49,6 +49,30 @@
   },
   "stories": [
     {
+      "source": "Istat",
+      "desk": "Italy",
+      "url": "https://www.istat.it/en/press-release/production-in-the-construction-sector-october-2026/",
+      "at": "2026-12-18T10:03:49+00:00",
+      "title": "Production in the construction sector – October 2026",
+      "summary": "Istat reported that in October 2026, the index of production in construction increased by 0.6% over September and decreased by 1.8% year over year."
+    },
+    {
+      "source": "Bank of England",
+      "desk": "Markets",
+      "url": "https://www.bankofengland.co.uk/news/2026/december/pra-fca-and-lloyds-implement-coordinated-approach-to-appointments-for-the-lloyds-market",
+      "at": "2026-12-18T10:00:00+00:00",
+      "title": "PRA, FCA and Lloyd’s implement coordinated approach to appointments for the Lloyd’s market",
+      "summary": ""
+    },
+    {
+      "source": "Council of the EU",
+      "desk": "Europe",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/18/enlargement-eu-opens-accession-negotiations-with-ukraine-on-the-remaining-two-clusters/",
+      "at": "2026-12-18T09:30:00+00:00",
+      "title": "EU opens accession negotiations with Ukraine on the remaining two clusters",
+      "summary": "According to Council of the EU, the EU and Ukraine opened negotiations on the EU acquis related to green agenda and sustainable connectivity (cluster 4) and resources, agriculture and cohesion (cluster 5)."
+    },
+    {
       "source": "ECB",
       "desk": "Markets",
       "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
@@ -822,30 +846,6 @@
       "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/european-council-of-16-december-2026-invitation-letter-by-president-antonio-costa-to-the-members-of-the-european-council/",
       "at": "2026-12-14T20:00:00+00:00",
       "title": "European Council of 16 December 2026 - Invitation letter by President António Costa to the members of the European Council",
-      "summary": ""
-    },
-    {
-      "source": "OpenAI",
-      "desk": "AI",
-      "url": "https://openai.com/index/norad-tracks-santa-2026",
-      "at": "2026-12-14T20:00:00+00:00",
-      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "summary": ""
-    },
-    {
-      "source": "MIT News",
-      "desk": "AI",
-      "url": "https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214",
-      "at": "2026-12-14T18:00:00+00:00",
-      "title": "Dan Huttenlocher to step down as dean of the MIT Schwarzman College of Computing",
-      "summary": ""
-    },
-    {
-      "source": "OpenAI",
-      "desk": "AI",
-      "url": "https://openai.com/index/meet-skydive",
-      "at": "2026-12-14T18:00:00+00:00",
-      "title": "Meet Skydive",
       "summary": ""
     }
   ]
