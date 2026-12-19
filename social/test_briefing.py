@@ -48,6 +48,24 @@ class Edition(unittest.TestCase):
         seen = {briefing.identity(rows[0]['url'].rstrip('/'))}
         self.assertEqual(briefing.select(rows, NOW, seen), [rows[1], rows[2], rows[3]])
 
+    def test_briefing_photos(self):
+        from social.newsroom import CREDITS, PHOTOS, select_photo, copy_for
+        used = set()
+        for row in briefing.select(stories(), NOW):
+            self.assertIn(select_photo(row, used), CREDITS)
+            self.assertEqual(copy_for(row)[0], row['title'])
+        for key in CREDITS:
+            self.assertEqual((PHOTOS / (key + '.jpg')).read_bytes()[:2], bytes([255, 216]))
+
+    def test_select_consequential_stories(self):
+        sample = stories()
+        sample[0]['title'] = 'Media advisory for the winter meeting'
+        sample[3]['title'] = 'Wage growth in Europe reaches 3%'
+        result = briefing.select(sample, NOW)
+        self.assertEqual(result[0], sample[3])
+        self.assertNotIn(sample[0], result)
+        self.assertNotIn(sample[3], briefing.select(sample, NOW, {briefing.identity(sample[3]['url'])}))
+
     def test_invalid_metadata_and_duplicates(self):
         rows = stories()
         for bad in [{'url': 'https://example.net/'}, {'desk': 'Global'}, {'source': 'Unknown'},

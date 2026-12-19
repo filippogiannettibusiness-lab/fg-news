@@ -6,7 +6,8 @@ from zoneinfo import ZoneInfo
 
 from refresh import FEEDS, SENSITIVE, canonical, identifier, timestamp
 from social.prepare import identity
-from social.render import AQUA, CREAM, GOLD, GREY, INK, RED, Canvas, artwork, export, fonts, tools
+from social.render import AQUA, CREAM, GOLD, GREY, INK, RED, Canvas, export, fonts, tools
+from social.newsroom import CREDITS, ROUTINE, copy_for, draw_photo, priority, select_photo, topic
 
 HOME = 'https://filippogiannettibusiness-lab.github.io/fg-news/'
 ROME = ZoneInfo('Europe/Rome')
@@ -32,19 +33,22 @@ def suitable(row, now):
 
 
 def select(rows, now, seen=()):
-    """Keep the freshest headlines and vary desks. No guesses for missing summaries."""
-    pool = sorted((r for r in rows if suitable(r, now)),
-                  key=lambda r: timestamp(r['at']), reverse=True)
+    """Prioritise consequential stories and avoid repeating a desk or topic."""
+    pool = sorted((r for r in rows if suitable(r, now) and not ROUTINE.search(r["title"])),
+                  key=lambda r: (priority(r, now), timestamp(r['at'])), reverse=True)
     used, titles, desks = set(seen), set(), set()
-    selected = []
-    for diversify in (True, False):
+    selected, topics = [], set()
+    for diversify in (2, 1, 0):
         for row in pool:
             key, label = identity(row['url']), identifier(row['title'])
             if key in used or label in titles or (diversify and row['desk'] in desks):
                 continue
+            if diversify == 2 and topic(row) in topics:
+                continue
             used.add(key)
             titles.add(label)
             desks.add(row['desk'])
+            topics.add(topic(row))
             selected.append(row)
             if len(selected) == 3:
                 return selected
@@ -65,7 +69,7 @@ def fit(line, text, top, bottom, face, maximum, minimum, color):
                 fonts.stringWidth(t, face, size) <= 940 for t in lines):
             for i, t in enumerate(lines):
                 line(t, 68, top + round(size * .84) + i * step, size, face, color)
-            return
+            return top + step * len(lines)
     raise ValueError('Unsafe layout')
 
 
@@ -79,43 +83,48 @@ def compose(rows, folder, issue):
     c = Canvas(str(target), pagesize=(540, 675))
     c.setTitle(title)
     c.setAuthor('FG News')
-    alt, instagram, linkedin = [], [title], [title]
+    alt, instagram, linkedin, used = [], [], [], set()
     for i, row in enumerate(rows, 1):
         head, line, box, _ = tools(c, row)
         local = timestamp(row['at']).astimezone(ROME)
-        when = local.strftime('%H:%M %Z')
-        desk, headline, source = row['desk'], row['title'], row['source']
-        summary = row['summary']
-        if i == 1:
-            head(i)
-            c.drawImage(str(artwork(row, folder)), 0, 707, width=1080, height=463, mask='auto')
-            line(title.rsplit(' · ', 1)[-1].upper(), 68, 725, 34, 'Bold', RED)
-            more = len(headline) <= 68 and len({r['desk'] for r in rows}) == 3
-            fit(line, headline, 775, 1095 if more else 1187, 'Serif', 104, 44, INK)
-            if more:
-                line('Also inside   /   ' + '   /   '.join(r['desk'] for r in rows[1:]),
-                     68, 1160, 40, 'Body', GREY)
-        else:
-            dark = i == 2
-            fg, accent, body = (CREAM, GOLD, AQUA) if dark else (INK, RED, GREY)
-            head(i, dark, when)
-            line(desk, 61, 442, 246, 'Serif', accent)
-            box(68, 525, 944, 5, accent)
-            show_summary = bool(summary) and len(summary) <= 175
-            fit(line, headline, 588, 956 if show_summary else 1175, 'Serif', 97, 44, fg)
-            if show_summary:
-                fit(line, summary, 974, 1196, 'Body', 43, 29, body)
+        source = row['source']
+        headline, context, label = copy_for(row)
+        key = select_photo(row, used)
+        author, subject = CREDITS[key]
+        dark = i == 2
+        fg, accent, body = (CREAM, GOLD, AQUA) if dark else (INK, RED, GREY)
+        head(i, dark, label)
+        draw_photo(c, key, 141, 488)
+        line('Illustrative photo   /   ' + author + '   /   Unsplash', 68, 672, 27, 'Body', body)
+        box(68, 710, 65, 8, accent)
+        line('0' + str(i) + '    ' + ('MORNING' if issue.hour < 12 else 'EVENING') + ' BRIEFING',
+             156, 727, 30, 'Bold', accent)
+        show = bool(context) and len(context) <= 187 and len(headline) <= 105
+        top = fit(line, headline, 765, 1000 if show else 1190,
+                  'Serif', 88 if show else 99, 41, fg)
+        if show:
+            try:
+                fit(line, context, top + 23, 1196, 'Body', 43, 30, body)
+            except ValueError:
+                # The full source remains linked even if a long word will not fit.
+                pass
         c.showPage()
-        alt.append(f"{desk}. {headline} {summary} — {source}, {local:%d %b %Y}, {when}")
-        instagram.append(f"{desk} · {headline}\n{source}" +
-                         (f"\n{summary}" if summary and summary != headline else ""))
-        linkedin.append(f"{desk} · {headline}\n{source} · {row['url']}")
+        alt.append(f"{label}. {headline} {context} — {source}, {local:%d %b %Y}. Photo: {subject}.")
+        detail = ('\n' + context) if context else ''
+        instagram.append(f"{headline}{detail}\n{source} · {local:%d %b}")
+        linkedin.append(f"{headline}{detail}\n{source} · {row['url']}")
     export(c, target, folder)
-    instagram.append('Full coverage at FG News.')
+    instagram.append('FG News   /   ' + issue.strftime('%d %b %Y') + '  ·  @fgnews24')
     linkedin.append('More from FG News\n' + HOME)
     for service, parts in [('instagram', instagram), ('linkedin', linkedin)]:
+        cap = 2100 if service == 'instagram' else 2800
+        # Always keep each primary source. Shorten supporting copy first.
+        for j in (2, 1, 0):
+            if len('\n\n'.join(parts)) <= cap:
+                break
+            parts[j] = parts[j].split('\n')[0] + '\n' + parts[j].split('\n')[-1]
         caption = '\n\n'.join(parts)
-        if len(caption) > (2100 if service == 'instagram' else 2800):
+        if len(caption) > cap:
             raise ValueError('Caption too long')
         (folder / f'{service}.txt').write_text(caption + '\n')
     for name, value in [('sources', rows), ('alt', alt)]:
