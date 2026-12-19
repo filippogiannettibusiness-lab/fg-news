@@ -49,6 +49,14 @@
   },
   "stories": [
     {
+      "source": "UN News",
+      "desk": "Global",
+      "url": "https://news.un.org/en/story/2026/12/1169022",
+      "at": "2026-12-19T12:00:00+00:00",
+      "title": "Deepfakes: When proving the truth becomes harder than creating a lie",
+      "summary": ""
+    },
+    {
       "source": "US SEC",
       "desk": "Markets",
       "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
@@ -150,6 +158,22 @@
       "url": "https://news.un.org/en/story/2026/12/1169031",
       "at": "2026-12-18T12:00:00+00:00",
       "title": "Guterres urges continued UN reform as he presents final UN80 progress report",
+      "summary": ""
+    },
+    {
+      "source": "UN News",
+      "desk": "Global",
+      "url": "https://news.un.org/en/story/2026/12/1169035",
+      "at": "2026-12-18T12:00:00+00:00",
+      "title": "Newborn dies from extreme cold as storms batter displacement sites in Gaza",
+      "summary": ""
+    },
+    {
+      "source": "UN News",
+      "desk": "Global",
+      "url": "https://news.un.org/en/story/2026/12/1169034",
+      "at": "2026-12-18T12:00:00+00:00",
+      "title": "Lebanon warns of ‘vacuum we must avoid’ as UN peacekeepers prepare to leave",
       "summary": ""
     },
     {
@@ -822,30 +846,6 @@
       "url": "https://news.un.org/en/story/2026/12/1169006",
       "at": "2026-12-15T12:00:00+00:00",
       "title": "Security Council LIVE: ‘Libya must not become an arena for external conflict’",
-      "summary": ""
-    },
-    {
-      "source": "UN News",
-      "desk": "Global",
-      "url": "https://news.un.org/en/story/2026/12/1169005",
-      "at": "2026-12-15T12:00:00+00:00",
-      "title": "AI is outpacing the rules, UN chief warns as global internet forum opens in Nairobi",
-      "summary": ""
-    },
-    {
-      "source": "UN News",
-      "desk": "Global",
-      "url": "https://news.un.org/en/story/2026/12/1169003",
-      "at": "2026-12-15T12:00:00+00:00",
-      "title": "Child homicide rates in Latin America and Caribbean triple global average",
-      "summary": ""
-    },
-    {
-      "source": "Fed speeches",
-      "desk": "Markets",
-      "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261215a.htm",
-      "at": "2026-12-15T12:00:00+00:00",
-      "title": "Bowman, Introductory Remarks",
       "summary": ""
     }
   ],
