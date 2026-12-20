@@ -49,6 +49,38 @@
   },
   "stories": [
     {
+      "source": "DW",
+      "desk": "Global",
+      "url": "https://www.dw.com/en/companies-exploit-lack-of-labor-rights-for-remote-workers-in-pakistan/a-80253549",
+      "at": "2026-12-20T12:52:00+00:00",
+      "title": "Companies exploit lack of labor rights for remote workers in Pakistan",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/20/eisenkots-gaza-strategy-mixes-trump-diplomacy-with-renewed-war-threats",
+      "at": "2026-12-20T12:46:41+00:00",
+      "title": "Eisenkot’s Gaza strategy mixes Trump diplomacy with renewed war threats",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/20/drone-attack-in-sudan-kills-13-civilians-rights-group-says",
+      "at": "2026-12-20T12:33:11+00:00",
+      "title": "Drone attack in Sudan kills 13 civilians, rights group says",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/20/how-severe-is-irans-energy-crisis-as-winter-sets-in",
+      "at": "2026-12-20T12:08:06+00:00",
+      "title": "How severe is Iran’s energy crisis as winter sets in?",
+      "summary": ""
+    },
+    {
       "source": "Al Jazeera",
       "desk": "Global",
       "url": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies",
@@ -806,38 +838,6 @@
       "url": "https://www.bis.org/speeches/20261217-address-12th-meeting-national-payment-system-committee",
       "at": "2026-12-17T00:00:00+00:00",
       "title": "Address - 12th meeting of the National Payment System Committee",
-      "summary": ""
-    },
-    {
-      "source": "BIS",
-      "desk": "Markets",
-      "url": "https://www.bis.org/speeches/20261217-introductory-remarks-financial-stability-board-outreach-event-consultation-report-regulatory-and-supervisory",
-      "at": "2026-12-17T00:00:00+00:00",
-      "title": "Introductory remarks - Financial Stability Board outreach event on the Consultation Report for Regulatory and Supervisory Modernisation",
-      "summary": ""
-    },
-    {
-      "source": "BIS",
-      "desk": "Markets",
-      "url": "https://www.bis.org/speeches/20261217-cross-currents-us-economy-and-outlook-monetary-policy",
-      "at": "2026-12-17T00:00:00+00:00",
-      "title": "Cross currents in the US economy and outlook for monetary policy",
-      "summary": ""
-    },
-    {
-      "source": "WTO",
-      "desk": "Global",
-      "url": "https://www.wto.org/english/news_e/news26_e/dsb_17dec26_587_e.htm",
-      "at": "2026-12-17T00:00:00+00:00",
-      "title": "Panel to review additional duties imposed by the United States on products from Brazil",
-      "summary": ""
-    },
-    {
-      "source": "Council of the EU",
-      "desk": "Europe",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/remarks-by-president-antonio-costa-at-the-press-conference-following-the-european-council-meeting-of-16-december-2026/",
-      "at": "2026-12-16T23:00:00+00:00",
-      "title": "Remarks by President António Costa at the press conference following the European Council meeting of 16 December 2026",
       "summary": ""
     },
     {
