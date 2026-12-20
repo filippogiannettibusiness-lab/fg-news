@@ -96,7 +96,8 @@ def deliver(network, keys, folder, title, provider, channel):
 def release(rows, now, provider, channels, folder):
     _, ledger = share.read_ledger()
     issue = now.astimezone(ROME)
-    slot = 'briefing-' + issue.strftime('%Y%m%d') + ('-am' if issue.hour < 12 else '-pm')
+    # A delayed morning run can recover at midday without consuming the evening slot.
+    slot = 'briefing-' + issue.strftime('%Y%m%d') + ('-am' if issue.hour < 16 else '-pm')
     # One edition per slot. Never reselect different stories for a missing
     # channel if its peer already claimed this slot on an earlier run.
     if any(f'{network}-{slot}' in ledger for network in channels):
@@ -104,10 +105,12 @@ def release(rows, now, provider, channels, folder):
         return
     seen = {key.split('-', 1)[1] for key in ledger
             if '-' in key and key.split('-', 1)[0] in channels}
-    chosen = select(rows, now, seen)
+    # The optional direct publishing adapter still needs three carousel images.
+    chosen = select(rows, now, seen, allow_short=provider is not None)
     if not chosen:
-        note('Meno di tre notizie nuove nelle ultime 24 ore. Nessun invio.')
+        note('::warning::Nessuna edizione idonea nelle ultime 24 ore. Invio saltato.')
         return
+    note(f'Notizie nuove selezionate nelle ultime 24 ore · {len(chosen)}.')
     keys = (slot, *(identity(r['url']) for r in chosen))
     dest = folder / '-'.join(channels)
     title = compose(chosen, dest, issue)
@@ -149,9 +152,9 @@ def main(action):
         raise SetupError('Formato edizione non riconosciuto.')
     rows = edition['stories']
     if action == 'preview':
-        chosen = select(rows, now)
+        chosen = select(rows, now, allow_short=os.getenv('FG_BRIEFING_DIRECT') != 'yes')
         if not chosen:
-            note('Anteprima non disponibile. Meno di tre notizie idonee nelle ultime 24 ore.')
+            note('Anteprima non disponibile. Nessuna edizione idonea nelle ultime 24 ore.')
             return
         compose(chosen, folder / 'preview', now.astimezone(ROME))
         note('Anteprima pronta negli artifact. Nessun invio, nessuna modifica al registro.')

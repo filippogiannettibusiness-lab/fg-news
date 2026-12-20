@@ -48,6 +48,26 @@ class Edition(unittest.TestCase):
         seen = {briefing.identity(rows[0]['url'].rstrip('/'))}
         self.assertEqual(briefing.select(rows, NOW, seen), [rows[1], rows[2], rows[3]])
 
+    def test_quiet_days_on_buffer(self):
+        rows = stories()[:2]
+        seen = {briefing.identity(rows[1]['url'])}
+        self.assertEqual(briefing.select(rows, NOW, seen, allow_short=True), rows[:1])
+        self.assertEqual(briefing.select(rows, NOW + timedelta(hours=25), allow_short=True), [])
+        self.assertEqual(briefing.select(rows * 2, NOW, allow_short=True), rows)
+        for n in (1, 2):
+            with tempfile.TemporaryDirectory() as tmp:
+                folder = Path(tmp)
+                title = briefing.compose(rows[:n], folder, NOW.astimezone(briefing.ROME))
+                self.assertEqual(len(list(folder.glob('Instagram-*.jpg'))), n)
+                self.assertEqual(len(json.loads((folder / 'alt.json').read_text())), n)
+                self.assertIn(rows[0]['url'], (folder / 'linkedin.txt').read_text())
+                client = buffer.Buffer('test')
+                with patch.object(client, 'upload', return_value='asset'):
+                    ig = client.prepare(channel('instagram'), folder, title)
+                    self.assertEqual(len(ig['assets']), n)
+                    li = client.prepare(channel('linkedin'), folder, title)
+                    self.assertEqual(len(li['assets']), 1)
+
     def test_briefing_photos(self):
         from social.newsroom import CREDITS, PHOTOS, select_photo, copy_for
         used = set()
@@ -198,6 +218,26 @@ class Profiles(unittest.TestCase):
 
 
 class Ledger(unittest.TestCase):
+    def test_short_midday_retry_preserves_evening_and_deduplication(self):
+        noon = NOW.replace(hour=12)
+        rows = [r | {'at': noon.isoformat()} for r in stories()[:2]]
+        ledger = {}
+        with patch.object(share, 'read_ledger', return_value=('', ledger)), \
+                patch.object(runner, 'compose', return_value='Title'), \
+                patch.object(runner, 'deliver') as deliver:
+            runner.release(rows[:1], noon, Mock(), TARGETS, Path('out'))
+            self.assertEqual(deliver.call_count, 2)
+            keys = deliver.call_args.args[1]
+            self.assertEqual(keys[0], 'briefing-20261217-am')
+            self.assertEqual(len(keys), 2)
+            ledger.update({'linkedin-' + k: 'sent abc' for k in keys})
+            runner.release(rows, noon, Mock(), TARGETS, Path('out'))
+            runner.release(rows[:1], NOW, Mock(), TARGETS, Path('out'))
+            self.assertEqual(deliver.call_count, 2)
+            runner.release(rows, NOW, Mock(), TARGETS, Path('out'))
+            self.assertEqual(deliver.call_count, 4)
+            self.assertEqual(deliver.call_args.args[1], ('briefing-20261217-pm', briefing.identity(rows[1]['url'])))
+
     def test_one_edition_even_when_histories_differ(self):
         rows = stories()
         old = briefing.identity(rows[0]['url'])

@@ -49,7 +49,7 @@ def tools(c, d):
                     line(v,68,y+i*step,fs,face,col)
                 return
         raise ValueError('Copy exceeds the layout')
-    def head(i,dark=False,desk=None):
+    def head(i,dark=False,desk=None,total=3):
         date = datetime.fromisoformat(d['at']).astimezone(ZoneInfo('Europe/Rome')).strftime('%d %b %Y')
         c.scale(.5,.5)
         fg,accent=(CREAM,GOLD) if dark else (INK,RED)
@@ -61,7 +61,7 @@ def tools(c, d):
         box(68,139,944,3,fg)
         box(68,1227,944,2,AQUA if dark else GREY)
         line(d['source']+'   /   '+date,68,1286,31,'Bold',fg,width=808)
-        line(f'{i} / 3',1012,1286,31,'Bold',fg,'right')
+        line(f'{i} / {total}',1012,1286,31,'Bold',fg,'right')
         c.linkURL(d['url'],(68,30,820,122),relative=1,thickness=0)
     return head, line, box, block
 

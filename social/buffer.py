@@ -119,7 +119,7 @@ class Buffer:
                    'saveToDraft': False, 'needsApproval': False}
         if service == 'instagram':
             alt = json.loads((folder / 'alt.json').read_text())
-            if len(alt) != 3:
+            if not isinstance(alt, list) or not 1 <= len(alt) <= 3:
                 raise ValueError('Unexpected carousel length')
             for pos, text in enumerate(alt, 1):
                 asset = self.upload(folder / f'Instagram-{pos}.jpg', org, 'image')

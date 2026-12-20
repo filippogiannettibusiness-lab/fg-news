@@ -18,6 +18,18 @@ CREDITS = {
 # These hand-edited leads are tied to the exact public release and expire
 # automatically with the normal 24-hour story selection window.
 EDITS = {
+    'https://www.aljazeera.com/news/2026/12/20/cyberattack-hits-australias-home-affairs-department': (
+        'Why did Australia take government forms offline?',
+        'Reuters reports that Home Affairs disabled some forms and portals while investigating a cyberattack. The department said it took the sites offline as a precaution.',
+        'Cybersecurity', 'tech', 34),
+    'https://www.france24.com/en/europe/20261220-kharkiv-some-people-collective-raving-culture-war-ukraine': (
+        'What keeps a dance floor open in wartime?',
+        'In Kharkiv, Ukraine, the Some People collective keeps the city’s nightlife going under shelling. France 24 follows the people behind it.',
+        'Europe', 'research', 33),
+    'https://www.aljazeera.com/news/2026/12/20/pakistan-and-india-summon-diplomats-over-border-incident': (
+        'India and Pakistan give conflicting accounts of border gunfire',
+        'India says an armed man crossed the border and fired. Pakistan says he was unarmed and never crossed. Reuters could not independently verify the details.',
+        'Diplomacy', 'work', 32),
     'https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html': (
         'Does a 2.7% wage figure mean a 2.7% raise?',
         'The ECB’s 2027 figure tracks negotiated pay. So far, those agreements cover 30.6% of employees in participating countries.',
@@ -41,6 +53,8 @@ ROUTINE = re.compile(r'\b(?:media advisory|photo opportunity|opening remarks|wel
 
 def topic(row):
     title = row['title']
+    if re.search(r'\b(?:cyberattacks?|cybersecurity|data breach)\b', title, re.I):
+        return 'Cybersecurity'
     if WORK.search(title):
         return 'Work'
     if AI.search(title) or row['desk'] == 'AI':
@@ -58,7 +72,8 @@ def priority(row, now):
     if edited:
         return edited[4]
     label = topic(row)
-    weight = {'Work': 12, 'AI': 9, 'Cost of living': 10, 'World affairs': 9}.get(label, 0)
+    weight = {'Work': 12, 'AI': 9, 'Cybersecurity': 9, 'Cost of living': 10,
+              'World affairs': 9}.get(label, 0)
     if row['desk'] == 'AI' and not AI.search(row['title']):
         weight = 0
     if re.search(r'\d[.,\d]*%|[$€£]\d', row['title']):
@@ -80,7 +95,7 @@ def select_photo(row, used):
     if row['url'] in EDITS:
         key = EDITS[row['url']][3]
         choices = [key]
-    elif topic_name == 'AI':
+    elif topic_name in ('AI', 'Cybersecurity'):
         choices = ['tech', 'research']
     elif topic_name == 'Work':
         choices = ['work', 'money'] if re.search(r'wages?|pay|salary|pensions?', row['title'], re.I) else ['work', 'research']

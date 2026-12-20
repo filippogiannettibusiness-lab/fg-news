@@ -1,4 +1,4 @@
-"""A three-story edition, sourced strictly from FG News. No model or article downloads."""
+"""One to three fresh stories from FG News. No model or article downloads."""
 from datetime import timedelta
 import json
 import re
@@ -32,7 +32,7 @@ def suitable(row, now):
         return False
 
 
-def select(rows, now, seen=()):
+def select(rows, now, seen=(), *, allow_short=False):
     """Prioritise consequential stories and avoid repeating a desk or topic."""
     pool = sorted((r for r in rows if suitable(r, now) and not ROUTINE.search(r["title"])),
                   key=lambda r: (priority(r, now), timestamp(r['at'])), reverse=True)
@@ -52,7 +52,7 @@ def select(rows, now, seen=()):
             selected.append(row)
             if len(selected) == 3:
                 return selected
-    return []
+    return selected if allow_short else []
 
 
 def fit(line, text, top, bottom, face, maximum, minimum, color):
@@ -74,11 +74,11 @@ def fit(line, text, top, bottom, face, maximum, minimum, color):
 
 
 def compose(rows, folder, issue):
-    if len(rows) != 3:
-        raise ValueError('A complete briefing needs three items')
+    if not 1 <= len(rows) <= 3:
+        raise ValueError('A briefing needs one to three items')
     folder.mkdir(parents=True, exist_ok=True)
-    title = 'FG News · ' + issue.strftime('%d %b %Y') + ' · ' + (
-        'Morning briefing' if issue.hour < 12 else 'Evening briefing')
+    period = 'Morning' if issue.hour < 12 else 'Midday' if issue.hour < 16 else 'Evening'
+    title = 'FG News · ' + issue.strftime('%d %b %Y') + ' · ' + period + ' briefing'
     target = folder / 'LinkedIn.pdf'
     c = Canvas(str(target), pagesize=(540, 675))
     c.setTitle(title)
@@ -93,11 +93,11 @@ def compose(rows, folder, issue):
         author, subject = CREDITS[key]
         dark = i == 2
         fg, accent, body = (CREAM, GOLD, AQUA) if dark else (INK, RED, GREY)
-        head(i, dark, label)
+        head(i, dark, label, total=len(rows))
         draw_photo(c, key, 141, 488)
         line('Illustrative photo   /   ' + author + '   /   Unsplash', 68, 672, 27, 'Body', body)
         box(68, 710, 65, 8, accent)
-        line('0' + str(i) + '    ' + ('MORNING' if issue.hour < 12 else 'EVENING') + ' BRIEFING',
+        line('0' + str(i) + '    ' + period.upper() + ' BRIEFING',
              156, 727, 30, 'Bold', accent)
         show = bool(context) and len(context) <= 187 and len(headline) <= 105
         top = fit(line, headline, 765, 1000 if show else 1190,
@@ -119,7 +119,7 @@ def compose(rows, folder, issue):
     for service, parts in [('instagram', instagram), ('linkedin', linkedin)]:
         cap = 2100 if service == 'instagram' else 2800
         # Always keep each primary source. Shorten supporting copy first.
-        for j in (2, 1, 0):
+        for j in reversed(range(len(rows))):
             if len('\n\n'.join(parts)) <= cap:
                 break
             parts[j] = parts[j].split('\n')[0] + '\n' + parts[j].split('\n')[-1]
