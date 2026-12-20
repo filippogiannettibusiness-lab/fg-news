@@ -49,6 +49,54 @@
   },
   "stories": [
     {
+      "source": "DW",
+      "desk": "Global",
+      "url": "https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975",
+      "at": "2026-12-20T19:05:00+00:00",
+      "title": "Ukrainian Holodomor survivor, 102, remembers losing family to famine",
+      "summary": ""
+    },
+    {
+      "source": "DW",
+      "desk": "Global",
+      "url": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329",
+      "at": "2026-12-20T19:04:00+00:00",
+      "title": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/20/more-than-60-palestinians-arrested-in-israeli-raids-on-occupied-west-bank",
+      "at": "2026-12-20T18:37:44+00:00",
+      "title": "More than 60 Palestinians arrested in Israeli raids on occupied West Bank",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/20/bipartisan-compromise-clears-us-spy-powers-renewal-heads-to-trumps-desk",
+      "at": "2026-12-20T17:55:17+00:00",
+      "title": "Bipartisan compromise clears US spy powers renewal, heads to Trump’s desk",
+      "summary": ""
+    },
+    {
+      "source": "France 24",
+      "desk": "Global",
+      "url": "https://www.france24.com/en/africa/20261220-drone-strikes-kill-dozens-in-sudan-displacement-camp-un-says",
+      "at": "2026-12-20T17:53:47+00:00",
+      "title": "Drone strikes kill dozens in Sudan displacement camp, UN says",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/20/cuba-ready-for-dialogue-ambassador-to-un-says",
+      "at": "2026-12-20T17:46:07+00:00",
+      "title": "Cuba ‘ready for dialogue’, ambassador to UN says",
+      "summary": ""
+    },
+    {
       "source": "Al Jazeera",
       "desk": "Global",
       "url": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea",
@@ -782,54 +830,6 @@
       "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/media-advisory-accession-conferences-with-ukraine-republic-of-moldova-and-albania-of-18-december-2026/",
       "at": "2026-12-17T16:25:00+00:00",
       "title": "Media advisory - Accession conferences with Ukraine, Republic of Moldova and Albania of 18 December 2026",
-      "summary": ""
-    },
-    {
-      "source": "Federal Reserve",
-      "desk": "Markets",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
-      "at": "2026-12-17T16:00:00+00:00",
-      "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
-      "summary": ""
-    },
-    {
-      "source": "Federal Reserve",
-      "desk": "Markets",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
-      "at": "2026-12-17T16:00:00+00:00",
-      "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
-      "summary": ""
-    },
-    {
-      "source": "DW Business",
-      "desk": "Markets",
-      "url": "https://www.dw.com/en/what-trump-s-tripp-trade-corridor-means-for-russia-turkey-and-iran/a-80254835",
-      "at": "2026-12-17T15:24:00+00:00",
-      "title": "What Trump's TRIPP trade corridor means for Russia, Turkey and Iran",
-      "summary": ""
-    },
-    {
-      "source": "Bank of England",
-      "desk": "Markets",
-      "url": "https://www.bankofengland.co.uk/news/2026/december/the-governor-interview-transcript-17-december-2026",
-      "at": "2026-12-17T15:00:00+00:00",
-      "title": "Transcript of the Governor's pooled broadcast interview given on 17 December 2026",
-      "summary": ""
-    },
-    {
-      "source": "DW Business",
-      "desk": "Markets",
-      "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905",
-      "at": "2026-12-17T14:54:00+00:00",
-      "title": "ECB raises interest rates again amid Iran war energy inflation",
-      "summary": ""
-    },
-    {
-      "source": "ECB",
-      "desk": "Markets",
-      "url": "https://www.ecb.europa.eu/press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
-      "at": "2026-12-17T14:00:00+00:00",
-      "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement",
       "summary": ""
     },
     {
