@@ -49,6 +49,38 @@
   },
   "stories": [
     {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/20/explosion-near-tehran-kills-two-in-suspected-assassination",
+      "at": "2026-12-20T14:58:40+00:00",
+      "title": "Explosion near Tehran kills two in suspected assassination",
+      "summary": ""
+    },
+    {
+      "source": "France 24",
+      "desk": "Global",
+      "url": "https://www.france24.com/en/americas/20261220-us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority-to-democrats",
+      "at": "2026-12-20T14:28:03+00:00",
+      "title": "US Senate confirms more than 100 Trump nominees before GOP loses majority",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/20/trump-admin-moves-to-deport-somali-refugees-why-has-it-raised-alarm",
+      "at": "2026-12-20T13:13:48+00:00",
+      "title": "Trump admin moves to deport Somali refugees: Why has it raised alarm?",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again",
+      "at": "2026-12-20T13:05:44+00:00",
+      "title": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
+      "summary": ""
+    },
+    {
       "source": "DW",
       "desk": "Global",
       "url": "https://www.dw.com/en/companies-exploit-lack-of-labor-rights-for-remote-workers-in-pakistan/a-80253549",
@@ -806,38 +838,6 @@
       "url": "https://www.bis.org/speeches/20261217-financial-stability-age-ai",
       "at": "2026-12-17T00:00:00+00:00",
       "title": "Financial stability in the age of AI",
-      "summary": ""
-    },
-    {
-      "source": "BIS",
-      "desk": "Markets",
-      "url": "https://www.bis.org/speeches/20261217-undiscovered-country",
-      "at": "2026-12-17T00:00:00+00:00",
-      "title": "Undiscovered country",
-      "summary": ""
-    },
-    {
-      "source": "BIS",
-      "desk": "Markets",
-      "url": "https://www.bis.org/speeches/20261217-60-years-ieom",
-      "at": "2026-12-17T00:00:00+00:00",
-      "title": "60 years of the IEOM",
-      "summary": ""
-    },
-    {
-      "source": "BIS",
-      "desk": "Markets",
-      "url": "https://www.bis.org/speeches/20261217-welcoming-remarks-establishment-ceremony-international-chamber-commerce",
-      "at": "2026-12-17T00:00:00+00:00",
-      "title": "Welcoming remarks - Establishment Ceremony of the International Chamber of Commerce",
-      "summary": ""
-    },
-    {
-      "source": "BIS",
-      "desk": "Markets",
-      "url": "https://www.bis.org/speeches/20261217-address-12th-meeting-national-payment-system-committee",
-      "at": "2026-12-17T00:00:00+00:00",
-      "title": "Address - 12th meeting of the National Payment System Committee",
       "summary": ""
     },
     {
