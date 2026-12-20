@@ -14,6 +14,11 @@
     ["ECB", ["www.ecb.europa.eu", "Markets"]],
     ["Istat", ["www.istat.it", "Italy"]],
     ["UN News", ["news.un.org", "Global"]],
+    ["France 24 Europe", ["www.france24.com", "Europe"]],
+    ["France 24", ["www.france24.com", "Global"]],
+    ["DW", ["www.dw.com", "Global"]],
+    ["DW Business", ["www.dw.com", "Markets"]],
+    ["Al Jazeera", ["www.aljazeera.com", "Global"]],
     ["WTO", ["www.wto.org", "Global"]],
     ["MIT News", ["news.mit.edu", "AI"]],
     ["Google DeepMind", ["deepmind.google", "AI"]],
@@ -345,7 +350,7 @@
       return;
     }
     if (!query) return;
-    const lead = data.find(r => r.summary && Date.parse(r.at) > Date.parse(initial.querySelector('time').dateTime));
+    const lead = data.find(r => Date.parse(r.at) > Date.parse(initial.querySelector('time').dateTime));
     const older = saved.slice();
     feature.replaceChildren(...initial.cloneNode(true).children);
     if (lead) {
@@ -356,8 +361,10 @@
       }
       feature.querySelector('.kicker').replaceWith(stamp(lead));
       feature.querySelector('h1').replaceChildren(link(lead, lead.title));
-      feature.querySelector('.summary').textContent = lead.summary;
-      feature.querySelector('.credit').replaceChildren(el('span', '', 'Automated brief'),
+      const summary = feature.querySelector('.summary');
+      if (lead.summary) summary.textContent = lead.summary;
+      else summary.remove();
+      feature.querySelector('.credit').replaceChildren(el('span', '', lead.summary ? 'Automated brief' : 'Read the original'),
         link(lead, lead.source + ' ↗'));
     }
     const list = data.filter(row => row !== lead).map(card);
@@ -365,7 +372,7 @@
     const leadCard = lead ? card(lead) : asCard(initial);
     searchItems = [leadCard, ...articles].sort(byDate).map(story => ({
       node: story.cloneNode(true),
-      text: normalise(story.textContent + ' ' + (story === leadCard ? feature.querySelector('.summary').textContent : ''))
+      text: normalise(story.textContent + ' ' + (story === leadCard ? (feature.querySelector('.summary')?.textContent || '') : ''))
     }));
     $('#headlines').replaceChildren(...articles.slice(0, 4));
     draw();

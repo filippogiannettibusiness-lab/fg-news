@@ -15,13 +15,13 @@ The front page shows a lead, four headlines and six more stories. Load more adds
 
 ## Sources
 
-- Global — UN News and the World Trade Organization.
+- Global — UN News, the World Trade Organization, France 24, DW and Al Jazeera.
 - AI — MIT News (AI topic), Google DeepMind and OpenAI.
-- Markets — ECB, Federal Reserve releases and speeches, Bank of England, US SEC and central bank speeches distributed by the BIS.
-- Europe — Council of the EU.
+- Markets — ECB, Federal Reserve releases and speeches, Bank of England, US SEC, DW Business and central bank speeches distributed by the BIS.
+- Europe — Council of the EU and France 24 Europe.
 - Italy — Istat.
 
-The new sources are linked by headline, publisher and time. The update log lists the newest eligible release for each source and flags any desk without a release in 72 hours. Wire sections open with six stories. Press releases and speeches cover financial policy and regulation, not real-time stock news.
+Newsroom feeds supply attributed headline links only. The latest eligible headline can lead the home page even without an automated summary. The update log lists the newest release for each source, warns after 12 hours without a fresh headline and flags desks without a release in 72 hours. Wire sections open with six stories.
 
 ## Operations
 

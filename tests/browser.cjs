@@ -83,6 +83,17 @@ const fs = require('node:fs/promises');
       assert.equal(links.length, new Set(links).size);
       assert.equal(links.length, 27 + data.stories.length);
       assert(await page.locator('#load-more').isHidden());
+      const recent = {source: 'DW', desk: 'Global', title: 'Weekend policy update',
+                      url: 'https://www.dw.com/en/policy/a-123', summary: '',
+                      at: new Date(Date.now() - 60000).toISOString()};
+      await page.route('https://raw.githubusercontent.com/**', r => r.fulfill({
+        json: {...data, stories: [recent, ...data.stories]}
+      }));
+      await page.reload();
+      await page.locator('#feature h1').filter({hasText: recent.title}).waitFor({timeout: 5000});
+      assert.equal(await page.locator('#feature .summary').count(), 0);
+      assert.equal(await page.locator('#feature .credit a').getAttribute('href'), recent.url);
+      assert.equal(await page.locator('#headlines h2 a[href="' + recent.url + '"]').count(), 0);
       await page.goto('http://127.0.0.1:8765/italy.html');
       await page.locator('.open-search').click();
       await page.locator('#query').waitFor({timeout: 5000});

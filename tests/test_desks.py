@@ -10,7 +10,7 @@ class Desks(unittest.TestCase):
         for source in r.LINK_ONLY:
             desk, feed, prefixes = r.FEEDS[source]
             with self.subTest(source=source):
-                host = urlsplit(feed).netloc
+                host = r.ARTICLE_HOSTS.get(source, urlsplit(feed).netloc)
                 path = "/feed/view/en/story/2026/12/123" if source == "UN News" else prefixes[0]+"2026/news"
                 data = f"""<rss><channel><item><title>Press release by {source}</title>
                 <link>https://{host}{path}?utm_source=test</link><pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
@@ -22,6 +22,20 @@ class Desks(unittest.TestCase):
                 self.assertEqual(r.summarise(item)['summary'], '')
                 with self.assertRaises(ValueError):
                     r.canonical(source, 'https://other.invalid' + path)
+
+    def test_weekend_headlines(self):
+        raw = b"""<rss><channel><item><title>Europe agrees on trade measures</title>
+        <link>https://www.dw.com/en/trade/a-123?maca=tracking</link>
+        <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
+        <description>Article text</description></item></channel></rss>"""
+        row, = r.feed_items(raw, 'DW', NOW)
+        self.assertEqual(row['url'], 'https://www.dw.com/en/trade/a-123')
+        self.assertEqual(row['body'], '')
+        self.assertEqual(r.feed_items(raw.replace(b'Europe', b'Live: Europe'), 'DW', NOW), [])
+        for bad in ['https://rss.dw.com/en/a', 'https://www.dw.com.invalid/en/a',
+                    'https://www.dw.com/de/a', 'http://www.dw.com/en/a']:
+            with self.assertRaises(ValueError):
+                r.canonical('DW', bad)
 
     def test_quiet_desks_survive_busy_feed(self):
         rows = [dict(title=f'Event number {i}', desk='Europe' if i < 120 else 'AI',

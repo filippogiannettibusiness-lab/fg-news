@@ -37,7 +37,18 @@ FEEDS = {
     "US SEC": ("Markets", "https://www.sec.gov/news/pressreleases.rss", ("/newsroom/press-releases/", "/news/press-release/")),
     "Fed speeches": ("Markets", "https://www.federalreserve.gov/feeds/speeches_and_testimony.xml", ("/newsevents/",)),
     "Bank of England": ("Markets", "https://www.bankofengland.co.uk/rss/news", ("/news/", "/markets/")),
+    # Headline links only. The news desks also operate outside office hours.
+    "France 24 Europe": ("Europe", "https://www.france24.com/en/europe/rss", ("/en/europe/",)),
+    "France 24": ("Global", "https://www.france24.com/en/rss",
+                  ("/en/africa/", "/en/americas/", "/en/asia-pacific/", "/en/middle-east/", "/en/live-news/")),
+    "DW": ("Global", "https://rss.dw.com/xml/rss-en-world", ("/en/",)),
+    "DW Business": ("Markets", "https://rss.dw.com/xml/rss-en-bus", ("/en/",)),
+    "Al Jazeera": ("Global", "https://www.aljazeera.com/xml/rss/all.xml", ("/news/",)),
 }
+ARTICLE_HOSTS = {"DW": "www.dw.com", "DW Business": "www.dw.com"}
+NEWS_DESKS = frozenset({"France 24 Europe", "France 24", "DW", "DW Business", "Al Jazeera"})
+OFF_TOPIC = re.compile(r"\b(?:live|watch|podcast|football|soccer|world cup|champions league|"
+                       r"premier league|tennis|cricket|boxing|nba|nfl|highlights|sports?)\b", re.I)
 LINK_ONLY = frozenset(FEEDS) - {"Council of the EU", "Federal Reserve", "ECB", "Istat"}
 MAX_BYTES = 4_000_000
 
@@ -124,7 +135,8 @@ def canonical(source, href):
     u = urlsplit(urljoin(feed, href))
     if source == "ECB" and u.netloc == "www.ecb.europa.eu":
         u = u._replace(path="/" + u.path.lstrip("/"))
-    if (u.scheme != "https" or u.netloc != urlsplit(feed).netloc or
+    expected = ARTICLE_HOSTS.get(source, urlsplit(feed).netloc)
+    if (u.scheme != "https" or u.netloc != expected or
             not u.path.startswith(paths) or ".." in u.path or len(href) > 1024):
         raise ValueError("Unexpected publisher or path")
     if source == "UN News":
@@ -156,6 +168,9 @@ def feed_items(raw, source, now):
                 continue
             valid += 1
             if not timedelta(0) <= now - at <= timedelta(hours=72):
+                continue
+            if source in NEWS_DESKS and (OFF_TOPIC.search(title) or
+                                         re.search(r"/(?:video|sport|liveblog)/", url)):
                 continue
             body = "" if source in LINK_ONLY else field(item, "description", "summary", "encoded", "content")[:3000]
             recent.append({"source": source, "desk": FEEDS[source][0], "url": url,
@@ -382,6 +397,9 @@ def build(previous, now, fetch=download, archive=None):
             break
         keep.add(row["url"])
     stories = [r for r in candidates if r["url"] in keep]
+    latest = max((timestamp(row['at']) for row in stories), default=None)
+    if not latest or now - latest >= timedelta(hours=12):
+        print("::warning::No fresh headlines in the past 12 hours. Check publisher feed health.")
     print("DESKS " + " ".join(f"{desk}={sum(s['desk'] == desk for s in stories)}"
                              for desk in sorted({cfg[0] for cfg in FEEDS.values()})))
     print(f"{len(stories)} releases, {sum(bool(r['summary']) for r in stories)} automated summaries")
