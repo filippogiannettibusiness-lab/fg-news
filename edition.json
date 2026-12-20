@@ -49,6 +49,38 @@
   },
   "stories": [
     {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change",
+      "at": "2026-12-20T20:40:02+00:00",
+      "title": "Local New York governments sue Trump over Lake Ontario name change",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard",
+      "at": "2026-12-20T20:19:08+00:00",
+      "title": "Who is Iran’s new oil minister, Hamid Bovard?",
+      "summary": ""
+    },
+    {
+      "source": "France 24",
+      "desk": "Global",
+      "url": "https://www.france24.com/en/middle-east/20261220-macron-expected-to-visit-french-un-peacekeepers-in-lebanon-on-monday",
+      "at": "2026-12-20T20:05:02+00:00",
+      "title": "Macron expected to visit French UN peacekeepers in Lebanon on Monday",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak",
+      "at": "2026-12-20T20:01:23+00:00",
+      "title": "US Senate fails to pass defence policy budget maybe breaking 65-year streak",
+      "summary": ""
+    },
+    {
       "source": "DW",
       "desk": "Global",
       "url": "https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975",
@@ -798,38 +830,6 @@
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
       "at": "2026-12-17T20:30:00+00:00",
       "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
-      "summary": ""
-    },
-    {
-      "source": "DW",
-      "desk": "Global",
-      "url": "https://www.dw.com/en/israel-syria-security-deal-in-high-demand-but-details-still-unclear/a-80256898",
-      "at": "2026-12-17T19:32:00+00:00",
-      "title": "Israel-Syria security deal in high demand, but details still unclear",
-      "summary": ""
-    },
-    {
-      "source": "OpenAI",
-      "desk": "AI",
-      "url": "https://openai.com/index/global-post-election-report",
-      "at": "2026-12-17T17:00:00+00:00",
-      "title": "Global post-election report",
-      "summary": ""
-    },
-    {
-      "source": "Council of the EU",
-      "desk": "Europe",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/simplification-council-greenlights-law-to-cut-red-tape-for-small-packaging-producers/",
-      "at": "2026-12-17T16:43:00+00:00",
-      "title": "EU Council greenlights law to cut red tape for small packaging producers",
-      "summary": "The EU Council said it adopted a new regulation suspending extended producer responsibility for small packaging producers."
-    },
-    {
-      "source": "Council of the EU",
-      "desk": "Europe",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/media-advisory-accession-conferences-with-ukraine-republic-of-moldova-and-albania-of-18-december-2026/",
-      "at": "2026-12-17T16:25:00+00:00",
-      "title": "Media advisory - Accession conferences with Ukraine, Republic of Moldova and Albania of 18 December 2026",
       "summary": ""
     },
     {
