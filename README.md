@@ -31,7 +31,7 @@ Set the repository Actions variable `FG_RELEASE_STOP` to `yes` to stop further a
 
 ## Instagram and LinkedIn
 
-The [social briefing](social/ATTIVAZIONE.md) selects three recent stories for a morning or evening carousel. The [workflow](https://github.com/filippogiannettibusiness-lab/fg-news/actions/workflows/briefing.yml) supports credential-free previews and read-only channel checks. Adding the dedicated live secret opts into scheduled public delivery through Buffer. The [single-story tools](social/README.md) remain available separately.
+The [social briefing](social/ATTIVAZIONE.md) selects up to three unused stories from the past 24 hours for each morning and evening edition. With Buffer, a single eligible story is enough to publish. The [workflow](https://github.com/filippogiannettibusiness-lab/fg-news/actions/workflows/briefing.yml) supports credential-free previews and read-only channel checks. Adding the dedicated live secret opts into scheduled public delivery through Buffer. The [single-story tools](social/README.md) remain available separately.
 
 ## Local checks
 
