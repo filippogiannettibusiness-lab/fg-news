@@ -15,7 +15,8 @@ from social.prepare import identity
 from social.profiles import public_url
 
 REPO = 'filippogiannettibusiness-lab/fg-news'
-NETWORKS = ('instagram', 'linkedin')
+# Submit the company PDF before waiting for a slow Instagram carousel.
+NETWORKS = ('linkedin', 'instagram')
 
 
 def note(text):

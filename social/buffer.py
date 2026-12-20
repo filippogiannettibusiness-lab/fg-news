@@ -140,7 +140,9 @@ class Buffer:
         post_id = post['id']
         if not re.fullmatch(r'[A-Za-z0-9_-]{1,128}', post_id):
             raise ValueError('Malformed receipt')
-        for delay in (4, 8, 15, 30):
+        # A multi-photo post can still be processing after a minute. Poll the
+        # original receipt only. Never submit the post again on a late response.
+        for delay in (4, 8, 15, 30, 45, 60):
             if post['status'] not in PENDING:
                 break
             time.sleep(delay)

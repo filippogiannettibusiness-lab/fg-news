@@ -170,6 +170,18 @@ class Accounts(unittest.TestCase):
                 runner.main('publish')
             request.assert_not_called()
 
+    def test_delayed_receipt_never_reposts(self):
+        client = buffer.Buffer('test')
+        pending = {'id': 'post-1', 'status': 'sending'}
+        result = {'createPost': {'__typename': 'PostActionSuccess', 'post': pending}}
+        responses = [result] + [{'post': pending}] * 5 + [{'post': pending | {'status': 'sent'}}]
+        with patch.object(client, 'graphql', side_effect=responses) as gql, \
+                patch.object(buffer.time, 'sleep') as sleep:
+            self.assertEqual(client.send({'channelId': 'ig'}), ('post-1', 'sent'))
+            self.assertGreater(sum(c.args[0] for c in sleep.call_args_list), 60)
+            self.assertEqual([c.args[0] for c in gql.call_args_list], [buffer.CREATE] + [buffer.STATUS] * 6)
+            self.assertTrue(all(c.args[1] == {'id': 'post-1'} for c in gql.call_args_list[1:]))
+
     def test_status_and_no_blind_retry(self):
         client = buffer.Buffer('test')
         result = {'createPost': {'__typename': 'PostActionSuccess', 'post': {'id': '123', 'status': 'sending'}}}
