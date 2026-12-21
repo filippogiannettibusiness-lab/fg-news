@@ -1,53 +1,117 @@
 {
   "version": 1,
   "fx": {
-    "day": "2026-12-18",
-    "previous": "2026-12-17",
-    "checked": "2026-12-18T15:19:10.681443+00:00",
+    "day": "2026-12-21",
+    "previous": "2026-12-18",
+    "checked": "2026-12-21T15:23:31.837295+00:00",
     "quotes": [
       {
         "code": "USD",
-        "rate": "1.0704",
-        "pct": "-0.07"
+        "rate": "1.0707",
+        "pct": "+0.03"
       },
       {
         "code": "GBP",
-        "rate": "0.83648",
-        "pct": "-0.24"
+        "rate": "0.83743",
+        "pct": "+0.11"
       },
       {
         "code": "JPY",
-        "rate": "172.87",
-        "pct": "+0.13"
+        "rate": "173.05",
+        "pct": "+0.10"
       },
       {
         "code": "CHF",
-        "rate": "0.9293",
-        "pct": "-0.10"
+        "rate": "0.9277",
+        "pct": "-0.17"
       },
       {
         "code": "CAD",
-        "rate": "1.5453",
-        "pct": "-0.08"
+        "rate": "1.5431",
+        "pct": "-0.14"
       },
       {
         "code": "AUD",
-        "rate": "1.6548",
-        "pct": "-0.50"
+        "rate": "1.6517",
+        "pct": "-0.19"
       },
       {
         "code": "CNY",
-        "rate": "7.1757",
-        "pct": "-0.08"
+        "rate": "7.1782",
+        "pct": "+0.03"
       },
       {
         "code": "SEK",
-        "rate": "11.283",
-        "pct": "-0.46"
+        "rate": "11.2465",
+        "pct": "-0.32"
       }
     ]
   },
   "stories": [
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/21/russia-rejects-links-to-serbia-blast-as-eu-investigators-launch-probe",
+      "at": "2026-12-21T14:34:22+00:00",
+      "title": "Russia rejects links to Serbia blast as EU investigators launch probe",
+      "summary": ""
+    },
+    {
+      "source": "France 24",
+      "desk": "Global",
+      "url": "https://www.france24.com/en/middle-east/20261221-saddam-haftar-takes-over-from-his-father-as-head-of-eastern-libya-s-military",
+      "at": "2026-12-21T14:01:14+00:00",
+      "title": "Saddam Haftar takes over from his father as head of eastern Libya's military",
+      "summary": ""
+    },
+    {
+      "source": "OpenAI",
+      "desk": "AI",
+      "url": "https://openai.com/index/voyager",
+      "at": "2026-12-21T14:00:00+00:00",
+      "title": "Introducing OpenAI Voyager",
+      "summary": ""
+    },
+    {
+      "source": "France 24",
+      "desk": "Global",
+      "url": "https://www.france24.com/en/middle-east/20261221-france-barrot-steps-into-gaza-to-deliver-aid-in-first-for-foreign-minister-since-war",
+      "at": "2026-12-21T13:47:40+00:00",
+      "title": "France's Barrot steps into Gaza to deliver aid in first for a foreign minister since war",
+      "summary": ""
+    },
+    {
+      "source": "DW",
+      "desk": "Global",
+      "url": "https://www.dw.com/en/why-asia-continues-to-struggle-with-deadly-mining-accidents/a-80270270",
+      "at": "2026-12-21T13:44:00+00:00",
+      "title": "Why Asia continues to struggle with deadly mining accidents",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/21/killing-of-pakistani-man-by-india-border-forces-deepens-diplomatic-tensions",
+      "at": "2026-12-21T13:40:58+00:00",
+      "title": "Killing of Pakistani man by India border forces deepens diplomatic tensions",
+      "summary": ""
+    },
+    {
+      "source": "DW",
+      "desk": "Global",
+      "url": "https://www.dw.com/en/why-are-iran-s-top-universities-slipping-in-the-rankings/a-80270011",
+      "at": "2026-12-21T13:36:00+00:00",
+      "title": "Why are Iran's top universities slipping in the rankings?",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/21/serbia-seeks-probe-into-blasts-why-is-russia-being-blamed",
+      "at": "2026-12-21T13:24:24+00:00",
+      "title": "Serbia seeks probe into blasts: Why is Russia being blamed?",
+      "summary": ""
+    },
     {
       "source": "Al Jazeera",
       "desk": "Global",
@@ -94,6 +158,14 @@
       "url": "https://news.un.org/en/story/2026/12/1169036",
       "at": "2026-12-21T12:00:00+00:00",
       "title": "More than a game: How basketball is helping young people find hope, belonging and a future",
+      "summary": ""
+    },
+    {
+      "source": "UN News",
+      "desk": "Global",
+      "url": "https://news.un.org/en/story/2026/12/1169038",
+      "at": "2026-12-21T12:00:00+00:00",
+      "title": "Security Council LIVE: Drones, displacement and a widening war in Sudan",
       "summary": ""
     },
     {
@@ -241,6 +313,22 @@
       "summary": ""
     },
     {
+      "source": "OpenAI",
+      "desk": "AI",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "at": "2026-12-21T06:00:00+00:00",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "summary": ""
+    },
+    {
+      "source": "OpenAI",
+      "desk": "AI",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "at": "2026-12-21T05:44:00+00:00",
+      "title": "The next generation of game development",
+      "summary": ""
+    },
+    {
       "source": "Al Jazeera",
       "desk": "Global",
       "url": "https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino",
@@ -318,6 +406,14 @@
       "url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf",
       "at": "2026-12-21T00:00:00+00:00",
       "title": "Philip R. Lane: The December 2026 monetary policy decision",
+      "summary": ""
+    },
+    {
+      "source": "WTO",
+      "desk": "Global",
+      "url": "https://www.wto.org/english/news_e/news26_e/serv_21dec26_590_e.htm",
+      "at": "2026-12-21T00:00:00+00:00",
+      "title": "WTO and OECD issue updated reference bilateral dataset on trade in services",
       "summary": ""
     },
     {
@@ -625,46 +721,6 @@
       "summary": ""
     },
     {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility",
-      "at": "2026-12-20T09:24:33+00:00",
-      "title": "Saudi-led coalition says Houthi drone hits Jeddah gas facility",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/20/cyberattack-hits-australias-home-affairs-department",
-      "at": "2026-12-20T09:04:55+00:00",
-      "title": "Cyberattack hits Australia’s Home Affairs Department",
-      "summary": ""
-    },
-    {
-      "source": "France 24",
-      "desk": "Global",
-      "url": "https://www.france24.com/en/middle-east/20261220-hezbollah-steps-up-beirut-protests-with-rally-near-lebanese-pm-s-office",
-      "at": "2026-12-20T08:30:52+00:00",
-      "title": "Hezbollah steps up Beirut protests with rally near Lebanese PM's office",
-      "summary": ""
-    },
-    {
-      "source": "DW",
-      "desk": "Global",
-      "url": "https://www.dw.com/en/austrian-aid-group-supports-romania-s-poorest-children/a-80266729",
-      "at": "2026-12-20T08:07:00+00:00",
-      "title": "Austrian aid group supports Romania's poorest children",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/20/mexicos-zapatistas-join-march-for-the-countrys-disappeared",
-      "at": "2026-12-20T06:57:25+00:00",
-      "title": "Mexico’s Zapatistas join march for the country’s disappeared",
-      "summary": ""
-    },
-    {
       "source": "France 24 Europe",
       "desk": "Europe",
       "url": "https://www.france24.com/en/europe/20261220-live-ukraine-launches-new-attack-on-key-bridge-to-crimea-russia-says",
@@ -686,38 +742,6 @@
       "url": "https://www.france24.com/en/europe/20261220-us-suspects-russia-was-behind-deadly-serbia-factory-explosion-nyt-reports",
       "at": "2026-12-20T05:19:35+00:00",
       "title": "US suspects Russia was behind deadly Serbia factory explosion, NYT reports",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/20/us-vice-president-jd-vance-jeered-at-conservative-convention",
-      "at": "2026-12-20T03:47:48+00:00",
-      "title": "US Vice President JD Vance jeered at conservative convention",
-      "summary": ""
-    },
-    {
-      "source": "DW",
-      "desk": "Global",
-      "url": "https://www.dw.com/en/christmas-in-ukraine-bombarded-by-russia-and-hoping-for-a-miracle/a-80256748",
-      "at": "2026-12-19T20:47:00+00:00",
-      "title": "Christmas in Ukraine: Bombarded by Russia and hoping for a miracle",
-      "summary": ""
-    },
-    {
-      "source": "France 24",
-      "desk": "Global",
-      "url": "https://www.france24.com/en/middle-east/20261219-netanyahu-urges-protesters-in-tel-aviv-to-fight-new-israeli-government-everywhere",
-      "at": "2026-12-19T20:17:34+00:00",
-      "title": "Netanyahu urges protesters in Tel Aviv to fight new Israeli government 'everywhere'",
-      "summary": ""
-    },
-    {
-      "source": "France 24",
-      "desk": "Global",
-      "url": "https://www.france24.com/en/middle-east/20261219-nepal-syria-demand-independent-un-probe-of-israeli-strike-that-killed-four-peacekeepers",
-      "at": "2026-12-19T18:57:38+00:00",
-      "title": "Nepal, Syria demand independent UN probe of Israeli strike that killed four peacekeepers",
       "summary": ""
     },
     {
@@ -806,30 +830,6 @@
       "url": "https://openai.com/index/introducing-gpt-live-1-2",
       "at": "2026-12-18T08:00:00+00:00",
       "title": "Introducing GPT-Live-1.2 with full-duplex video",
-      "summary": ""
-    },
-    {
-      "source": "OpenAI",
-      "desk": "AI",
-      "url": "https://openai.com/index/how-we-built-intelligent-ui",
-      "at": "2026-12-18T08:00:00+00:00",
-      "title": "How we built Intelligent UI in ChatGPT",
-      "summary": ""
-    },
-    {
-      "source": "OpenAI",
-      "desk": "AI",
-      "url": "https://openai.com/index/market-beyond-your-means",
-      "at": "2026-12-18T00:00:00+00:00",
-      "title": "Market beyond your means",
-      "summary": ""
-    },
-    {
-      "source": "OpenAI",
-      "desk": "AI",
-      "url": "https://openai.com/index/faster-inference-with-etched",
-      "at": "2026-12-18T00:00:00+00:00",
-      "title": "From better models to faster inference with Etched",
       "summary": ""
     },
     {
