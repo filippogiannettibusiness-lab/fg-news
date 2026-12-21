@@ -49,11 +49,51 @@
   },
   "stories": [
     {
+      "source": "France 24",
+      "desk": "Global",
+      "url": "https://www.france24.com/en/asia-pacific/20261221-thailand-finds-240-migrants-on-uninhabited-islands-after-discovery-of-traffickers-camp",
+      "at": "2026-12-21T16:54:03+00:00",
+      "title": "Thailand finds 240 migrants on uninhabited islands after discovery of traffickers' camp",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/21/serbian-police-arrest-former-pm-and-eight-others-over-corruption",
+      "at": "2026-12-21T16:08:26+00:00",
+      "title": "Serbian police arrest former PM and eight others over corruption",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/21/at-least-three-killed-after-israel-shells-unrwa-building-in-gaza",
+      "at": "2026-12-21T16:01:21+00:00",
+      "title": "At least three killed after Israel shells UNRWA building in Gaza",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/21/we-often-work-through-a-lot-of-trauma-homelessness-rises-in-britain",
+      "at": "2026-12-21T15:49:22+00:00",
+      "title": "‘We often work through a lot of trauma’: Homelessness rises in Britain",
+      "summary": ""
+    },
+    {
       "source": "Al Jazeera",
       "desk": "Global",
       "url": "https://www.aljazeera.com/news/2026/12/21/russia-rejects-links-to-serbia-blast-as-eu-investigators-launch-probe",
       "at": "2026-12-21T14:34:22+00:00",
       "title": "Russia rejects links to Serbia blast as EU investigators launch probe",
+      "summary": ""
+    },
+    {
+      "source": "France 24 Europe",
+      "desk": "Europe",
+      "url": "https://www.france24.com/en/europe/20261221-uk-man-who-raped-wife-in-pelicot-like-case-given-life-sentence",
+      "at": "2026-12-21T14:11:36+00:00",
+      "title": "UK man who raped wife in Pelicot-like case given life sentence",
       "summary": ""
     },
     {
@@ -689,38 +729,6 @@
       "summary": ""
     },
     {
-      "source": "France 24",
-      "desk": "Global",
-      "url": "https://www.france24.com/en/middle-east/20261220-french-foreign-minister-barrot-visits-israel-in-bid-to-reset-strained-ties",
-      "at": "2026-12-20T10:11:37+00:00",
-      "title": "French foreign minister Barrot visits Israel in bid to reset strained ties",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/20/huge-storm-threatening-xmas-travels-in-us-east-coast-what-to-know",
-      "at": "2026-12-20T10:05:09+00:00",
-      "title": "Huge storm threatening Christmas travel on US East Coast: What to know",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/20/in-sheikh-jarrah-the-palestinians-uphill-battle-to-stay-is-never-over",
-      "at": "2026-12-20T09:38:58+00:00",
-      "title": "In Sheikh Jarrah, the Palestinians’ uphill battle to stay is never over",
-      "summary": ""
-    },
-    {
-      "source": "France 24",
-      "desk": "Global",
-      "url": "https://www.france24.com/en/middle-east/20261220-netanyahu-supporters-riot-in-tel-aviv-leaving-43-police-injured",
-      "at": "2026-12-20T09:35:40+00:00",
-      "title": "Netanyahu supporters riot in Tel Aviv, leaving 43 police injured",
-      "summary": ""
-    },
-    {
       "source": "France 24 Europe",
       "desk": "Europe",
       "url": "https://www.france24.com/en/europe/20261220-live-ukraine-launches-new-attack-on-key-bridge-to-crimea-russia-says",
@@ -742,14 +750,6 @@
       "url": "https://www.france24.com/en/europe/20261220-us-suspects-russia-was-behind-deadly-serbia-factory-explosion-nyt-reports",
       "at": "2026-12-20T05:19:35+00:00",
       "title": "US suspects Russia was behind deadly Serbia factory explosion, NYT reports",
-      "summary": ""
-    },
-    {
-      "source": "France 24 Europe",
-      "desk": "Europe",
-      "url": "https://www.france24.com/en/europe/20261219-eu-chief-condemns-russian-drone-attacks-on-commercial-vessels-in-romanian-waters",
-      "at": "2026-12-19T13:42:54+00:00",
-      "title": "EU chief condemns 'Russian drone attacks' on commercial vessels in Romanian waters",
       "summary": ""
     },
     {
