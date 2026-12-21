@@ -49,6 +49,30 @@
   },
   "stories": [
     {
+      "source": "Federal Reserve",
+      "desk": "Markets",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+      "at": "2026-12-21T21:00:00+00:00",
+      "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/21/spains-traffic-authority-hit-by-cyberattack-services-disrupted",
+      "at": "2026-12-21T20:27:31+00:00",
+      "title": "Spain’s traffic authority hit by cyberattack, services disrupted",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/21/us-issues-travel-restrictions-on-four-members-of-uk-based-palestine-action",
+      "at": "2026-12-21T20:00:50+00:00",
+      "title": "US issues travel restrictions on four members of UK-based Palestine Action",
+      "summary": ""
+    },
+    {
       "source": "Al Jazeera",
       "desk": "Global",
       "url": "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails",
@@ -78,6 +102,14 @@
       "url": "https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million",
       "at": "2026-12-21T16:52:41+00:00",
       "title": "SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme",
+      "summary": ""
+    },
+    {
+      "source": "France 24",
+      "desk": "Global",
+      "url": "https://www.france24.com/en/africa/20261221-benin-footballers-duck-for-cover-as-bees-swarm-pitch",
+      "at": "2026-12-21T16:25:34+00:00",
+      "title": "Benin footballers duck for cover as bees swarm pitch",
       "summary": ""
     },
     {
@@ -489,6 +521,14 @@
       "summary": ""
     },
     {
+      "source": "OpenAI",
+      "desk": "AI",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "at": "2026-12-21T00:00:00+00:00",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "summary": ""
+    },
+    {
       "source": "Al Jazeera",
       "desk": "Global",
       "url": "https://www.aljazeera.com/news/2026/12/20/lula-names-close-adviser-audo-faleiro-as-brazils-next-foreign-minister",
@@ -705,30 +745,6 @@
       "summary": ""
     },
     {
-      "source": "UN News",
-      "desk": "Global",
-      "url": "https://news.un.org/en/story/2026/12/1169037",
-      "at": "2026-12-20T12:00:00+00:00",
-      "title": "‘We need peace to stop Ebola’: WHO chief warns of violence in DR Congo",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies",
-      "at": "2026-12-20T11:22:57+00:00",
-      "title": "Hezbollah rallies near government HQ as Lebanon power struggle intensifies",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/20/weakened-but-not-finished-lebanon-grapples-with-hezbollahs-future",
-      "at": "2026-12-20T11:22:43+00:00",
-      "title": "Weakened but not finished? Lebanon grapples with Hezbollah’s future",
-      "summary": ""
-    },
-    {
       "source": "France 24 Europe",
       "desk": "Europe",
       "url": "https://www.france24.com/en/europe/20261220-ukraine-stages-new-attack-on-crimea-bridge",
@@ -777,14 +793,6 @@
       "summary": ""
     },
     {
-      "source": "Fed speeches",
-      "desk": "Markets",
-      "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261218a.htm",
-      "at": "2026-12-18T16:00:00+00:00",
-      "title": "Bowman, Opening Remarks",
-      "summary": ""
-    },
-    {
       "source": "Istat",
       "desk": "Italy",
       "url": "https://www.istat.it/en/press-release/violence-against-women-from-childhood-to-adulthood-year-2025/",
@@ -823,14 +831,6 @@
       "at": "2026-12-18T09:00:00+00:00",
       "title": "Turnover of industry and services – October 2026",
       "summary": "Istat reported that in September 2026 the calendar adjusted industry turnover index was up 5.6% in value year over year."
-    },
-    {
-      "source": "OpenAI",
-      "desk": "AI",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "at": "2026-12-18T08:00:00+00:00",
-      "title": "Introducing GPT-Live-1.2 with full-duplex video",
-      "summary": ""
     },
     {
       "source": "Istat",
