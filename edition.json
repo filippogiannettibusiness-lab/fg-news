@@ -49,6 +49,70 @@
   },
   "stories": [
     {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/21/israel-no-longer-gets-a-blank-cheque-eisenkot-to-meet-trump-in-florida",
+      "at": "2026-12-21T13:13:56+00:00",
+      "title": "‘Israel no longer gets a blank cheque’: Eisenkot to meet Trump in Florida",
+      "summary": ""
+    },
+    {
+      "source": "France 24 Europe",
+      "desk": "Europe",
+      "url": "https://www.france24.com/en/europe/20261221-polish-authorities-arrest-four-for-alleged-sabotage-on-behalf-of-russia",
+      "at": "2026-12-21T12:52:04+00:00",
+      "title": "Polish authorities arrest four for alleged sabotage on behalf of Russia",
+      "summary": ""
+    },
+    {
+      "source": "France 24",
+      "desk": "Global",
+      "url": "https://www.france24.com/en/middle-east/20261221-israel-names-meir-cohen-as-first-ambassador-to-morocco-reciprocating-kingdom-s-move",
+      "at": "2026-12-21T12:46:04+00:00",
+      "title": "🔴 Israel names Meir Cohen as first ambassador to Morocco, reciprocating kingdom's move",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/21/north-koreas-growing-nuclear-and-missile-arsenal-visualised",
+      "at": "2026-12-21T12:12:28+00:00",
+      "title": "North Korea’s growing nuclear and missile arsenal, visualised",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/21/door-to-gaza-is-open-french-fm-calls-on-israel-to-lift-blockade",
+      "at": "2026-12-21T12:12:28+00:00",
+      "title": "French FM enters Gaza, calls on Israel to lift blockade",
+      "summary": ""
+    },
+    {
+      "source": "UN News",
+      "desk": "Global",
+      "url": "https://news.un.org/en/story/2026/12/1169036",
+      "at": "2026-12-21T12:00:00+00:00",
+      "title": "More than a game: How basketball is helping young people find hope, belonging and a future",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/21/australians-rally-against-state-govt-plan-to-scrap-first-nations-treaty",
+      "at": "2026-12-21T11:34:23+00:00",
+      "title": "Australians rally against state gov’t plan to scrap First Nations treaty",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/21/netanyahus-strategy-turn-violent-protests-into-a-path-back-to-power",
+      "at": "2026-12-21T11:25:43+00:00",
+      "title": "Netanyahu’s strategy: Turn violent protests into a path back to power",
+      "summary": ""
+    },
+    {
       "source": "ECB",
       "desk": "Markets",
       "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
@@ -246,6 +310,14 @@
       "url": "https://www.aljazeera.com/news/2026/12/21/why-mahamid-arabs-are-fleeing-niger-for-nigeria",
       "at": "2026-12-21T00:10:26+00:00",
       "title": "Why Mahamid Arabs are fleeing Niger for Nigeria",
+      "summary": ""
+    },
+    {
+      "source": "ECB",
+      "desk": "Markets",
+      "url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf",
+      "at": "2026-12-21T00:00:00+00:00",
+      "title": "Philip R. Lane: The December 2026 monetary policy decision",
       "summary": ""
     },
     {
@@ -465,6 +537,14 @@
       "summary": ""
     },
     {
+      "source": "UN News",
+      "desk": "Global",
+      "url": "https://news.un.org/en/story/2026/12/1169037",
+      "at": "2026-12-20T12:00:00+00:00",
+      "title": "‘We need peace to stop Ebola’: WHO chief warns of violence in DR Congo",
+      "summary": ""
+    },
+    {
       "source": "Al Jazeera",
       "desk": "Global",
       "url": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies",
@@ -641,14 +721,6 @@
       "summary": ""
     },
     {
-      "source": "DW",
-      "desk": "Global",
-      "url": "https://www.dw.com/en/sudan-war-still-world-s-largest-humanitarian-crisis/a-80263413",
-      "at": "2026-12-19T16:49:00+00:00",
-      "title": "Sudan war still world's largest humanitarian crisis",
-      "summary": ""
-    },
-    {
       "source": "France 24 Europe",
       "desk": "Europe",
       "url": "https://www.france24.com/en/europe/20261219-eu-chief-condemns-russian-drone-attacks-on-commercial-vessels-in-romanian-waters",
@@ -657,59 +729,11 @@
       "summary": ""
     },
     {
-      "source": "DW",
-      "desk": "Global",
-      "url": "https://www.dw.com/en/niger-expulsion-of-mahamid-arabs-leaves-future-uncertain-for-all/a-80265914",
-      "at": "2026-12-19T12:34:00+00:00",
-      "title": "Niger: Expulsion of Mahamid Arabs leaves future uncertain for all",
-      "summary": ""
-    },
-    {
-      "source": "UN News",
-      "desk": "Global",
-      "url": "https://news.un.org/en/story/2026/12/1169022",
-      "at": "2026-12-19T12:00:00+00:00",
-      "title": "Deepfakes: When proving the truth becomes harder than creating a lie",
-      "summary": ""
-    },
-    {
-      "source": "France 24 Europe",
-      "desk": "Europe",
-      "url": "https://www.france24.com/en/europe/20261219-ukraine-raves-techno-music-coping-war",
-      "at": "2026-12-19T08:33:13+00:00",
-      "title": "'You have to keep dancing': In Ukraine, raving in the face of war",
-      "summary": ""
-    },
-    {
-      "source": "DW",
-      "desk": "Global",
-      "url": "https://www.dw.com/en/viktor-orban-weaved-a-repressive-web-of-state-surveillance-in-hungary/a-80234390",
-      "at": "2026-12-19T07:24:00+00:00",
-      "title": "Viktor Orban weaved a repressive web of state surveillance in Hungary",
-      "summary": ""
-    },
-    {
       "source": "US SEC",
       "desk": "Markets",
       "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
       "at": "2026-12-18T21:12:39+00:00",
       "title": "SEC Rescinds Regulation NMS Rules 611 and 610(e)",
-      "summary": ""
-    },
-    {
-      "source": "DW",
-      "desk": "Global",
-      "url": "https://www.dw.com/en/what-will-happen-to-epstein-files-after-congress-overrides-trump-veto/a-80264884",
-      "at": "2026-12-18T19:17:00+00:00",
-      "title": "What will happen to Epstein files after Congress overrides Trump veto?",
-      "summary": ""
-    },
-    {
-      "source": "DW",
-      "desk": "Global",
-      "url": "https://www.dw.com/en/germany-calls-for-safe-sea-routes-amid-ukraine-iran-wars/a-80264783",
-      "at": "2026-12-18T17:33:00+00:00",
-      "title": "Germany calls for 'safe sea routes' amid Ukraine, Iran wars",
       "summary": ""
     },
     {
@@ -729,35 +753,11 @@
       "summary": ""
     },
     {
-      "source": "Council of the EU",
-      "desk": "Europe",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/18/council-approves-eu-uk-fishing-deal-for-2027/",
-      "at": "2026-12-18T15:35:00+00:00",
-      "title": "EU Council approves EU-UK fishing deal for 2027",
-      "summary": "The EU Council said it approved EU-UK agreement on fishing opportunities for jointly managed stocks for 2027."
-    },
-    {
-      "source": "DW",
-      "desk": "Global",
-      "url": "https://www.dw.com/en/china-warns-japan-to-stop-crossing-the-line-on-taiwan/a-80263067",
-      "at": "2026-12-18T14:51:00+00:00",
-      "title": "China warns Japan to 'stop crossing the line' on Taiwan",
-      "summary": ""
-    },
-    {
       "source": "ECB",
       "desk": "Markets",
       "url": "https://www.ecb.europa.eu/press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
       "at": "2026-12-18T14:00:00+00:00",
       "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
-      "summary": ""
-    },
-    {
-      "source": "US SEC",
-      "desk": "Markets",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-135-sec-publishes-updated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-offerings",
-      "at": "2026-12-18T13:50:00+00:00",
-      "title": "SEC Publishes Updated Market Statistics, Highlighting Increases in Proceeds Raised From IPO and Follow-On Offerings",
       "summary": ""
     },
     {
