@@ -49,6 +49,22 @@
   },
   "stories": [
     {
+      "source": "France 24",
+      "desk": "Global",
+      "url": "https://www.france24.com/en/middle-east/20261221-jordan-executes-nine-convicted-of-terrorism-offences",
+      "at": "2026-12-21T07:41:45+00:00",
+      "title": "Jordan executes nine convicted of terrorism offences",
+      "summary": ""
+    },
+    {
+      "source": "France 24",
+      "desk": "Global",
+      "url": "https://www.france24.com/en/live-news/20261221-frankie-valli-four-seasons-crooner-with-a-famous-falsetto-dead-at-92",
+      "at": "2026-12-21T06:07:33+00:00",
+      "title": "Frankie Valli, Four Seasons crooner with a famous falsetto, dead at 92",
+      "summary": ""
+    },
+    {
       "source": "Al Jazeera",
       "desk": "Global",
       "url": "https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino",
@@ -753,14 +769,6 @@
       "summary": "According to Council of the EU, the EU and Moldova opened negotiations on the EU acquis related to green agenda and sustainable connectivity (cluster 4) and resources, agriculture and cohesion (cluster 5)."
     },
     {
-      "source": "DW",
-      "desk": "Global",
-      "url": "https://www.dw.com/en/are-serbia-and-the-eu-turning-a-new-page/a-80261129",
-      "at": "2026-12-18T11:03:00+00:00",
-      "title": "Are Serbia and the EU turning a new page?",
-      "summary": ""
-    },
-    {
       "source": "Istat",
       "desk": "Italy",
       "url": "https://www.istat.it/en/press-release/production-in-the-construction-sector-october-2026/",
@@ -774,14 +782,6 @@
       "url": "https://www.bankofengland.co.uk/news/2026/december/pra-fca-and-lloyds-implement-coordinated-approach-to-appointments-for-the-lloyds-market",
       "at": "2026-12-18T10:00:00+00:00",
       "title": "PRA, FCA and Lloyd’s implement coordinated approach to appointments for the Lloyd’s market",
-      "summary": ""
-    },
-    {
-      "source": "France 24 Europe",
-      "desk": "Europe",
-      "url": "https://www.france24.com/en/europe/20261218-ukraine-strikes-russia-s-bridge-to-crimea-moscow-installed-official-says",
-      "at": "2026-12-18T09:45:34+00:00",
-      "title": "Ukraine strikes Russia's bridge to Crimea, Moscow-installed official says",
       "summary": ""
     },
     {
