@@ -49,6 +49,78 @@
   },
   "stories": [
     {
+      "source": "ECB",
+      "desk": "Markets",
+      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
+      "at": "2026-12-21T11:00:00+00:00",
+      "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
+      "summary": ""
+    },
+    {
+      "source": "ECB",
+      "desk": "Markets",
+      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html",
+      "at": "2026-12-21T11:00:00+00:00",
+      "title": "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/21/frances-macron-to-visit-peacekeepers-as-tension-rises-in-lebanon",
+      "at": "2026-12-21T10:51:04+00:00",
+      "title": "France’s Macron to visit peacekeepers as tension rises in Lebanon",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again",
+      "at": "2026-12-21T10:43:05+00:00",
+      "title": "Russia’s Crimea crisis: How is Ukraine striking the Kerch Bridge again?",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/21/thai-authorities-rescue-240-people-from-suspected-trafficking-network",
+      "at": "2026-12-21T10:35:35+00:00",
+      "title": "Thai authorities rescue 240 people, probe suspected trafficking network",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/21/road-crash-in-uaes-sharjah-kills-12",
+      "at": "2026-12-21T10:11:01+00:00",
+      "title": "Truck, bus crash on highway in UAE’s Sharjah, killing 12",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/21/egypts-iconic-singer-mohamed-mounir-dies-aged-72",
+      "at": "2026-12-21T10:09:12+00:00",
+      "title": "Egypt’s iconic singer Mohamed Mounir dies aged 72",
+      "summary": ""
+    },
+    {
+      "source": "France 24",
+      "desk": "Global",
+      "url": "https://www.france24.com/en/middle-east/20261221-lebanon-arrests-ex-army-chief-three-senior-officials-over-2020-beirut-port-blast",
+      "at": "2026-12-21T09:50:55+00:00",
+      "title": "Lebanon arrests ex-army chief, three senior officials over 2020 Beirut port blast",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/21/iranian-expert-killed-in-a-targeted-assassination-what-do-we-know",
+      "at": "2026-12-21T09:47:43+00:00",
+      "title": "Iranian ‘expert’ killed in a ‘targeted assassination’: What do we know?",
+      "summary": ""
+    },
+    {
       "source": "Al Jazeera",
       "desk": "Global",
       "url": "https://www.aljazeera.com/news/2026/12/21/gaza-at-a-crossroads-can-palestinians-move-beyond-survival",
@@ -681,14 +753,6 @@
       "summary": ""
     },
     {
-      "source": "France 24 Europe",
-      "desk": "Europe",
-      "url": "https://www.france24.com/en/europe/20261218-shared-success-ukraine-moldova-reach-milestone-in-eu-accession-bids",
-      "at": "2026-12-18T13:58:32+00:00",
-      "title": "'Shared success': Ukraine, Moldova reach milestone in EU accession bids",
-      "summary": ""
-    },
-    {
       "source": "US SEC",
       "desk": "Markets",
       "url": "https://www.sec.gov/newsroom/press-releases/2026-135-sec-publishes-updated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-offerings",
@@ -697,59 +761,11 @@
       "summary": ""
     },
     {
-      "source": "DW",
-      "desk": "Global",
-      "url": "https://www.dw.com/en/what-sara-duterte-s-ouster-means-for-philippine-politics/a-80262201",
-      "at": "2026-12-18T13:35:00+00:00",
-      "title": "What Sara Duterte's ouster means for Philippine politics",
-      "summary": ""
-    },
-    {
       "source": "Istat",
       "desk": "Italy",
       "url": "https://www.istat.it/en/press-release/violence-against-women-from-childhood-to-adulthood-year-2025/",
       "at": "2026-12-18T13:08:00+00:00",
       "title": "Violence against women from childhood to adulthood – Year 2025",
-      "summary": ""
-    },
-    {
-      "source": "Council of the EU",
-      "desk": "Europe",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/18/enlargement-eu-and-albania-provisionally-close-negotiations-on-trans-european-networks/",
-      "at": "2026-12-18T12:25:00+00:00",
-      "title": "EU and Albania provisionally close negotiations on trans-European networks",
-      "summary": "According to Council of the EU, the EU and Albania provisionally closed accession negotiations on trans-European networks (chapter 21)."
-    },
-    {
-      "source": "Council of the EU",
-      "desk": "Europe",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/18/guatemala-council-upholds-restrictive-measures-for-another-year/",
-      "at": "2026-12-18T12:00:00+00:00",
-      "title": "Guatemala: Council upholds restrictive measures for another year",
-      "summary": ""
-    },
-    {
-      "source": "UN News",
-      "desk": "Global",
-      "url": "https://news.un.org/en/story/2026/12/1169027",
-      "at": "2026-12-18T12:00:00+00:00",
-      "title": "Afghanistan: ‘More and more children are going to die’ as clinics close",
-      "summary": ""
-    },
-    {
-      "source": "UN News",
-      "desk": "Global",
-      "url": "https://news.un.org/en/story/2026/12/1169025",
-      "at": "2026-12-18T12:00:00+00:00",
-      "title": "Anti-migrant sentiment growing worldwide: IOM chief",
-      "summary": ""
-    },
-    {
-      "source": "UN News",
-      "desk": "Global",
-      "url": "https://news.un.org/en/story/2026/12/1169032",
-      "at": "2026-12-18T12:00:00+00:00",
-      "title": "Internet Governance Forum closes with call for inclusive, accountable AI",
       "summary": ""
     },
     {
@@ -775,22 +791,6 @@
       "at": "2026-12-18T10:03:49+00:00",
       "title": "Production in the construction sector – October 2026",
       "summary": "Istat reported that in October 2026, the index of production in construction increased by 0.6% over September and decreased by 1.8% year over year."
-    },
-    {
-      "source": "Bank of England",
-      "desk": "Markets",
-      "url": "https://www.bankofengland.co.uk/news/2026/december/pra-fca-and-lloyds-implement-coordinated-approach-to-appointments-for-the-lloyds-market",
-      "at": "2026-12-18T10:00:00+00:00",
-      "title": "PRA, FCA and Lloyd’s implement coordinated approach to appointments for the Lloyd’s market",
-      "summary": ""
-    },
-    {
-      "source": "ECB",
-      "desk": "Markets",
-      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
-      "at": "2026-12-18T09:00:00+00:00",
-      "title": "ECB wage tracker at 2.7% in 2027",
-      "summary": ""
     },
     {
       "source": "Istat",
