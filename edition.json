@@ -49,6 +49,46 @@
   },
   "stories": [
     {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/21/gaza-at-a-crossroads-can-palestinians-move-beyond-survival",
+      "at": "2026-12-21T09:02:05+00:00",
+      "title": "Gaza at a crossroads: Can Palestinians move beyond survival?",
+      "summary": ""
+    },
+    {
+      "source": "France 24",
+      "desk": "Global",
+      "url": "https://www.france24.com/en/asia-pacific/20261221-bangladesh-tightens-security-ahead-of-hasina-s-possible-return-after-deadly-clashes-kill-9",
+      "at": "2026-12-21T08:58:14+00:00",
+      "title": "Bangladesh tightens security ahead of ex-PM Hasina's possible return after deadly clashes",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant",
+      "at": "2026-12-21T08:37:50+00:00",
+      "title": "Two more ships attacked in Hormuz as Iran remains defiant",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast",
+      "at": "2026-12-21T08:28:59+00:00",
+      "title": "Lebanon judge issues arrest warrant for ex-army chief over Beirut blast",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/21/china-confirms-three-mers-cases-to-who",
+      "at": "2026-12-21T07:58:16+00:00",
+      "title": "China confirms three MERS cases to WHO",
+      "summary": ""
+    },
+    {
       "source": "France 24",
       "desk": "Global",
       "url": "https://www.france24.com/en/middle-east/20261221-jordan-executes-nine-convicted-of-terrorism-offences",
@@ -713,30 +753,6 @@
       "summary": ""
     },
     {
-      "source": "UN News",
-      "desk": "Global",
-      "url": "https://news.un.org/en/story/2026/12/1169031",
-      "at": "2026-12-18T12:00:00+00:00",
-      "title": "Guterres urges continued UN reform as he presents final UN80 progress report",
-      "summary": ""
-    },
-    {
-      "source": "UN News",
-      "desk": "Global",
-      "url": "https://news.un.org/en/story/2026/12/1169035",
-      "at": "2026-12-18T12:00:00+00:00",
-      "title": "Newborn dies from extreme cold as storms batter displacement sites in Gaza",
-      "summary": ""
-    },
-    {
-      "source": "UN News",
-      "desk": "Global",
-      "url": "https://news.un.org/en/story/2026/12/1169034",
-      "at": "2026-12-18T12:00:00+00:00",
-      "title": "Lebanon warns of ‘vacuum we must avoid’ as UN peacekeepers prepare to leave",
-      "summary": ""
-    },
-    {
       "source": "Istat",
       "desk": "Italy",
       "url": "https://www.istat.it/en/press-release/istat-poverty-statistics-year-2025/",
@@ -751,22 +767,6 @@
       "at": "2026-12-18T11:30:00+00:00",
       "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
       "summary": ""
-    },
-    {
-      "source": "Council of the EU",
-      "desk": "Europe",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/18/european-peace-facility-council-adopts-20-million-package-to-support-the-army-of-the-republic-of-north-macedonia/",
-      "at": "2026-12-18T11:20:00+00:00",
-      "title": "EU Council adopts €20 million package to support the Army of the Republic of North Macedonia",
-      "summary": "The EU Council said it adopted the fourth bilateral assistance measure under the European Peace Facility (EPF) to strengthen the operational readiness of the army of the Republic of North Macedonia."
-    },
-    {
-      "source": "Council of the EU",
-      "desk": "Europe",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/18/enlargement-eu-and-moldova-open-negotiations-on-two-remaining-clusters/",
-      "at": "2026-12-18T11:15:00+00:00",
-      "title": "EU and Moldova open negotiations on two remaining clusters",
-      "summary": "According to Council of the EU, the EU and Moldova opened negotiations on the EU acquis related to green agenda and sustainable connectivity (cluster 4) and resources, agriculture and cohesion (cluster 5)."
     },
     {
       "source": "Istat",
