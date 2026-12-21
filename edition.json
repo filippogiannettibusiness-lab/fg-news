@@ -49,11 +49,51 @@
   },
   "stories": [
     {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal",
+      "at": "2026-12-21T21:55:59+00:00",
+      "title": "US House votes to tighten AI chip exports to China amid Nvidia scandal",
+      "summary": ""
+    },
+    {
+      "source": "Council of the EU",
+      "desk": "Europe",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/21/statement-by-president-costa-on-the-adoption-by-the-us-congress-of-the-match-act/",
+      "at": "2026-12-21T21:49:00+00:00",
+      "title": "Statement by President Costa on the adoption by the US Congress of the MATCH Act",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/21/israel-orders-palestinians-near-jerusalem-to-demolish-their-own-homes",
+      "at": "2026-12-21T21:21:22+00:00",
+      "title": "Israel orders Palestinians near Jerusalem to demolish their own homes",
+      "summary": ""
+    },
+    {
+      "source": "France 24",
+      "desk": "Global",
+      "url": "https://www.france24.com/en/americas/20261221-security-council-picks-top-official-catherine-pollard-as-interim-un-chief",
+      "at": "2026-12-21T21:18:17+00:00",
+      "title": "🔴 Security Council picks Guyana's Catherine Pollard as interim UN secretary-general",
+      "summary": ""
+    },
+    {
       "source": "Federal Reserve",
       "desk": "Markets",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
       "at": "2026-12-21T21:00:00+00:00",
       "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/21/british-court-sentences-man-to-life-for-raping-ex-wife-in-pelicot-like-case",
+      "at": "2026-12-21T20:59:07+00:00",
+      "title": "British court sentences man to life for raping ex-wife in Pelicot-like case",
       "summary": ""
     },
     {
@@ -110,6 +150,14 @@
       "url": "https://www.france24.com/en/africa/20261221-benin-footballers-duck-for-cover-as-bees-swarm-pitch",
       "at": "2026-12-21T16:25:34+00:00",
       "title": "Benin footballers duck for cover as bees swarm pitch",
+      "summary": ""
+    },
+    {
+      "source": "France 24",
+      "desk": "Global",
+      "url": "https://www.france24.com/en/middle-east/20261221-macron-in-lebanon-calls-for-new-international-force-for-southern-lebanon",
+      "at": "2026-12-21T16:13:33+00:00",
+      "title": "Macron calls for new force, Israeli withdrawal from Lebanon during UN peacekeeper visit",
       "summary": ""
     },
     {
@@ -270,6 +318,30 @@
       "url": "https://news.un.org/en/story/2026/12/1169040",
       "at": "2026-12-21T12:00:00+00:00",
       "title": "Famine projected in three areas of South Sudan by March",
+      "summary": ""
+    },
+    {
+      "source": "UN News",
+      "desk": "Global",
+      "url": "https://news.un.org/en/story/2026/12/1169043",
+      "at": "2026-12-21T12:00:00+00:00",
+      "title": "World News in Brief: Deadly attacks on Zaporizhzhia, drone strikes in Darfur, concern over MERS deaths in China",
+      "summary": ""
+    },
+    {
+      "source": "UN News",
+      "desk": "Global",
+      "url": "https://news.un.org/en/story/2026/12/1169042",
+      "at": "2026-12-21T12:00:00+00:00",
+      "title": "Security Council recommends Catherine Pollard as Caretaker UN Secretary-General",
+      "summary": ""
+    },
+    {
+      "source": "UN News",
+      "desk": "Global",
+      "url": "https://news.un.org/en/story/2026/12/1169041",
+      "at": "2026-12-21T12:00:00+00:00",
+      "title": "‘Real’ risk of security vacuum as UN peacekeepers prepare to leave Lebanon",
       "summary": ""
     },
     {
@@ -681,70 +753,6 @@
       "summary": ""
     },
     {
-      "source": "France 24",
-      "desk": "Global",
-      "url": "https://www.france24.com/en/americas/20261220-us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority-to-democrats",
-      "at": "2026-12-20T14:28:03+00:00",
-      "title": "US Senate confirms more than 100 Trump nominees before GOP loses majority",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/20/trump-admin-moves-to-deport-somali-refugees-why-has-it-raised-alarm",
-      "at": "2026-12-20T13:13:48+00:00",
-      "title": "Trump admin moves to deport Somali refugees: Why has it raised alarm?",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again",
-      "at": "2026-12-20T13:05:44+00:00",
-      "title": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
-      "summary": ""
-    },
-    {
-      "source": "DW",
-      "desk": "Global",
-      "url": "https://www.dw.com/en/companies-exploit-lack-of-labor-rights-for-remote-workers-in-pakistan/a-80253549",
-      "at": "2026-12-20T12:52:00+00:00",
-      "title": "Companies exploit lack of labor rights for remote workers in Pakistan",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/20/eisenkots-gaza-strategy-mixes-trump-diplomacy-with-renewed-war-threats",
-      "at": "2026-12-20T12:46:41+00:00",
-      "title": "Eisenkot’s Gaza strategy mixes Trump diplomacy with renewed war threats",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/20/drone-attack-in-sudan-kills-13-civilians-rights-group-says",
-      "at": "2026-12-20T12:33:11+00:00",
-      "title": "Drone attack in Sudan kills 13 civilians, rights group says",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/20/how-severe-is-irans-energy-crisis-as-winter-sets-in",
-      "at": "2026-12-20T12:08:06+00:00",
-      "title": "How severe is Iran’s energy crisis as winter sets in?",
-      "summary": ""
-    },
-    {
-      "source": "UN News",
-      "desk": "Global",
-      "url": "https://news.un.org/en/story/2026/12/1169026",
-      "at": "2026-12-20T12:00:00+00:00",
-      "title": "The courage to speak out and defend human rights",
-      "summary": ""
-    },
-    {
       "source": "France 24 Europe",
       "desk": "Europe",
       "url": "https://www.france24.com/en/europe/20261220-ukraine-stages-new-attack-on-crimea-bridge",
@@ -766,14 +774,6 @@
       "url": "https://www.france24.com/en/europe/20261220-kharkiv-some-people-collective-raving-culture-war-ukraine",
       "at": "2026-12-20T05:43:51+00:00",
       "title": "'Some People' collective keeps culture alive in Kharkiv despite the war",
-      "summary": ""
-    },
-    {
-      "source": "France 24 Europe",
-      "desk": "Europe",
-      "url": "https://www.france24.com/en/europe/20261220-us-suspects-russia-was-behind-deadly-serbia-factory-explosion-nyt-reports",
-      "at": "2026-12-20T05:19:35+00:00",
-      "title": "US suspects Russia was behind deadly Serbia factory explosion, NYT reports",
       "summary": ""
     },
     {
