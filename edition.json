@@ -51,6 +51,46 @@
     {
       "source": "Al Jazeera",
       "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal",
+      "at": "2026-12-21T01:46:28+00:00",
+      "title": "US Senate passes chip export controls amid Nvidia scandal",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority",
+      "at": "2026-12-21T01:19:57+00:00",
+      "title": "US Senate confirms more than 100 Trump nominees before GOP loses majority",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services",
+      "at": "2026-12-21T00:37:47+00:00",
+      "title": "Cyberattack targets Libya’s government websites, disrupts services",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/21/why-mahamid-arabs-are-fleeing-niger-for-nigeria",
+      "at": "2026-12-21T00:10:26+00:00",
+      "title": "Why Mahamid Arabs are fleeing Niger for Nigeria",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/20/lula-names-close-adviser-audo-faleiro-as-brazils-next-foreign-minister",
+      "at": "2026-12-20T23:31:06+00:00",
+      "title": "Lula names close adviser Audo Faleiro as Brazil’s next foreign minister",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
       "url": "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase",
       "at": "2026-12-20T22:28:58+00:00",
       "title": "Indian mine blast death toll rises to 50 as rescue enters final phase",
@@ -374,6 +414,14 @@
       "url": "https://www.aljazeera.com/news/2026/12/20/mexicos-zapatistas-join-march-for-the-countrys-disappeared",
       "at": "2026-12-20T06:57:25+00:00",
       "title": "Mexico’s Zapatistas join march for the country’s disappeared",
+      "summary": ""
+    },
+    {
+      "source": "France 24 Europe",
+      "desk": "Europe",
+      "url": "https://www.france24.com/en/europe/20261220-live-ukraine-launches-new-attack-on-key-bridge-to-crimea-russia-says",
+      "at": "2026-12-20T06:45:19+00:00",
+      "title": "Russian strikes kill four in Ukraine's Zaporizhzhia, Zelensky says",
       "summary": ""
     },
     {
@@ -769,30 +817,6 @@
       "summary": ""
     },
     {
-      "source": "BIS",
-      "desk": "Markets",
-      "url": "https://www.bis.org/speeches/20261218-monetary-policy-age-ai-and-supply-shocks",
-      "at": "2026-12-18T00:00:00+00:00",
-      "title": "Monetary policy in the age of AI and supply shocks",
-      "summary": ""
-    },
-    {
-      "source": "BIS",
-      "desk": "Markets",
-      "url": "https://www.bis.org/speeches/20261218-trading-room-bank-france-100-years-old-100-years-heart-markets-building-trust",
-      "at": "2026-12-18T00:00:00+00:00",
-      "title": "The trading room at the Bank of France is 100 years old – “100 years at the heart of the markets, building trust”",
-      "summary": ""
-    },
-    {
-      "source": "BIS",
-      "desk": "Markets",
-      "url": "https://www.bis.org/speeches/20261218-we-have-kept-policy-rate-unchanged",
-      "at": "2026-12-18T00:00:00+00:00",
-      "title": "We have kept the policy rate unchanged",
-      "summary": ""
-    },
-    {
       "source": "OpenAI",
       "desk": "AI",
       "url": "https://openai.com/index/market-beyond-your-means",
@@ -806,30 +830,6 @@
       "url": "https://openai.com/index/faster-inference-with-etched",
       "at": "2026-12-18T00:00:00+00:00",
       "title": "From better models to faster inference with Etched",
-      "summary": ""
-    },
-    {
-      "source": "France 24 Europe",
-      "desk": "Europe",
-      "url": "https://www.france24.com/en/europe/20261217-spanish-police-raid-vox-headquarters-in-eu-fraud-investigation",
-      "at": "2026-12-17T22:24:15+00:00",
-      "title": "Spanish police raid Vox headquarters in EU fraud investigation",
-      "summary": ""
-    },
-    {
-      "source": "MIT News",
-      "desk": "AI",
-      "url": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217",
-      "at": "2026-12-17T21:00:00+00:00",
-      "title": "To adapt an AI model to a small device, keep its training notes concise",
-      "summary": ""
-    },
-    {
-      "source": "France 24 Europe",
-      "desk": "Europe",
-      "url": "https://www.france24.com/en/europe/20261217-uk-pm-burnham-presents-plan-to-scrap-700-year-old-house-of-lords",
-      "at": "2026-12-17T20:51:33+00:00",
-      "title": "UK's Burnham wants to scrap 700-year old House of Lords. Here's what that means",
       "summary": ""
     },
     {
