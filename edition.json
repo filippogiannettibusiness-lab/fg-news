@@ -51,6 +51,38 @@
     {
       "source": "Al Jazeera",
       "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino",
+      "at": "2026-12-21T05:20:53+00:00",
+      "title": "Death toll rises to 19 in Ecuador floods linked to El Nino",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim",
+      "at": "2026-12-21T04:34:18+00:00",
+      "title": "Key political coalition pulls support for Malaysia PM Anwar Ibrahim",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/21/iraq-kurdish-authorities-reach-border-deal-amid-tensions",
+      "at": "2026-12-21T03:41:30+00:00",
+      "title": "Iraq, Kurdish authorities reach border deal amid tensions",
+      "summary": ""
+    },
+    {
+      "source": "France 24",
+      "desk": "Global",
+      "url": "https://www.france24.com/en/americas/20261221-ecuador-el-ni%C3%B1o-related-flood-death-toll-more-than-doubles-to-19",
+      "at": "2026-12-21T03:25:56+00:00",
+      "title": "Ecuador's El Niño-related flood death toll more than doubles to 19",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
       "url": "https://www.aljazeera.com/news/2026/12/21/copper-mine-in-chile-still-spilling-contaminated-water-into-river",
       "at": "2026-12-21T03:15:23+00:00",
       "title": "Copper mine in Chile still spilling contaminated water into river",
@@ -753,14 +785,6 @@
       "summary": ""
     },
     {
-      "source": "Council of the EU",
-      "desk": "Europe",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/18/enlargement-eu-opens-accession-negotiations-with-ukraine-on-the-remaining-two-clusters/",
-      "at": "2026-12-18T09:30:00+00:00",
-      "title": "EU opens accession negotiations with Ukraine on the remaining two clusters",
-      "summary": "According to Council of the EU, the EU and Ukraine opened negotiations on the EU acquis related to green agenda and sustainable connectivity (cluster 4) and resources, agriculture and cohesion (cluster 5)."
-    },
-    {
       "source": "ECB",
       "desk": "Markets",
       "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
@@ -777,14 +801,6 @@
       "summary": "Istat reported that in September 2026 the calendar adjusted industry turnover index was up 5.6% in value year over year."
     },
     {
-      "source": "DW",
-      "desk": "Global",
-      "url": "https://www.dw.com/en/why-un-s-search-for-a-new-leader-has-proven-to-be-so-difficult/a-80260026",
-      "at": "2026-12-18T08:29:00+00:00",
-      "title": "Why UN's search for a new leader has proven to be so difficult",
-      "summary": ""
-    },
-    {
       "source": "OpenAI",
       "desk": "AI",
       "url": "https://openai.com/index/introducing-gpt-live-1-2",
@@ -798,22 +814,6 @@
       "url": "https://openai.com/index/how-we-built-intelligent-ui",
       "at": "2026-12-18T08:00:00+00:00",
       "title": "How we built Intelligent UI in ChatGPT",
-      "summary": ""
-    },
-    {
-      "source": "France 24 Europe",
-      "desk": "Europe",
-      "url": "https://www.france24.com/en/europe/20261218-live-ukraine-attacks-russia-bridge-crimea-moscow-installed-official-says",
-      "at": "2026-12-18T06:57:24+00:00",
-      "title": "Zelensky says holiday truces offer 'good chance' for lasting ceasefire with Russia",
-      "summary": ""
-    },
-    {
-      "source": "DW",
-      "desk": "Global",
-      "url": "https://www.dw.com/en/a-reset-of-diplomatic-ties-between-the-eu-and-the-sahel/a-80230135",
-      "at": "2026-12-18T06:39:00+00:00",
-      "title": "A reset of diplomatic ties between the EU and the Sahel?",
       "summary": ""
     },
     {
