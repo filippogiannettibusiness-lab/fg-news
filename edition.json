@@ -51,6 +51,54 @@
     {
       "source": "DW",
       "desk": "Global",
+      "url": "https://www.dw.com/en/hezbollah-s-protests-grow-as-lebanon-israel-push-disarmament/a-80277834",
+      "at": "2026-12-22T17:11:00+00:00",
+      "title": "Hezbollah's protests grow as Lebanon, Israel push disarmament",
+      "summary": ""
+    },
+    {
+      "source": "DW",
+      "desk": "Global",
+      "url": "https://www.dw.com/en/sudan-and-ethiopia-is-a-broader-war-looming-at-the-horn-of-africa/a-80270800",
+      "at": "2026-12-22T16:42:00+00:00",
+      "title": "Sudan and Ethiopia: Is a broader war looming at the Horn of Africa?",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know",
+      "at": "2026-12-22T16:35:18+00:00",
+      "title": "Mystery drone attack kills one Iraqi and three Iranians: What do we know?",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/22/indias-deadly-coal-mine-disaster-families-clash-with-police-over-delays",
+      "at": "2026-12-22T15:55:13+00:00",
+      "title": "India’s coal mine disaster: Families clash with government over delays",
+      "summary": ""
+    },
+    {
+      "source": "France 24 Europe",
+      "desk": "Europe",
+      "url": "https://www.france24.com/en/europe/20261222-memory-russia-destroys-ships-ukraine-khortytsia-island",
+      "at": "2026-12-22T15:48:05+00:00",
+      "title": "‘They want to destroy our memory’: Russia bombs 18th-century ships in Ukraine",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-sale-to-saudi-arabia",
+      "at": "2026-12-22T15:06:08+00:00",
+      "title": "US approves $12bn ballistic warning system sale to Saudi Arabia",
+      "summary": ""
+    },
+    {
+      "source": "DW",
+      "desk": "Global",
       "url": "https://www.dw.com/en/can-west-fend-off-north-korea-s-cryptocurrency-hackers/a-80277793",
       "at": "2026-12-22T14:39:00+00:00",
       "title": "Can West fend off North Korea's cryptocurrency hackers?",
@@ -145,6 +193,14 @@
       "summary": ""
     },
     {
+      "source": "UN News",
+      "desk": "Global",
+      "url": "https://news.un.org/en/story/2026/12/1169046",
+      "at": "2026-12-22T12:00:00+00:00",
+      "title": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
+      "summary": ""
+    },
+    {
       "source": "Al Jazeera",
       "desk": "Global",
       "url": "https://www.aljazeera.com/news/2026/12/22/india-bans-overseas-citizens-foreigners-from-antigovernment-protests",
@@ -158,6 +214,14 @@
       "url": "https://www.aljazeera.com/news/2026/12/22/china-decries-us-disruption-of-its-latin-america-ties-after-visas-revoked",
       "at": "2026-12-22T11:45:55+00:00",
       "title": "China decries US disruption of its Latin America ties after visas revoked",
+      "summary": ""
+    },
+    {
+      "source": "France 24",
+      "desk": "Global",
+      "url": "https://www.france24.com/en/live-news/20261222-el-nino-to-peak-in-january-then-stay-strong-un",
+      "at": "2026-12-22T11:37:34+00:00",
+      "title": "El Nino to peak in January, then stay strong: UN",
       "summary": ""
     },
     {
@@ -713,62 +777,6 @@
       "summary": ""
     },
     {
-      "source": "UN News",
-      "desk": "Global",
-      "url": "https://news.un.org/en/story/2026/12/1169036",
-      "at": "2026-12-21T12:00:00+00:00",
-      "title": "More than a game: How basketball is helping young people find hope, belonging and a future",
-      "summary": ""
-    },
-    {
-      "source": "UN News",
-      "desk": "Global",
-      "url": "https://news.un.org/en/story/2026/12/1169038",
-      "at": "2026-12-21T12:00:00+00:00",
-      "title": "Security Council LIVE: Drones, displacement and a widening war in Sudan",
-      "summary": ""
-    },
-    {
-      "source": "UN News",
-      "desk": "Global",
-      "url": "https://news.un.org/en/story/2026/12/1169040",
-      "at": "2026-12-21T12:00:00+00:00",
-      "title": "Famine projected in three areas of South Sudan by March",
-      "summary": ""
-    },
-    {
-      "source": "UN News",
-      "desk": "Global",
-      "url": "https://news.un.org/en/story/2026/12/1169043",
-      "at": "2026-12-21T12:00:00+00:00",
-      "title": "World News in Brief: Deadly attacks on Zaporizhzhia, drone strikes in Darfur, concern over MERS deaths in China",
-      "summary": ""
-    },
-    {
-      "source": "UN News",
-      "desk": "Global",
-      "url": "https://news.un.org/en/story/2026/12/1169042",
-      "at": "2026-12-21T12:00:00+00:00",
-      "title": "Security Council recommends Catherine Pollard as Caretaker UN Secretary-General",
-      "summary": ""
-    },
-    {
-      "source": "UN News",
-      "desk": "Global",
-      "url": "https://news.un.org/en/story/2026/12/1169041",
-      "at": "2026-12-21T12:00:00+00:00",
-      "title": "‘Real’ risk of security vacuum as UN peacekeepers prepare to leave Lebanon",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/21/australians-rally-against-state-govt-plan-to-scrap-first-nations-treaty",
-      "at": "2026-12-21T11:34:23+00:00",
-      "title": "Australians rally against state gov’t plan to scrap First Nations treaty",
-      "summary": ""
-    },
-    {
       "source": "OpenAI",
       "desk": "AI",
       "url": "https://openai.com/index/gpt-ada-physics",
@@ -798,14 +806,6 @@
       "url": "https://www.france24.com/en/europe/20261220-ukraine-stages-new-attack-on-crimea-bridge",
       "at": "2026-12-20T10:45:35+00:00",
       "title": "Ukraine stages new attack on Crimea bridge ahead of end-of-year ceasefires",
-      "summary": ""
-    },
-    {
-      "source": "France 24 Europe",
-      "desk": "Europe",
-      "url": "https://www.france24.com/en/europe/20261220-live-ukraine-launches-new-attack-on-key-bridge-to-crimea-russia-says",
-      "at": "2026-12-20T06:45:19+00:00",
-      "title": "Russian strikes kill four in Ukraine's Zaporizhzhia, Zelensky says",
       "summary": ""
     },
     {
