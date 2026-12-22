@@ -1,53 +1,109 @@
 {
   "version": 1,
   "fx": {
-    "day": "2026-12-21",
-    "previous": "2026-12-18",
-    "checked": "2026-12-21T15:23:31.837295+00:00",
+    "day": "2026-12-22",
+    "previous": "2026-12-21",
+    "checked": "2026-12-22T15:23:34.847692+00:00",
     "quotes": [
       {
         "code": "USD",
-        "rate": "1.0707",
-        "pct": "+0.03"
+        "rate": "1.069",
+        "pct": "-0.16"
       },
       {
         "code": "GBP",
-        "rate": "0.83743",
-        "pct": "+0.11"
+        "rate": "0.83609",
+        "pct": "-0.16"
       },
       {
         "code": "JPY",
-        "rate": "173.05",
-        "pct": "+0.10"
+        "rate": "172.84",
+        "pct": "-0.12"
       },
       {
         "code": "CHF",
-        "rate": "0.9277",
-        "pct": "-0.17"
+        "rate": "0.9247",
+        "pct": "-0.32"
       },
       {
         "code": "CAD",
-        "rate": "1.5431",
-        "pct": "-0.14"
+        "rate": "1.5345",
+        "pct": "-0.56"
       },
       {
         "code": "AUD",
-        "rate": "1.6517",
-        "pct": "-0.19"
+        "rate": "1.6458",
+        "pct": "-0.36"
       },
       {
         "code": "CNY",
-        "rate": "7.1782",
-        "pct": "+0.03"
+        "rate": "7.1692",
+        "pct": "-0.13"
       },
       {
         "code": "SEK",
-        "rate": "11.2465",
-        "pct": "-0.32"
+        "rate": "11.2555",
+        "pct": "+0.08"
       }
     ]
   },
   "stories": [
+    {
+      "source": "DW",
+      "desk": "Global",
+      "url": "https://www.dw.com/en/can-west-fend-off-north-korea-s-cryptocurrency-hackers/a-80277793",
+      "at": "2026-12-22T14:39:00+00:00",
+      "title": "Can West fend off North Korea's cryptocurrency hackers?",
+      "summary": ""
+    },
+    {
+      "source": "DW",
+      "desk": "Global",
+      "url": "https://www.dw.com/en/iran-us-conflict-will-tensions-escalate-again-in-2027/a-80277524",
+      "at": "2026-12-22T14:39:00+00:00",
+      "title": "Iran-US conflict: Will tensions escalate again in 2027?",
+      "summary": ""
+    },
+    {
+      "source": "Google DeepMind",
+      "desk": "AI",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "at": "2026-12-22T14:02:46+00:00",
+      "title": "Bringing real-time security oversight to AI agents",
+      "summary": ""
+    },
+    {
+      "source": "DW",
+      "desk": "Global",
+      "url": "https://www.dw.com/en/gaza-s-board-of-peace-ceasefire-process-stalls-amid-political-deadlock/a-80278041",
+      "at": "2026-12-22T13:58:00+00:00",
+      "title": "Gaza's Board of Peace ceasefire process stalls amid political deadlock",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/22/iran-undergoes-another-shutdown-amid-energy-woes-flu-outbreak",
+      "at": "2026-12-22T13:45:41+00:00",
+      "title": "Iran undergoes another shutdown amid energy woes, flu outbreak",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/22/drone-strike-kills-three-in-central-gaza",
+      "at": "2026-12-22T13:36:01+00:00",
+      "title": "Israeli drone strike kills three in central Gaza",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/22/media-stunt-french-fms-gaza-visit-under-scrutiny-amid-israeli-curbs",
+      "at": "2026-12-22T13:31:45+00:00",
+      "title": "‘Media stunt’: French FM’s Gaza ‘visit’ under scrutiny amid Israeli curbs",
+      "summary": ""
+    },
     {
       "source": "Al Jazeera",
       "desk": "Global",
@@ -366,6 +422,22 @@
       "url": "https://www.wto.org/english/news_e/news26_e/tech_22dec26_591_e.htm",
       "at": "2026-12-22T00:00:00+00:00",
       "title": "Republic of Korea gives CHF 61,500 to WTO Global Trust Fund and Chairs Programme",
+      "summary": ""
+    },
+    {
+      "source": "WTO",
+      "desk": "Global",
+      "url": "https://www.wto.org/english/news_e/news26_e/jssdr_22dec26_592_e.htm",
+      "at": "2026-12-22T00:00:00+00:00",
+      "title": "Services domestic regulation disciplines enter into force for the Philippines",
+      "summary": ""
+    },
+    {
+      "source": "OpenAI",
+      "desk": "AI",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "at": "2026-12-22T00:00:00+00:00",
+      "title": "Opening an OpenAI Office in Canada",
       "summary": ""
     },
     {
@@ -697,62 +769,6 @@
       "summary": ""
     },
     {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/21/netanyahus-strategy-turn-violent-protests-into-a-path-back-to-power",
-      "at": "2026-12-21T11:25:43+00:00",
-      "title": "Netanyahu’s strategy: Turn violent protests into a path back to power",
-      "summary": ""
-    },
-    {
-      "source": "ECB",
-      "desk": "Markets",
-      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
-      "at": "2026-12-21T11:00:00+00:00",
-      "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
-      "summary": ""
-    },
-    {
-      "source": "ECB",
-      "desk": "Markets",
-      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html",
-      "at": "2026-12-21T11:00:00+00:00",
-      "title": "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/21/frances-macron-to-visit-peacekeepers-as-tension-rises-in-lebanon",
-      "at": "2026-12-21T10:51:04+00:00",
-      "title": "France’s Macron to visit peacekeepers as tension rises in Lebanon",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again",
-      "at": "2026-12-21T10:43:05+00:00",
-      "title": "Russia’s Crimea crisis: How is Ukraine striking the Kerch Bridge again?",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/21/thai-authorities-rescue-240-people-from-suspected-trafficking-network",
-      "at": "2026-12-21T10:35:35+00:00",
-      "title": "Thai authorities rescue 240 people, probe suspected trafficking network",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/21/road-crash-in-uaes-sharjah-kills-12",
-      "at": "2026-12-21T10:11:01+00:00",
-      "title": "Truck, bus crash on highway in UAE’s Sharjah, killing 12",
-      "summary": ""
-    },
-    {
       "source": "OpenAI",
       "desk": "AI",
       "url": "https://openai.com/index/gpt-ada-physics",
@@ -777,14 +793,6 @@
       "summary": ""
     },
     {
-      "source": "OpenAI",
-      "desk": "AI",
-      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-      "at": "2026-12-21T00:00:00+00:00",
-      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "summary": ""
-    },
-    {
       "source": "France 24 Europe",
       "desk": "Europe",
       "url": "https://www.france24.com/en/europe/20261220-ukraine-stages-new-attack-on-crimea-bridge",
@@ -798,14 +806,6 @@
       "url": "https://www.france24.com/en/europe/20261220-live-ukraine-launches-new-attack-on-key-bridge-to-crimea-russia-says",
       "at": "2026-12-20T06:45:19+00:00",
       "title": "Russian strikes kill four in Ukraine's Zaporizhzhia, Zelensky says",
-      "summary": ""
-    },
-    {
-      "source": "MIT News",
-      "desk": "AI",
-      "url": "https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218",
-      "at": "2026-12-18T16:00:00+00:00",
-      "title": "Concerto Biosciences is tapping into the power of microbial communities",
       "summary": ""
     },
     {
