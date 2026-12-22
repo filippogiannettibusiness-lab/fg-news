@@ -49,6 +49,46 @@
   },
   "stories": [
     {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know",
+      "at": "2026-12-22T22:36:31+00:00",
+      "title": "US approves $12bn ballistic warning system for Saudi Arabia: What we know",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/22/more-than-70-quarantined-in-swiss-border-city-after-measles-outbreak",
+      "at": "2026-12-22T22:06:12+00:00",
+      "title": "More than 70 quarantined in Swiss border city after measles outbreak",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/22/un-raises-palestinian-aid-appeal-as-israeli-barriers-hike-costs",
+      "at": "2026-12-22T21:09:30+00:00",
+      "title": "UN raises Palestinian aid appeal as Israeli barriers hike costs",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/22/top-senate-democrat-summons-hegseth-to-face-congress-in-january",
+      "at": "2026-12-22T20:57:23+00:00",
+      "title": "Hegseth summoned to answer for Iran war when Democrats take Senate control",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/22/trump-picks-energy-official-jarrod-agen-as-new-white-house-comms-director",
+      "at": "2026-12-22T20:57:10+00:00",
+      "title": "Trump picks energy official Jarrod Agen as new White House comms director",
+      "summary": ""
+    },
+    {
       "source": "DW",
       "desk": "Global",
       "url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193",
@@ -302,6 +342,30 @@
       "url": "https://openai.com/index/openai-safety-cases-update",
       "at": "2026-12-22T12:00:00+00:00",
       "title": "An update on OpenAI’s approach to safety cases",
+      "summary": ""
+    },
+    {
+      "source": "UN News",
+      "desk": "Global",
+      "url": "https://news.un.org/en/story/2026/12/1169058",
+      "at": "2026-12-22T12:00:00+00:00",
+      "title": "World News in Brief: UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Congo Ebola response disrupted",
+      "summary": ""
+    },
+    {
+      "source": "UN News",
+      "desk": "Global",
+      "url": "https://news.un.org/en/story/2026/12/1169057",
+      "at": "2026-12-22T12:00:00+00:00",
+      "title": "Catherine Pollard: A career behind the scenes at the United Nations",
+      "summary": ""
+    },
+    {
+      "source": "UN News",
+      "desk": "Global",
+      "url": "https://news.un.org/en/story/2026/12/1169054",
+      "at": "2026-12-22T12:00:00+00:00",
+      "title": "Childhood goes underground in Ukraine as fifth Christmas of full-scale war nears",
       "summary": ""
     },
     {
@@ -713,14 +777,6 @@
       "summary": ""
     },
     {
-      "source": "France 24",
-      "desk": "Global",
-      "url": "https://www.france24.com/en/asia-pacific/20261221-thailand-finds-240-migrants-on-uninhabited-islands-after-discovery-of-traffickers-camp",
-      "at": "2026-12-21T16:54:03+00:00",
-      "title": "Thailand finds 240 migrants on uninhabited islands after discovery of traffickers' camp",
-      "summary": ""
-    },
-    {
       "source": "US SEC",
       "desk": "Markets",
       "url": "https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million",
@@ -729,67 +785,11 @@
       "summary": ""
     },
     {
-      "source": "France 24",
-      "desk": "Global",
-      "url": "https://www.france24.com/en/africa/20261221-benin-footballers-duck-for-cover-as-bees-swarm-pitch",
-      "at": "2026-12-21T16:25:34+00:00",
-      "title": "Benin footballers duck for cover as bees swarm pitch",
-      "summary": ""
-    },
-    {
-      "source": "France 24",
-      "desk": "Global",
-      "url": "https://www.france24.com/en/middle-east/20261221-macron-in-lebanon-calls-for-new-international-force-for-southern-lebanon",
-      "at": "2026-12-21T16:13:33+00:00",
-      "title": "Macron calls for new force, Israeli withdrawal from Lebanon during UN peacekeeper visit",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/21/serbian-police-arrest-former-pm-and-eight-others-over-corruption",
-      "at": "2026-12-21T16:08:26+00:00",
-      "title": "Serbian police arrest former PM and eight others over corruption",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/21/at-least-three-killed-after-israel-shells-unrwa-building-in-gaza",
-      "at": "2026-12-21T16:01:21+00:00",
-      "title": "At least three killed after Israel shells UNRWA building in Gaza",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/21/we-often-work-through-a-lot-of-trauma-homelessness-rises-in-britain",
-      "at": "2026-12-21T15:49:22+00:00",
-      "title": "‘We often work through a lot of trauma’: Homelessness rises in Britain",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/21/russia-rejects-links-to-serbia-blast-as-eu-investigators-launch-probe",
-      "at": "2026-12-21T14:34:22+00:00",
-      "title": "Russia rejects links to Serbia blast as EU investigators launch probe",
-      "summary": ""
-    },
-    {
       "source": "France 24 Europe",
       "desk": "Europe",
       "url": "https://www.france24.com/en/europe/20261221-uk-man-who-raped-wife-in-pelicot-like-case-given-life-sentence",
       "at": "2026-12-21T14:11:36+00:00",
       "title": "UK man who raped wife in Pelicot-like case given life sentence",
-      "summary": ""
-    },
-    {
-      "source": "France 24",
-      "desk": "Global",
-      "url": "https://www.france24.com/en/middle-east/20261221-saddam-haftar-takes-over-from-his-father-as-head-of-eastern-libya-s-military",
-      "at": "2026-12-21T14:01:14+00:00",
-      "title": "Saddam Haftar takes over from his father as head of eastern Libya's military",
       "summary": ""
     },
     {
