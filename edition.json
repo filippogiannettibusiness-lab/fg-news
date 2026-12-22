@@ -49,11 +49,83 @@
   },
   "stories": [
     {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi",
+      "at": "2026-12-22T10:54:11+00:00",
+      "title": "Iran blames US for Iraq strike that killed three Iranians and an Iraqi",
+      "summary": ""
+    },
+    {
+      "source": "France 24",
+      "desk": "Global",
+      "url": "https://www.france24.com/en/asia-pacific/20261222-the-eu-or-moscow-how-armenia-proposed-referendums-could-reshape-its-geopolitical-ties",
+      "at": "2026-12-22T10:43:10+00:00",
+      "title": "The EU or Moscow? How Armenia's proposed referendums could reshape its geopolitical ties",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/22/iran-to-refer-uae-to-un-security-council-over-officials-claim-on-strikes",
+      "at": "2026-12-22T10:18:30+00:00",
+      "title": "Iran to refer UAE to UN Security Council over official’s claim on strikes",
+      "summary": ""
+    },
+    {
+      "source": "MIT News",
+      "desk": "AI",
+      "url": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
+      "at": "2026-12-22T10:00:00+00:00",
+      "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/22/canadian-firm-declares-force-majeure-at-pakistan-mine-after-deadly-attack",
+      "at": "2026-12-22T09:51:07+00:00",
+      "title": "Canadian firm declares force majeure at Pakistan mine after deadly attack",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/22/hundreds-of-flights-cancelled-as-storm-disrupts-pre-christmas-travel-in-us",
+      "at": "2026-12-22T09:26:52+00:00",
+      "title": "Hundreds of flights cancelled as storm disrupts pre-Christmas travel in US",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/22/who-is-catherine-pollard-the-interim-un-chief-and-what-happens-next",
+      "at": "2026-12-22T09:25:20+00:00",
+      "title": "Who is Catherine Pollard, the interim UN chief, and what happens next?",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/22/saudi-led-coalition-strikes-houthi-targets-as-un-warns-of-taiz-famine",
+      "at": "2026-12-22T09:07:35+00:00",
+      "title": "Saudi-led coalition strikes Houthi targets as UN warns of Taiz famine",
+      "summary": ""
+    },
+    {
       "source": "DW Business",
       "desk": "Markets",
       "url": "https://www.dw.com/en/ai-advances-heighten-cybersecurity-risks-for-digital-banking/a-80268831",
       "at": "2026-12-22T09:04:00+00:00",
       "title": "AI advances heighten cybersecurity risks for digital banking",
+      "summary": ""
+    },
+    {
+      "source": "DW Business",
+      "desk": "Markets",
+      "url": "https://www.dw.com/en/how-ai-is-raising-cybersecurity-risks-for-digital-banking/a-80268831",
+      "at": "2026-12-22T09:04:00+00:00",
+      "title": "How AI is raising cybersecurity risks for digital banking",
       "summary": ""
     },
     {
@@ -681,14 +753,6 @@
       "summary": ""
     },
     {
-      "source": "France 24",
-      "desk": "Global",
-      "url": "https://www.france24.com/en/live-news/20261221-frankie-valli-four-seasons-crooner-with-a-famous-falsetto-dead-at-92",
-      "at": "2026-12-21T06:07:33+00:00",
-      "title": "Frankie Valli, Four Seasons crooner with a famous falsetto, dead at 92",
-      "summary": ""
-    },
-    {
       "source": "OpenAI",
       "desk": "AI",
       "url": "https://openai.com/index/gpt-ada-physics",
@@ -705,67 +769,11 @@
       "summary": ""
     },
     {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino",
-      "at": "2026-12-21T05:20:53+00:00",
-      "title": "Death toll rises to 19 in Ecuador floods linked to El Nino",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim",
-      "at": "2026-12-21T04:34:18+00:00",
-      "title": "Key political coalition pulls support for Malaysia PM Anwar Ibrahim",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/21/iraq-kurdish-authorities-reach-border-deal-amid-tensions",
-      "at": "2026-12-21T03:41:30+00:00",
-      "title": "Iraq, Kurdish authorities reach border deal amid tensions",
-      "summary": ""
-    },
-    {
-      "source": "France 24",
-      "desk": "Global",
-      "url": "https://www.france24.com/en/americas/20261221-ecuador-el-ni%C3%B1o-related-flood-death-toll-more-than-doubles-to-19",
-      "at": "2026-12-21T03:25:56+00:00",
-      "title": "Ecuador's El Niño-related flood death toll more than doubles to 19",
-      "summary": ""
-    },
-    {
       "source": "France 24 Europe",
       "desk": "Europe",
       "url": "https://www.france24.com/en/europe/20261221-live-macron-to-visit-french-peacekeepers-in-lebanon-as-tensions-rise",
       "at": "2026-12-21T03:15:25+00:00",
       "title": "Macron visits French peacekeepers in Lebanon, calls for 'new multinational mission'",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/21/copper-mine-in-chile-still-spilling-contaminated-water-into-river",
-      "at": "2026-12-21T03:15:23+00:00",
-      "title": "Copper mine in Chile still spilling contaminated water into river",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal",
-      "at": "2026-12-21T01:46:28+00:00",
-      "title": "US Senate passes chip export controls amid Nvidia scandal",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority",
-      "at": "2026-12-21T01:19:57+00:00",
-      "title": "US Senate confirms more than 100 Trump nominees before GOP loses majority",
       "summary": ""
     },
     {
@@ -814,14 +822,6 @@
       "url": "https://www.istat.it/en/press-release/istat-poverty-statistics-year-2025/",
       "at": "2026-12-18T11:35:58+00:00",
       "title": "Istat poverty statistics – Year 2025",
-      "summary": ""
-    },
-    {
-      "source": "OpenAI",
-      "desk": "AI",
-      "url": "https://openai.com/index/human-oversight-of-ai-research",
-      "at": "2026-12-18T11:30:00+00:00",
-      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
       "summary": ""
     },
     {
