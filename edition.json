@@ -49,6 +49,46 @@
   },
   "stories": [
     {
+      "source": "DW",
+      "desk": "Global",
+      "url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193",
+      "at": "2026-12-22T20:38:00+00:00",
+      "title": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
+      "summary": ""
+    },
+    {
+      "source": "DW",
+      "desk": "Global",
+      "url": "https://www.dw.com/en/christmas-comes-early-for-spain-s-el-gordo-lottery-winners/a-80281974",
+      "at": "2026-12-22T20:34:00+00:00",
+      "title": "Christmas comes early for Spain's El Gordo lottery winners",
+      "summary": ""
+    },
+    {
+      "source": "MIT News",
+      "desk": "AI",
+      "url": "https://news.mit.edu/2026/mit-community-members-elected-national-academy-inventors-1222",
+      "at": "2026-12-22T20:15:00+00:00",
+      "title": "MIT community members elected to the National Academy of Inventors for 2026",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/22/at-least-23-killed-after-a-landslide-in-peru-sweeps-vehicles-into-a-river",
+      "at": "2026-12-22T19:57:51+00:00",
+      "title": "At least 23 killed after a landslide in Peru sweeps vehicles into a river",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/22/top-icc-official-says-states-must-act-now-to-protect-against-us-sanctions",
+      "at": "2026-12-22T19:15:10+00:00",
+      "title": "Top ICC official says states must act ‘now’ to protect against US sanctions",
+      "summary": ""
+    },
+    {
       "source": "OpenAI",
       "desk": "AI",
       "url": "https://openai.com/index/chatgpt-financial-services-updates",
@@ -750,46 +790,6 @@
       "url": "https://www.france24.com/en/middle-east/20261221-saddam-haftar-takes-over-from-his-father-as-head-of-eastern-libya-s-military",
       "at": "2026-12-21T14:01:14+00:00",
       "title": "Saddam Haftar takes over from his father as head of eastern Libya's military",
-      "summary": ""
-    },
-    {
-      "source": "OpenAI",
-      "desk": "AI",
-      "url": "https://openai.com/index/voyager",
-      "at": "2026-12-21T14:00:00+00:00",
-      "title": "Introducing OpenAI Voyager",
-      "summary": ""
-    },
-    {
-      "source": "France 24",
-      "desk": "Global",
-      "url": "https://www.france24.com/en/middle-east/20261221-france-barrot-steps-into-gaza-to-deliver-aid-in-first-for-foreign-minister-since-war",
-      "at": "2026-12-21T13:47:40+00:00",
-      "title": "France's Barrot steps into Gaza to deliver aid in first for a foreign minister since war",
-      "summary": ""
-    },
-    {
-      "source": "DW",
-      "desk": "Global",
-      "url": "https://www.dw.com/en/why-asia-continues-to-struggle-with-deadly-mining-accidents/a-80270270",
-      "at": "2026-12-21T13:44:00+00:00",
-      "title": "Why Asia continues to struggle with deadly mining accidents",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/21/killing-of-pakistani-man-by-india-border-forces-deepens-diplomatic-tensions",
-      "at": "2026-12-21T13:40:58+00:00",
-      "title": "Killing of Pakistani man by India border forces deepens diplomatic tensions",
-      "summary": ""
-    },
-    {
-      "source": "DW",
-      "desk": "Global",
-      "url": "https://www.dw.com/en/why-are-iran-s-top-universities-slipping-in-the-rankings/a-80270011",
-      "at": "2026-12-21T13:36:00+00:00",
-      "title": "Why are Iran's top universities slipping in the rankings?",
       "summary": ""
     },
     {
