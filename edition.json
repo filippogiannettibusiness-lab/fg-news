@@ -51,6 +51,38 @@
     {
       "source": "Al Jazeera",
       "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/22/nasa-chief-urges-space-force-protection-amid-threatening-assets",
+      "at": "2026-12-22T05:06:16+00:00",
+      "title": "NASA chief urges Space Force protection amid ‘threatening assets’",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/22/trump-to-meet-israels-eisenkot-in-florida-what-to-expect",
+      "at": "2026-12-22T05:00:41+00:00",
+      "title": "Trump to meet Israel’s Eisenkot in Florida: What to expect",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/22/australias-spy-agency-blames-opportunistic-criminals-for-cyberattacks",
+      "at": "2026-12-22T04:15:33+00:00",
+      "title": "Australia’s spy agency blames ‘opportunistic’ criminals for cyberattacks",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/22/new-york-mass-shooter-convicted-of-hate-crimes-may-face-death-penalty",
+      "at": "2026-12-22T03:40:06+00:00",
+      "title": "New York mass shooter convicted of hate crimes, may face death penalty",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
       "url": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief",
       "at": "2026-12-22T03:03:14+00:00",
       "title": "UN Security Council recommends Catherine Pollard as interim chief",
@@ -617,6 +649,14 @@
       "summary": ""
     },
     {
+      "source": "France 24 Europe",
+      "desk": "Europe",
+      "url": "https://www.france24.com/en/europe/20261221-live-macron-to-visit-french-peacekeepers-in-lebanon-as-tensions-rise",
+      "at": "2026-12-21T03:15:25+00:00",
+      "title": "Macron visits French peacekeepers in Lebanon, calls for 'new multinational mission'",
+      "summary": ""
+    },
+    {
       "source": "Al Jazeera",
       "desk": "Global",
       "url": "https://www.aljazeera.com/news/2026/12/21/copper-mine-in-chile-still-spilling-contaminated-water-into-river",
@@ -721,38 +761,6 @@
       "summary": ""
     },
     {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak",
-      "at": "2026-12-20T20:01:23+00:00",
-      "title": "US Senate fails to pass defence policy budget maybe breaking 65-year streak",
-      "summary": ""
-    },
-    {
-      "source": "DW",
-      "desk": "Global",
-      "url": "https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975",
-      "at": "2026-12-20T19:05:00+00:00",
-      "title": "Ukrainian Holodomor survivor, 102, remembers losing family to famine",
-      "summary": ""
-    },
-    {
-      "source": "DW",
-      "desk": "Global",
-      "url": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329",
-      "at": "2026-12-20T19:04:00+00:00",
-      "title": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/20/more-than-60-palestinians-arrested-in-israeli-raids-on-occupied-west-bank",
-      "at": "2026-12-20T18:37:44+00:00",
-      "title": "More than 60 Palestinians arrested in Israeli raids on occupied West Bank",
-      "summary": ""
-    },
-    {
       "source": "France 24 Europe",
       "desk": "Europe",
       "url": "https://www.france24.com/en/europe/20261220-ukraine-stages-new-attack-on-crimea-bridge",
@@ -766,14 +774,6 @@
       "url": "https://www.france24.com/en/europe/20261220-live-ukraine-launches-new-attack-on-key-bridge-to-crimea-russia-says",
       "at": "2026-12-20T06:45:19+00:00",
       "title": "Russian strikes kill four in Ukraine's Zaporizhzhia, Zelensky says",
-      "summary": ""
-    },
-    {
-      "source": "France 24 Europe",
-      "desk": "Europe",
-      "url": "https://www.france24.com/en/europe/20261220-kharkiv-some-people-collective-raving-culture-war-ukraine",
-      "at": "2026-12-20T05:43:51+00:00",
-      "title": "'Some People' collective keeps culture alive in Kharkiv despite the war",
       "summary": ""
     },
     {
