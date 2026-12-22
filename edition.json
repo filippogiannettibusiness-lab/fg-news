@@ -49,6 +49,62 @@
   },
   "stories": [
     {
+      "source": "OpenAI",
+      "desk": "AI",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "at": "2026-12-22T19:00:00+00:00",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/22/sixth-man-jailed-for-sexual-abuse-of-british-woman-in-pelicot-like-case",
+      "at": "2026-12-22T18:47:59+00:00",
+      "title": "Sixth man jailed for sexual abuse of British woman in Pelicot-like case",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/22/serbian-ex-pm-arrested-for-alleged-corruption-could-vucic-be-next",
+      "at": "2026-12-22T18:38:08+00:00",
+      "title": "Serbian ex-PM arrested for alleged corruption: Could Vucic be next?",
+      "summary": ""
+    },
+    {
+      "source": "Council of the EU",
+      "desk": "Europe",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/22/yemen-eu-27-statement-on-the-humanitarian-situation/",
+      "at": "2026-12-22T18:35:00+00:00",
+      "title": "EU 27 statement on the humanitarian situation",
+      "summary": "According to Council of the EU, the EU issued a statement on worsening humanitarian catastrophe in Yemen caused by Houthi escalation, the siege of Taiz and blocked humanitarian access."
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/22/us-red-cross-decries-25m-sale-of-historic-headquarters-to-trump-family-org",
+      "at": "2026-12-22T18:34:17+00:00",
+      "title": "US Red Cross decries $25m sale of historic headquarters to Trump family org",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/22/frances-macron-proposes-new-multinational-force-in-lebanon",
+      "at": "2026-12-22T18:29:48+00:00",
+      "title": "France’s Macron proposes new multinational force in Lebanon",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/22/im-a-nazi-israeli-students-call-palestinian-prisoners-animals",
+      "at": "2026-12-22T17:50:37+00:00",
+      "title": "‘I’m a Nazi’: Israeli students call Palestinian prisoners ‘animals’",
+      "summary": ""
+    },
+    {
       "source": "DW",
       "desk": "Global",
       "url": "https://www.dw.com/en/hezbollah-s-protests-grow-as-lebanon-israel-push-disarmament/a-80277834",
@@ -198,6 +254,14 @@
       "url": "https://news.un.org/en/story/2026/12/1169046",
       "at": "2026-12-22T12:00:00+00:00",
       "title": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
+      "summary": ""
+    },
+    {
+      "source": "OpenAI",
+      "desk": "AI",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "at": "2026-12-22T12:00:00+00:00",
+      "title": "An update on OpenAI’s approach to safety cases",
       "summary": ""
     },
     {
@@ -729,22 +793,6 @@
       "summary": ""
     },
     {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/21/serbia-seeks-probe-into-blasts-why-is-russia-being-blamed",
-      "at": "2026-12-21T13:24:24+00:00",
-      "title": "Serbia seeks probe into blasts: Why is Russia being blamed?",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/21/israel-no-longer-gets-a-blank-cheque-eisenkot-to-meet-trump-in-florida",
-      "at": "2026-12-21T13:13:56+00:00",
-      "title": "‘Israel no longer gets a blank cheque’: Eisenkot to meet Trump in Florida",
-      "summary": ""
-    },
-    {
       "source": "France 24 Europe",
       "desk": "Europe",
       "url": "https://www.france24.com/en/europe/20261221-polish-authorities-arrest-four-for-alleged-sabotage-on-behalf-of-russia",
@@ -753,59 +801,11 @@
       "summary": ""
     },
     {
-      "source": "France 24",
-      "desk": "Global",
-      "url": "https://www.france24.com/en/middle-east/20261221-israel-names-meir-cohen-as-first-ambassador-to-morocco-reciprocating-kingdom-s-move",
-      "at": "2026-12-21T12:46:04+00:00",
-      "title": "🔴 Israel names Meir Cohen as first ambassador to Morocco, reciprocating kingdom's move",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/21/north-koreas-growing-nuclear-and-missile-arsenal-visualised",
-      "at": "2026-12-21T12:12:28+00:00",
-      "title": "North Korea’s growing nuclear and missile arsenal, visualised",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/21/door-to-gaza-is-open-french-fm-calls-on-israel-to-lift-blockade",
-      "at": "2026-12-21T12:12:28+00:00",
-      "title": "French FM enters Gaza, calls on Israel to lift blockade",
-      "summary": ""
-    },
-    {
-      "source": "OpenAI",
-      "desk": "AI",
-      "url": "https://openai.com/index/gpt-ada-physics",
-      "at": "2026-12-21T06:00:00+00:00",
-      "title": "GPT-Ada helps physicists make progress on decades-old problems",
-      "summary": ""
-    },
-    {
-      "source": "OpenAI",
-      "desk": "AI",
-      "url": "https://openai.com/index/next-generation-game-development",
-      "at": "2026-12-21T05:44:00+00:00",
-      "title": "The next generation of game development",
-      "summary": ""
-    },
-    {
       "source": "France 24 Europe",
       "desk": "Europe",
       "url": "https://www.france24.com/en/europe/20261221-live-macron-to-visit-french-peacekeepers-in-lebanon-as-tensions-rise",
       "at": "2026-12-21T03:15:25+00:00",
       "title": "Macron visits French peacekeepers in Lebanon, calls for 'new multinational mission'",
-      "summary": ""
-    },
-    {
-      "source": "France 24 Europe",
-      "desk": "Europe",
-      "url": "https://www.france24.com/en/europe/20261220-ukraine-stages-new-attack-on-crimea-bridge",
-      "at": "2026-12-20T10:45:35+00:00",
-      "title": "Ukraine stages new attack on Crimea bridge ahead of end-of-year ceasefires",
       "summary": ""
     },
     {
