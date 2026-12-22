@@ -49,6 +49,54 @@
   },
   "stories": [
     {
+      "source": "DW Business",
+      "desk": "Markets",
+      "url": "https://www.dw.com/en/ai-advances-heighten-cybersecurity-risks-for-digital-banking/a-80268831",
+      "at": "2026-12-22T09:04:00+00:00",
+      "title": "AI advances heighten cybersecurity risks for digital banking",
+      "summary": ""
+    },
+    {
+      "source": "Istat",
+      "desk": "Italy",
+      "url": "https://www.istat.it/en/press-release/industrial-and-construction-producer-prices-november-2026/",
+      "at": "2026-12-22T09:01:00+00:00",
+      "title": "Industrial and Construction producer prices – November 2026",
+      "summary": "Istat reported that in November 2026, industrial producer prices increased by 0.3% on the previous month and by 15.2% year-over-year."
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military",
+      "at": "2026-12-22T08:14:20+00:00",
+      "title": "Kuwait condemns Iran attacks after IRGC says it hit US Patriot missile site",
+      "summary": ""
+    },
+    {
+      "source": "DW Business",
+      "desk": "Markets",
+      "url": "https://www.dw.com/en/buying-salmon-here-s-what-the-label-doesn-t-tell-you/a-80270019",
+      "at": "2026-12-22T08:11:00+00:00",
+      "title": "Buying salmon? Here's what the label doesn't tell you",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/22/mers-cases-confirmed-in-china-heres-what-you-need-to-know",
+      "at": "2026-12-22T07:55:59+00:00",
+      "title": "MERS cases confirmed in China: Here’s what you need to know",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/22/famine-to-hit-several-areas-of-south-sudan-imminently-experts-warn",
+      "at": "2026-12-22T07:43:20+00:00",
+      "title": "Famine to hit several areas of South Sudan imminently, experts warn",
+      "summary": ""
+    },
+    {
       "source": "Al Jazeera",
       "desk": "Global",
       "url": "https://www.aljazeera.com/news/2026/12/22/as-the-afd-enters-power-some-in-eastern-germany-organise-to-resist",
@@ -110,6 +158,14 @@
       "url": "https://www.aljazeera.com/news/2026/12/22/new-york-mass-shooter-convicted-of-hate-crimes-may-face-death-penalty",
       "at": "2026-12-22T03:40:06+00:00",
       "title": "New York mass shooter convicted of hate crimes, may face death penalty",
+      "summary": ""
+    },
+    {
+      "source": "France 24",
+      "desk": "Global",
+      "url": "https://www.france24.com/en/africa/20261222-like-a-bad-film-latin-americans-deported-by-trump-to-the-car-rage-at-plight",
+      "at": "2026-12-22T03:39:40+00:00",
+      "title": "'Like a bad film': Latin Americans deported by Trump to the CAR rage at plight",
       "summary": ""
     },
     {
@@ -713,51 +769,11 @@
       "summary": ""
     },
     {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services",
-      "at": "2026-12-21T00:37:47+00:00",
-      "title": "Cyberattack targets Libya’s government websites, disrupts services",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/21/why-mahamid-arabs-are-fleeing-niger-for-nigeria",
-      "at": "2026-12-21T00:10:26+00:00",
-      "title": "Why Mahamid Arabs are fleeing Niger for Nigeria",
-      "summary": ""
-    },
-    {
-      "source": "ECB",
-      "desk": "Markets",
-      "url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf",
-      "at": "2026-12-21T00:00:00+00:00",
-      "title": "Philip R. Lane: The December 2026 monetary policy decision",
-      "summary": ""
-    },
-    {
-      "source": "WTO",
-      "desk": "Global",
-      "url": "https://www.wto.org/english/news_e/news26_e/serv_21dec26_590_e.htm",
-      "at": "2026-12-21T00:00:00+00:00",
-      "title": "WTO and OECD issue updated reference bilateral dataset on trade in services",
-      "summary": ""
-    },
-    {
       "source": "OpenAI",
       "desk": "AI",
       "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
       "at": "2026-12-21T00:00:00+00:00",
       "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/20/lula-names-close-adviser-audo-faleiro-as-brazils-next-foreign-minister",
-      "at": "2026-12-20T23:31:06+00:00",
-      "title": "Lula names close adviser Audo Faleiro as Brazil’s next foreign minister",
       "summary": ""
     },
     {
@@ -774,14 +790,6 @@
       "url": "https://www.france24.com/en/europe/20261220-live-ukraine-launches-new-attack-on-key-bridge-to-crimea-russia-says",
       "at": "2026-12-20T06:45:19+00:00",
       "title": "Russian strikes kill four in Ukraine's Zaporizhzhia, Zelensky says",
-      "summary": ""
-    },
-    {
-      "source": "US SEC",
-      "desk": "Markets",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
-      "at": "2026-12-18T21:12:39+00:00",
-      "title": "SEC Rescinds Regulation NMS Rules 611 and 610(e)",
       "summary": ""
     },
     {
@@ -838,14 +846,6 @@
       "url": "https://www.istat.it/en/press-release/house-prices-provisional-q3-2026/",
       "at": "2026-12-17T10:00:57+00:00",
       "title": "House prices (provisional)- Q3 2026",
-      "summary": ""
-    },
-    {
-      "source": "Istat",
-      "desk": "Italy",
-      "url": "https://www.istat.it/en/press-release/foreign-trade-and-industrial-import-prices-october-2025-2/",
-      "at": "2026-12-16T10:30:56+00:00",
-      "title": "Foreign trade and industrial import prices – October 2025",
       "summary": ""
     }
   ],
