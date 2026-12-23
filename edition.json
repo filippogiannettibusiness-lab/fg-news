@@ -49,6 +49,54 @@
   },
   "stories": [
     {
+      "source": "France 24",
+      "desk": "Global",
+      "url": "https://www.france24.com/en/americas/20261223-un-gives-final-approval-to-catherine-pollard-as-caretaker-secretary-general",
+      "at": "2026-12-23T21:05:23+00:00",
+      "title": "UN gives final approval to Catherine Pollard as caretaker secretary-general",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire",
+      "at": "2026-12-23T20:42:49+00:00",
+      "title": "Russian strikes kill at least 7 in Kyiv hours before Christmas ceasefire",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports",
+      "at": "2026-12-23T19:50:40+00:00",
+      "title": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/23/us-confirms-death-of-mahmood-habibi-after-more-than-four-years-missing",
+      "at": "2026-12-23T19:40:49+00:00",
+      "title": "US confirms death of Mahmood Habibi after more than four years missing",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/23/qa-cubas-top-diplomat-in-washington-discusses-us-threats",
+      "at": "2026-12-23T19:34:01+00:00",
+      "title": "Q&A: Cuba’s top diplomat in Washington discusses US threats",
+      "summary": ""
+    },
+    {
+      "source": "France 24 Europe",
+      "desk": "Europe",
+      "url": "https://www.france24.com/en/europe/20261223-spain-conservatives-take-control-of-new-parliament-with-support-from-far-right",
+      "at": "2026-12-23T19:00:10+00:00",
+      "title": "Spain's conservatives take control of new parliament with support from far right",
+      "summary": ""
+    },
+    {
       "source": "Al Jazeera",
       "desk": "Global",
       "url": "https://www.aljazeera.com/news/2026/12/23/worlds-richest-man-elon-musk-increases-his-wealth-by-203bn-in-2026",
@@ -62,6 +110,22 @@
       "url": "https://www.aljazeera.com/news/2026/12/23/did-anglo-american-bosses-hide-the-cause-of-chiles-toxic-river-spill",
       "at": "2026-12-23T18:27:32+00:00",
       "title": "Did Anglo American bosses hide the cause of Chile’s toxic river spill?",
+      "summary": ""
+    },
+    {
+      "source": "France 24",
+      "desk": "Global",
+      "url": "https://www.france24.com/en/asia-pacific/20261223-he-drew-a-machete-rising-tensions-in-bangladesh-more-than-2-years-after-revolution",
+      "at": "2026-12-23T17:55:11+00:00",
+      "title": "‘He drew a machete’: Rising tensions in Bangladesh more than 2 years after revolution",
+      "summary": ""
+    },
+    {
+      "source": "France 24",
+      "desk": "Global",
+      "url": "https://www.france24.com/en/americas/20261223-bad-weather-threatens-havoc-on-us-holiday-travel",
+      "at": "2026-12-23T17:33:39+00:00",
+      "title": "Bad weather threatens havoc on US holiday travel",
       "summary": ""
     },
     {
@@ -689,75 +753,11 @@
       "summary": ""
     },
     {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/22/media-stunt-french-fms-gaza-visit-under-scrutiny-amid-israeli-curbs",
-      "at": "2026-12-22T13:31:45+00:00",
-      "title": "‘Media stunt’: French FM’s Gaza ‘visit’ under scrutiny amid Israeli curbs",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/22/china-warns-the-us-over-threats-to-cuba-what-can-it-do",
-      "at": "2026-12-22T13:05:01+00:00",
-      "title": "China warns the US over threats to Cuba. What can it do?",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/22/deadly-israeli-attacks-on-gaza-surge-as-eisenkot-set-to-meet-trump-in-us",
-      "at": "2026-12-22T13:00:55+00:00",
-      "title": "Deadly Israeli attacks on Gaza surge as Eisenkot set to meet Trump in US",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/22/death-toll-in-serbia-blasts-rises-to-20-as-russia-denies-involvement",
-      "at": "2026-12-22T12:58:29+00:00",
-      "title": "Death toll in Serbia blasts rises to 20 as Russia denies involvement",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/22/israeli-forces-besiege-balata-camp-arrest-dozens-in-west-bank-raids",
-      "at": "2026-12-22T12:12:37+00:00",
-      "title": "Israeli forces besiege Balata camp, arrest dozens in West Bank raids",
-      "summary": ""
-    },
-    {
-      "source": "UN News",
-      "desk": "Global",
-      "url": "https://news.un.org/en/story/2026/12/1169045",
-      "at": "2026-12-22T12:00:00+00:00",
-      "title": "As super El Niño peaks, impact will last through 2027",
-      "summary": ""
-    },
-    {
-      "source": "UN News",
-      "desk": "Global",
-      "url": "https://news.un.org/en/story/2026/12/1169046",
-      "at": "2026-12-22T12:00:00+00:00",
-      "title": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
-      "summary": ""
-    },
-    {
       "source": "OpenAI",
       "desk": "AI",
       "url": "https://openai.com/index/openai-safety-cases-update",
       "at": "2026-12-22T12:00:00+00:00",
       "title": "An update on OpenAI’s approach to safety cases",
-      "summary": ""
-    },
-    {
-      "source": "UN News",
-      "desk": "Global",
-      "url": "https://news.un.org/en/story/2026/12/1169058",
-      "at": "2026-12-22T12:00:00+00:00",
-      "title": "World News in Brief: UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Congo Ebola response disrupted",
       "summary": ""
     },
     {
