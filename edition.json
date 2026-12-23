@@ -49,6 +49,46 @@
   },
   "stories": [
     {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/23/international-force-to-deploy-to-gaza-by-february-board-of-peace-official",
+      "at": "2026-12-23T21:43:13+00:00",
+      "title": "International force to deploy to Gaza by February: Board of Peace official",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/23/borrowing-to-eat-how-yemeni-families-are-surviving-on-credit",
+      "at": "2026-12-23T21:34:45+00:00",
+      "title": "Borrowing to eat: How Yemeni families are surviving on credit",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/23/beirut-port-blast-are-victims-families-closer-to-justice",
+      "at": "2026-12-23T21:33:30+00:00",
+      "title": "Beirut port blast: Are victims’ families closer to justice?",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/23/is-trump-planning-to-invade-cuba-what-we-know",
+      "at": "2026-12-23T21:33:27+00:00",
+      "title": "Is Trump planning to invade Cuba? What we know",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays",
+      "at": "2026-12-23T21:32:01+00:00",
+      "title": "Record El Nino unleashes deadly South American floods ahead of holidays",
+      "summary": ""
+    },
+    {
       "source": "France 24",
       "desk": "Global",
       "url": "https://www.france24.com/en/americas/20261223-un-gives-final-approval-to-catherine-pollard-as-caretaker-secretary-general",
@@ -278,6 +318,22 @@
       "url": "https://news.un.org/en/story/2026/12/1169064",
       "at": "2026-12-23T12:00:00+00:00",
       "title": "UN chief: ‘Choose peace’ as millions face war this holiday season",
+      "summary": ""
+    },
+    {
+      "source": "UN News",
+      "desk": "Global",
+      "url": "https://news.un.org/en/story/2026/12/1169066",
+      "at": "2026-12-23T12:00:00+00:00",
+      "title": "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks",
+      "summary": ""
+    },
+    {
+      "source": "UN News",
+      "desk": "Global",
+      "url": "https://news.un.org/en/story/2026/12/1169065",
+      "at": "2026-12-23T12:00:00+00:00",
+      "title": "UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General",
       "summary": ""
     },
     {
@@ -689,67 +745,11 @@
       "summary": ""
     },
     {
-      "source": "France 24 Europe",
-      "desk": "Europe",
-      "url": "https://www.france24.com/en/europe/20261222-memory-russia-destroys-ships-ukraine-khortytsia-island",
-      "at": "2026-12-22T15:48:05+00:00",
-      "title": "‘They want to destroy our memory’: Russia bombs 18th-century ships in Ukraine",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-sale-to-saudi-arabia",
-      "at": "2026-12-22T15:06:08+00:00",
-      "title": "US approves $12bn ballistic warning system sale to Saudi Arabia",
-      "summary": ""
-    },
-    {
-      "source": "DW",
-      "desk": "Global",
-      "url": "https://www.dw.com/en/can-west-fend-off-north-korea-s-cryptocurrency-hackers/a-80277793",
-      "at": "2026-12-22T14:39:00+00:00",
-      "title": "Can West fend off North Korea's cryptocurrency hackers?",
-      "summary": ""
-    },
-    {
-      "source": "DW",
-      "desk": "Global",
-      "url": "https://www.dw.com/en/iran-us-conflict-will-tensions-escalate-again-in-2027/a-80277524",
-      "at": "2026-12-22T14:39:00+00:00",
-      "title": "Iran-US conflict: Will tensions escalate again in 2027?",
-      "summary": ""
-    },
-    {
       "source": "Google DeepMind",
       "desk": "AI",
       "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
       "at": "2026-12-22T14:02:46+00:00",
       "title": "Bringing real-time security oversight to AI agents",
-      "summary": ""
-    },
-    {
-      "source": "DW",
-      "desk": "Global",
-      "url": "https://www.dw.com/en/gaza-s-board-of-peace-ceasefire-process-stalls-amid-political-deadlock/a-80278041",
-      "at": "2026-12-22T13:58:00+00:00",
-      "title": "Gaza's Board of Peace ceasefire process stalls amid political deadlock",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/22/iran-undergoes-another-shutdown-amid-energy-woes-flu-outbreak",
-      "at": "2026-12-22T13:45:41+00:00",
-      "title": "Iran undergoes another shutdown amid energy woes, flu outbreak",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/22/drone-strike-kills-three-in-central-gaza",
-      "at": "2026-12-22T13:36:01+00:00",
-      "title": "Israeli drone strike kills three in central Gaza",
       "summary": ""
     },
     {
