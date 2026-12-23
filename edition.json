@@ -49,6 +49,70 @@
   },
   "stories": [
     {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike",
+      "at": "2026-12-23T07:05:53+00:00",
+      "title": "Afghan Taliban says 12 killed in Pakistani air strike",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/23/us-military-kills-two-people-in-strike-on-alleged-drug-boat-in-caribbean",
+      "at": "2026-12-23T06:49:52+00:00",
+      "title": "US military kills two people in strike on alleged drug boat in Caribbean",
+      "summary": ""
+    },
+    {
+      "source": "France 24 Europe",
+      "desk": "Europe",
+      "url": "https://www.france24.com/en/europe/20261223-music-explosions-kill-ukrainian-soldier-front-line-bartending-kyiv-raves",
+      "at": "2026-12-23T06:21:32+00:00",
+      "title": "‘Music heals; explosions kill’: Ukrainian soldier swaps front line for bartending at Kyiv raves",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/23/syria-wants-assad-regime-to-face-justice-but-returns-from-russia-unlikely",
+      "at": "2026-12-23T06:18:09+00:00",
+      "title": "Syria wants Assad regime to face justice, but returns from Russia unlikely",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/23/hezbollah-supporters-block-many-roads-in-lebanons-beirut",
+      "at": "2026-12-23T06:07:12+00:00",
+      "title": "Hezbollah supporters block many roads in Lebanon’s Beirut",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96",
+      "at": "2026-12-23T05:32:08+00:00",
+      "title": "Clint Eastwood, Oscar-winning Hollywood director, dies aged 96",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/23/germany-arrests-2-latvians-over-alleged-arson-plot-against-drone-parts-firm",
+      "at": "2026-12-23T05:14:58+00:00",
+      "title": "Germany arrests 2 Latvians over alleged arson plot against drone parts firm",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/23/us-says-all-somali-refugees-must-leave-by-february-15-or-face-deportation",
+      "at": "2026-12-23T04:54:18+00:00",
+      "title": "US says all Somali refugees must leave by February 15 or face deportation",
+      "summary": ""
+    },
+    {
       "source": "DW",
       "desk": "Global",
       "url": "https://www.dw.com/en/clint-eastwood-oscar-winning-director-and-actor-dies-at-96/a-80283027",
@@ -697,67 +761,11 @@
       "summary": ""
     },
     {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots",
-      "at": "2026-12-22T01:12:23+00:00",
-      "title": "Poland detains four suspected of Russia-linked arson plots",
-      "summary": ""
-    },
-    {
-      "source": "France 24",
-      "desk": "Global",
-      "url": "https://www.france24.com/en/americas/20261222-us-lawmakers-pass-bill-tightening-ai-chip-exports-to-china",
-      "at": "2026-12-22T00:22:19+00:00",
-      "title": "US lawmakers pass bill tightening AI chip exports to China",
-      "summary": ""
-    },
-    {
-      "source": "WTO",
-      "desk": "Global",
-      "url": "https://www.wto.org/english/news_e/news26_e/tech_22dec26_591_e.htm",
-      "at": "2026-12-22T00:00:00+00:00",
-      "title": "Republic of Korea gives CHF 61,500 to WTO Global Trust Fund and Chairs Programme",
-      "summary": ""
-    },
-    {
-      "source": "WTO",
-      "desk": "Global",
-      "url": "https://www.wto.org/english/news_e/news26_e/jssdr_22dec26_592_e.htm",
-      "at": "2026-12-22T00:00:00+00:00",
-      "title": "Services domestic regulation disciplines enter into force for the Philippines",
-      "summary": ""
-    },
-    {
       "source": "OpenAI",
       "desk": "AI",
       "url": "https://openai.com/index/opening-an-openai-office-in-canada",
       "at": "2026-12-22T00:00:00+00:00",
       "title": "Opening an OpenAI Office in Canada",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal",
-      "at": "2026-12-21T23:43:42+00:00",
-      "title": "North Korea adopts new measures to strengthen nuclear arsenal",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/21/who-is-saddam-haftar-the-new-military-commander-of-east-libya",
-      "at": "2026-12-21T23:42:12+00:00",
-      "title": "Who is Saddam Haftar, eastern Libya’s new military commander?",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/21/iraq-orders-probe-after-flagrant-violation-drone-strike-kills-four",
-      "at": "2026-12-21T23:35:31+00:00",
-      "title": "Iraq orders probe after ‘flagrant violation’ drone strike kills four",
       "summary": ""
     },
     {
@@ -798,14 +806,6 @@
       "url": "https://www.france24.com/en/europe/20261221-polish-authorities-arrest-four-for-alleged-sabotage-on-behalf-of-russia",
       "at": "2026-12-21T12:52:04+00:00",
       "title": "Polish authorities arrest four for alleged sabotage on behalf of Russia",
-      "summary": ""
-    },
-    {
-      "source": "France 24 Europe",
-      "desk": "Europe",
-      "url": "https://www.france24.com/en/europe/20261221-live-macron-to-visit-french-peacekeepers-in-lebanon-as-tensions-rise",
-      "at": "2026-12-21T03:15:25+00:00",
-      "title": "Macron visits French peacekeepers in Lebanon, calls for 'new multinational mission'",
       "summary": ""
     },
     {
