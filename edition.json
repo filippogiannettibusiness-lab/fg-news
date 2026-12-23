@@ -51,6 +51,30 @@
     {
       "source": "Al Jazeera",
       "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/23/lebanons-ex-pm-among-more-than-50-accused-of-murder-over-beirut-blast",
+      "at": "2026-12-23T01:08:42+00:00",
+      "title": "Lebanon’s ex-PM among more than 50 accused of murder over Beirut blast",
+      "summary": ""
+    },
+    {
+      "source": "France 24",
+      "desk": "Global",
+      "url": "https://www.france24.com/en/middle-east/20261223-trump-says-no-immediate-plan-for-new-strikes-on-iran-after-meeting-eisenkot",
+      "at": "2026-12-23T00:39:40+00:00",
+      "title": "Trump says 'no immediate plan' for new strikes on Iran after meeting Eisenkot",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire",
+      "at": "2026-12-23T00:18:25+00:00",
+      "title": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
       "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know",
       "at": "2026-12-22T22:36:31+00:00",
       "title": "US approves $12bn ballistic warning system for Saudi Arabia: What we know",
@@ -750,30 +774,6 @@
       "url": "https://www.aljazeera.com/news/2026/12/21/spains-traffic-authority-hit-by-cyberattack-services-disrupted",
       "at": "2026-12-21T20:27:31+00:00",
       "title": "Spain’s traffic authority hit by cyberattack, services disrupted",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/21/us-issues-travel-restrictions-on-four-members-of-uk-based-palestine-action",
-      "at": "2026-12-21T20:00:50+00:00",
-      "title": "US issues travel restrictions on four members of UK-based Palestine Action",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails",
-      "at": "2026-12-21T18:26:21+00:00",
-      "title": "Trump says Iran given ‘hope certificate’ after Pentagon funding bill fails",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/21/sudan-gold-mine-collapse-kills-at-least-30-people",
-      "at": "2026-12-21T17:32:06+00:00",
-      "title": "Sudan gold mine collapse kills at least 30 people",
       "summary": ""
     },
     {
