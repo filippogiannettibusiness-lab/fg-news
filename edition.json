@@ -1,53 +1,117 @@
 {
   "version": 1,
   "fx": {
-    "day": "2026-12-22",
-    "previous": "2026-12-21",
-    "checked": "2026-12-22T15:23:34.847692+00:00",
+    "day": "2026-12-23",
+    "previous": "2026-12-22",
+    "checked": "2026-12-23T15:24:54.113119+00:00",
     "quotes": [
       {
         "code": "USD",
-        "rate": "1.069",
-        "pct": "-0.16"
+        "rate": "1.0678",
+        "pct": "-0.11"
       },
       {
         "code": "GBP",
-        "rate": "0.83609",
-        "pct": "-0.16"
+        "rate": "0.8367",
+        "pct": "+0.07"
       },
       {
         "code": "JPY",
-        "rate": "172.84",
-        "pct": "-0.12"
+        "rate": "172.73",
+        "pct": "-0.06"
       },
       {
         "code": "CHF",
-        "rate": "0.9247",
-        "pct": "-0.32"
+        "rate": "0.9249",
+        "pct": "+0.02"
       },
       {
         "code": "CAD",
-        "rate": "1.5345",
-        "pct": "-0.56"
+        "rate": "1.5356",
+        "pct": "+0.07"
       },
       {
         "code": "AUD",
-        "rate": "1.6458",
-        "pct": "-0.36"
-      },
-      {
-        "code": "CNY",
-        "rate": "7.1692",
+        "rate": "1.6437",
         "pct": "-0.13"
       },
       {
+        "code": "CNY",
+        "rate": "7.1575",
+        "pct": "-0.16"
+      },
+      {
         "code": "SEK",
-        "rate": "11.2555",
-        "pct": "+0.08"
+        "rate": "11.2235",
+        "pct": "-0.28"
       }
     ]
   },
   "stories": [
+    {
+      "source": "MIT News",
+      "desk": "AI",
+      "url": "https://news.mit.edu/2026/samuel-madden-named-eecs-department-head-1223",
+      "at": "2026-12-23T14:40:00+00:00",
+      "title": "Samuel Madden named head of the Department of Electrical Engineering and Computer Science",
+      "summary": ""
+    },
+    {
+      "source": "DW",
+      "desk": "Global",
+      "url": "https://www.dw.com/en/pakistan-s-mineral-ambitions-hampered-by-division-violence/a-80287877",
+      "at": "2026-12-23T14:15:00+00:00",
+      "title": "Pakistan's mineral ambitions hampered by division, violence",
+      "summary": ""
+    },
+    {
+      "source": "France 24 Europe",
+      "desk": "Europe",
+      "url": "https://www.france24.com/en/europe/20261223-deadly-factory-blast-in-serbia-puts-spotlight-on-complex-relations-with-russia",
+      "at": "2026-12-23T14:13:34+00:00",
+      "title": "Deadly factory blast in Serbia puts spotlight on complex relations with Russia",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/23/board-of-peace-accused-of-adopting-israeli-position-by-hamas",
+      "at": "2026-12-23T13:53:39+00:00",
+      "title": "‘Board of Peace’ accused of adopting Israeli position by Hamas",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/23/french-students-from-jewish-schools-volunteered-at-israeli-bases",
+      "at": "2026-12-23T13:47:47+00:00",
+      "title": "French students from Jewish schools ‘volunteered at Israeli bases’",
+      "summary": ""
+    },
+    {
+      "source": "France 24",
+      "desk": "Global",
+      "url": "https://www.france24.com/en/africa/20261223-kenya-declares-end-of-ebola-outbreak-after-42-days-without-new-case",
+      "at": "2026-12-23T13:44:43+00:00",
+      "title": "Kenya declares end of Ebola outbreak after 42 days without new case",
+      "summary": ""
+    },
+    {
+      "source": "DW",
+      "desk": "Global",
+      "url": "https://www.dw.com/en/dr-congo-fighting-threatens-efforts-to-contain-ebola/a-80287510",
+      "at": "2026-12-23T13:41:00+00:00",
+      "title": "DR Congo: Fighting threatens efforts to contain Ebola",
+      "summary": ""
+    },
+    {
+      "source": "DW Business",
+      "desk": "Markets",
+      "url": "https://www.dw.com/en/german-cities-turn-to-controversial-tax-to-bolster-budgets/a-80247514",
+      "at": "2026-12-23T13:33:00+00:00",
+      "title": "German cities turn to controversial tax to bolster budgets",
+      "summary": ""
+    },
     {
       "source": "Al Jazeera",
       "desk": "Global",
@@ -86,6 +150,22 @@
       "url": "https://news.un.org/en/story/2026/12/1169060",
       "at": "2026-12-23T12:00:00+00:00",
       "title": "WHO congratulates Kenya on ending Ebola, but upholds need for vigilance",
+      "summary": ""
+    },
+    {
+      "source": "UN News",
+      "desk": "Global",
+      "url": "https://news.un.org/en/story/2026/12/1169062",
+      "at": "2026-12-23T12:00:00+00:00",
+      "title": "Iran: Repression intensifies a year after protest crackdown",
+      "summary": ""
+    },
+    {
+      "source": "UN News",
+      "desk": "Global",
+      "url": "https://news.un.org/en/story/2026/12/1169061",
+      "at": "2026-12-23T12:00:00+00:00",
+      "title": "Sudan: 380,000 people now displaced by the escalation amid ‘colossal’ needs",
       "summary": ""
     },
     {
@@ -673,22 +753,6 @@
       "summary": ""
     },
     {
-      "source": "France 24",
-      "desk": "Global",
-      "url": "https://www.france24.com/en/asia-pacific/20261222-the-eu-or-moscow-how-armenia-proposed-referendums-could-reshape-its-geopolitical-ties",
-      "at": "2026-12-22T10:43:10+00:00",
-      "title": "The EU or Moscow? How Armenia's proposed referendums could reshape its geopolitical ties",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/22/iran-to-refer-uae-to-un-security-council-over-officials-claim-on-strikes",
-      "at": "2026-12-22T10:18:30+00:00",
-      "title": "Iran to refer UAE to UN Security Council over official’s claim on strikes",
-      "summary": ""
-    },
-    {
       "source": "MIT News",
       "desk": "AI",
       "url": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
@@ -697,43 +761,11 @@
       "summary": ""
     },
     {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/22/canadian-firm-declares-force-majeure-at-pakistan-mine-after-deadly-attack",
-      "at": "2026-12-22T09:51:07+00:00",
-      "title": "Canadian firm declares force majeure at Pakistan mine after deadly attack",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/22/hundreds-of-flights-cancelled-as-storm-disrupts-pre-christmas-travel-in-us",
-      "at": "2026-12-22T09:26:52+00:00",
-      "title": "Hundreds of flights cancelled as storm disrupts pre-Christmas travel in US",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/22/who-is-catherine-pollard-the-interim-un-chief-and-what-happens-next",
-      "at": "2026-12-22T09:25:20+00:00",
-      "title": "Who is Catherine Pollard, the interim UN chief, and what happens next?",
-      "summary": ""
-    },
-    {
       "source": "Bank of England",
       "desk": "Markets",
       "url": "https://www.bankofengland.co.uk/news/2026/december/bank-of-england-statement-persia-international-bank-plc",
       "at": "2026-12-22T09:10:00+00:00",
       "title": "Bank of England statement: Persia International Bank Plc",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/22/saudi-led-coalition-strikes-houthi-targets-as-un-warns-of-taiz-famine",
-      "at": "2026-12-22T09:07:35+00:00",
-      "title": "Saudi-led coalition strikes Houthi targets as UN warns of Taiz famine",
       "summary": ""
     },
     {
@@ -761,14 +793,6 @@
       "summary": "Istat reported that in November 2026, industrial producer prices increased by 0.3% on the previous month and by 15.2% year-over-year."
     },
     {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military",
-      "at": "2026-12-22T08:14:20+00:00",
-      "title": "Kuwait condemns Iran attacks after IRGC says it hit US Patriot missile site",
-      "summary": ""
-    },
-    {
       "source": "DW Business",
       "desk": "Markets",
       "url": "https://www.dw.com/en/buying-salmon-here-s-what-the-label-doesn-t-tell-you/a-80270019",
@@ -777,35 +801,11 @@
       "summary": ""
     },
     {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/22/mers-cases-confirmed-in-china-heres-what-you-need-to-know",
-      "at": "2026-12-22T07:55:59+00:00",
-      "title": "MERS cases confirmed in China: Here’s what you need to know",
-      "summary": ""
-    },
-    {
-      "source": "OpenAI",
-      "desk": "AI",
-      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
-      "at": "2026-12-22T00:00:00+00:00",
-      "title": "Opening an OpenAI Office in Canada",
-      "summary": ""
-    },
-    {
       "source": "Federal Reserve",
       "desk": "Markets",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
       "at": "2026-12-21T21:00:00+00:00",
       "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
-      "summary": ""
-    },
-    {
-      "source": "US SEC",
-      "desk": "Markets",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million",
-      "at": "2026-12-21T16:52:41+00:00",
-      "title": "SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme",
       "summary": ""
     },
     {
