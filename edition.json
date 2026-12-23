@@ -49,6 +49,30 @@
   },
   "stories": [
     {
+      "source": "France 24",
+      "desk": "Global",
+      "url": "https://www.france24.com/en/americas/20261223-us-forces-conduct-military-exercises-near-cuba-as-pressure-mounts-on-havana",
+      "at": "2026-12-23T02:22:24+00:00",
+      "title": "US forces conduct military exercises near Cuba as pressure mounts on Havana",
+      "summary": ""
+    },
+    {
+      "source": "France 24",
+      "desk": "Global",
+      "url": "https://www.france24.com/en/africa/20261223-senegal-secures-2-billion-imf-loan-as-debt-restructuring-looms",
+      "at": "2026-12-23T01:54:07+00:00",
+      "title": "Senegal secures $2 billion IMF loan as debt restructuring looms",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran",
+      "at": "2026-12-23T01:49:45+00:00",
+      "title": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
+      "summary": ""
+    },
+    {
       "source": "Al Jazeera",
       "desk": "Global",
       "url": "https://www.aljazeera.com/news/2026/12/23/lebanons-ex-pm-among-more-than-50-accused-of-murder-over-beirut-blast",
@@ -745,35 +769,11 @@
       "summary": ""
     },
     {
-      "source": "France 24",
-      "desk": "Global",
-      "url": "https://www.france24.com/en/americas/20261221-security-council-picks-top-official-catherine-pollard-as-interim-un-chief",
-      "at": "2026-12-21T21:18:17+00:00",
-      "title": "🔴 Security Council picks Guyana's Catherine Pollard as interim UN secretary-general",
-      "summary": ""
-    },
-    {
       "source": "Federal Reserve",
       "desk": "Markets",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
       "at": "2026-12-21T21:00:00+00:00",
       "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/21/british-court-sentences-man-to-life-for-raping-ex-wife-in-pelicot-like-case",
-      "at": "2026-12-21T20:59:07+00:00",
-      "title": "British court sentences man to life for raping ex-wife in Pelicot-like case",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/21/spains-traffic-authority-hit-by-cyberattack-services-disrupted",
-      "at": "2026-12-21T20:27:31+00:00",
-      "title": "Spain’s traffic authority hit by cyberattack, services disrupted",
       "summary": ""
     },
     {
