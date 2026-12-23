@@ -49,6 +49,22 @@
   },
   "stories": [
     {
+      "source": "DW",
+      "desk": "Global",
+      "url": "https://www.dw.com/en/clint-eastwood-oscar-winning-director-and-actor-dies-at-96/a-80283027",
+      "at": "2026-12-23T04:01:00+00:00",
+      "title": "Clint Eastwood, Oscar-winning director and actor, dies at 96",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/23/un-says-exceptional-el-nino-will-peak-in-january-then-remain-strong",
+      "at": "2026-12-23T02:55:49+00:00",
+      "title": "UN says ‘exceptional’ El Nino will peak in January, then remain strong",
+      "summary": ""
+    },
+    {
       "source": "France 24",
       "desk": "Global",
       "url": "https://www.france24.com/en/americas/20261223-us-forces-conduct-military-exercises-near-cuba-as-pressure-mounts-on-havana",
@@ -745,27 +761,11 @@
       "summary": ""
     },
     {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal",
-      "at": "2026-12-21T21:55:59+00:00",
-      "title": "US House votes to tighten AI chip exports to China amid Nvidia scandal",
-      "summary": ""
-    },
-    {
       "source": "Council of the EU",
       "desk": "Europe",
       "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/21/statement-by-president-costa-on-the-adoption-by-the-us-congress-of-the-match-act/",
       "at": "2026-12-21T21:49:00+00:00",
       "title": "Statement by President Costa on the adoption by the US Congress of the MATCH Act",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/21/israel-orders-palestinians-near-jerusalem-to-demolish-their-own-homes",
-      "at": "2026-12-21T21:21:22+00:00",
-      "title": "Israel orders Palestinians near Jerusalem to demolish their own homes",
       "summary": ""
     },
     {
