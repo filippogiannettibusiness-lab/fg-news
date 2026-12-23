@@ -49,6 +49,30 @@
   },
   "stories": [
     {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/23/settler-raids-and-demolitions-mount-as-israel-pushes-greater-jerusalem",
+      "at": "2026-12-23T16:34:23+00:00",
+      "title": "Settler raids and demolitions mount as Israel pushes ‘Greater Jerusalem’",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/23/spain-withdraws-from-eurovision-over-gaza-for-second-consecutive-year",
+      "at": "2026-12-23T16:12:58+00:00",
+      "title": "Spain withdraws from Eurovision over Gaza for second consecutive year",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry",
+      "at": "2026-12-23T15:52:23+00:00",
+      "title": "Kenya officially Ebola-free after 42 days with no new case: Health Ministry",
+      "summary": ""
+    },
+    {
       "source": "MIT News",
       "desk": "AI",
       "url": "https://news.mit.edu/2026/samuel-madden-named-eecs-department-head-1223",
@@ -166,6 +190,14 @@
       "url": "https://news.un.org/en/story/2026/12/1169061",
       "at": "2026-12-23T12:00:00+00:00",
       "title": "Sudan: 380,000 people now displaced by the escalation amid ‘colossal’ needs",
+      "summary": ""
+    },
+    {
+      "source": "UN News",
+      "desk": "Global",
+      "url": "https://news.un.org/en/story/2026/12/1169064",
+      "at": "2026-12-23T12:00:00+00:00",
+      "title": "UN chief: ‘Choose peace’ as millions face war this holiday season",
       "summary": ""
     },
     {
@@ -398,6 +430,14 @@
       "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire",
       "at": "2026-12-23T00:18:25+00:00",
       "title": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
+      "summary": ""
+    },
+    {
+      "source": "OpenAI",
+      "desk": "AI",
+      "url": "https://openai.com/index/animating-worlds",
+      "at": "2026-12-23T00:00:00+00:00",
+      "title": "Animating worlds",
       "summary": ""
     },
     {
@@ -718,46 +758,6 @@
       "url": "https://news.un.org/en/story/2026/12/1169054",
       "at": "2026-12-22T12:00:00+00:00",
       "title": "Childhood goes underground in Ukraine as fifth Christmas of full-scale war nears",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/22/india-bans-overseas-citizens-foreigners-from-antigovernment-protests",
-      "at": "2026-12-22T11:52:13+00:00",
-      "title": "India bans ‘overseas citizens’, foreigners from antigovernment protests",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/22/china-decries-us-disruption-of-its-latin-america-ties-after-visas-revoked",
-      "at": "2026-12-22T11:45:55+00:00",
-      "title": "China decries US disruption of its Latin America ties after visas revoked",
-      "summary": ""
-    },
-    {
-      "source": "France 24",
-      "desk": "Global",
-      "url": "https://www.france24.com/en/live-news/20261222-el-nino-to-peak-in-january-then-stay-strong-un",
-      "at": "2026-12-22T11:37:34+00:00",
-      "title": "El Nino to peak in January, then stay strong: UN",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi",
-      "at": "2026-12-22T10:54:11+00:00",
-      "title": "Iran blames US for Iraq strike that killed three Iranians and an Iraqi",
-      "summary": ""
-    },
-    {
-      "source": "MIT News",
-      "desk": "AI",
-      "url": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
-      "at": "2026-12-22T10:00:00+00:00",
-      "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
       "summary": ""
     },
     {
