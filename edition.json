@@ -51,6 +51,30 @@
     {
       "source": "Al Jazeera",
       "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas",
+      "at": "2026-12-24T20:24:59+00:00",
+      "title": "Raging storm leaves more than 250,000 US homes powerless before Christmas",
+      "summary": ""
+    },
+    {
+      "source": "France 24 Europe",
+      "desk": "Europe",
+      "url": "https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides",
+      "at": "2026-12-24T19:54:09+00:00",
+      "title": "Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq",
+      "at": "2026-12-24T19:36:19+00:00",
+      "title": "Explosion hits vehicles in former Kataib Hezbollah stronghold in Iraq",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
       "url": "https://www.aljazeera.com/news/2026/12/24/ufo-transparency-or-political-distraction-critics-doubt-trumps-disclosure",
       "at": "2026-12-24T19:17:56+00:00",
       "title": "UFO transparency or political distraction? Critics doubt Trump’s disclosure",
@@ -377,6 +401,14 @@
       "summary": ""
     },
     {
+      "source": "France 24 Europe",
+      "desk": "Europe",
+      "url": "https://www.france24.com/en/europe/20261224-live-ukrainian-drone-strikes-kill-two-people-in-russia-overnight-say-governors",
+      "at": "2026-12-24T06:56:59+00:00",
+      "title": "Putin says Christmas truce with Ukraine broadly ‘observed by both sides’",
+      "summary": ""
+    },
+    {
       "source": "Al Jazeera",
       "desk": "Global",
       "url": "https://www.aljazeera.com/news/2026/12/24/he-wants-to-tell-stories-again-how-reading-sessions-help-gaza-children",
@@ -697,43 +729,11 @@
       "summary": ""
     },
     {
-      "source": "DW",
-      "desk": "Global",
-      "url": "https://www.dw.com/en/dr-congo-fighting-threatens-efforts-to-contain-ebola/a-80287510",
-      "at": "2026-12-23T13:41:00+00:00",
-      "title": "DR Congo: Fighting threatens efforts to contain Ebola",
-      "summary": ""
-    },
-    {
       "source": "DW Business",
       "desk": "Markets",
       "url": "https://www.dw.com/en/german-cities-turn-to-controversial-tax-to-bolster-budgets/a-80247514",
       "at": "2026-12-23T13:33:00+00:00",
       "title": "German cities turn to controversial tax to bolster budgets",
-      "summary": ""
-    },
-    {
-      "source": "DW",
-      "desk": "Global",
-      "url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193",
-      "at": "2026-12-23T13:17:00+00:00",
-      "title": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/23/nepal-receives-bodies-of-un-peacekeepers-killed-by-israel-in-syria",
-      "at": "2026-12-23T12:58:12+00:00",
-      "title": "Nepal receives bodies of UN peacekeepers killed by Israel in Syria",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/23/after-eisenkot-talks-trump-puts-israeli-withdrawal-from-syria-on-the-table",
-      "at": "2026-12-23T12:55:20+00:00",
-      "title": "After Eisenkot talks, Trump puts Israeli withdrawal from Syria on the table",
       "summary": ""
     },
     {
