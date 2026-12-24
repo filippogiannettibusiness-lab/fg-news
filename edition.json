@@ -1,53 +1,93 @@
 {
   "version": 1,
   "fx": {
-    "day": "2026-12-23",
-    "previous": "2026-12-22",
-    "checked": "2026-12-23T15:24:54.113119+00:00",
+    "day": "2026-12-24",
+    "previous": "2026-12-23",
+    "checked": "2026-12-24T15:24:32.035885+00:00",
     "quotes": [
       {
         "code": "USD",
-        "rate": "1.0678",
-        "pct": "-0.11"
+        "rate": "1.0695",
+        "pct": "+0.16"
       },
       {
         "code": "GBP",
-        "rate": "0.8367",
-        "pct": "+0.07"
+        "rate": "0.83718",
+        "pct": "+0.06"
       },
       {
         "code": "JPY",
-        "rate": "172.73",
-        "pct": "-0.06"
+        "rate": "173.21",
+        "pct": "+0.28"
       },
       {
         "code": "CHF",
         "rate": "0.9249",
-        "pct": "+0.02"
+        "pct": "+0.00"
       },
       {
         "code": "CAD",
-        "rate": "1.5356",
-        "pct": "+0.07"
+        "rate": "1.5362",
+        "pct": "+0.04"
       },
       {
         "code": "AUD",
-        "rate": "1.6437",
-        "pct": "-0.13"
+        "rate": "1.6412",
+        "pct": "-0.15"
       },
       {
         "code": "CNY",
-        "rate": "7.1575",
-        "pct": "-0.16"
+        "rate": "7.1433",
+        "pct": "-0.20"
       },
       {
         "code": "SEK",
-        "rate": "11.2235",
-        "pct": "-0.28"
+        "rate": "11.238",
+        "pct": "+0.13"
       }
     ]
   },
   "stories": [
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus",
+      "at": "2026-12-24T15:00:34+00:00",
+      "title": "Two killed, several injured in car explosion in Syria’s Damascus",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/24/turkiye-drops-s-400s-for-f-35s-is-russia-losing-the-global-arms-market",
+      "at": "2026-12-24T14:39:19+00:00",
+      "title": "Turkiye drops S-400s for F-35s: Is Russia losing the global arms market?",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/24/musk-confirms-ukraine-starlink-slowdown-did-kyiv-breach-spacex-contract",
+      "at": "2026-12-24T14:36:36+00:00",
+      "title": "Musk confirms Ukraine Starlink slowdown: Did Kyiv breach SpaceX contract?",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/24/hundreds-of-palestinians-gather-in-bethlehem-for-christmas-eve-celebrations",
+      "at": "2026-12-24T13:35:54+00:00",
+      "title": "Hundreds of Palestinians gather in Bethlehem for Christmas Eve celebrations",
+      "summary": ""
+    },
+    {
+      "source": "France 24",
+      "desk": "Global",
+      "url": "https://www.france24.com/en/middle-east/20261224-bethlehem-celebrates-christmas-with-hopes-for-post-war-future-in-occupied-west-bank",
+      "at": "2026-12-24T13:07:40+00:00",
+      "title": "Bethlehem celebrates Christmas with hopes for better future in occupied West Bank",
+      "summary": ""
+    },
     {
       "source": "Al Jazeera",
       "desk": "Global",
@@ -110,6 +150,14 @@
       "url": "https://news.un.org/en/story/2026/12/1169069",
       "at": "2026-12-24T12:00:00+00:00",
       "title": "UN urges ratification of cybercrime treaty as threat grows",
+      "summary": ""
+    },
+    {
+      "source": "UN News",
+      "desk": "Global",
+      "url": "https://news.un.org/en/story/2026/12/1169071",
+      "at": "2026-12-24T12:00:00+00:00",
+      "title": "WHO supports national emergency medical teams in conflict-ravaged Yemen",
       "summary": ""
     },
     {
@@ -678,54 +726,6 @@
       "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/23/statement-by-the-high-representative-on-behalf-of-the-eu-on-the-alignment-of-certain-countries-concerning-restrictive-measures-in-view-of-the-situation-in-the-democratic-republic-of-the-congo/",
       "at": "2026-12-23T11:46:00+00:00",
       "title": "Statement by the High Representative on behalf of the EU on the alignment of certain countries concerning restrictive measures in view of the situation in the Democratic Republic of the Congo",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/23/why-sale-of-the-us-red-cross-building-to-trump-foundation-prompted-backlash",
-      "at": "2026-12-23T11:45:11+00:00",
-      "title": "Why sale of US Red Cross building to Trump foundation prompted backlash",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/23/israeli-attacks-kill-at-least-four-people-in-gaza",
-      "at": "2026-12-23T10:39:05+00:00",
-      "title": "Israeli attacks kill at least four people in Gaza",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/23/first-commercial-flight-departs-from-rene-mouawad-airport-in-lebanon",
-      "at": "2026-12-23T10:26:58+00:00",
-      "title": "First commercial flight departs from Rene Mouawad airport in Lebanon",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/23/are-the-us-and-israel-shifting-strategy-in-war-on-iran",
-      "at": "2026-12-23T10:07:28+00:00",
-      "title": "Are the US and Israel shifting strategy in the war on Iran?",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/23/us-backs-israel-on-hamas-key-takeaways-from-trump-eisenkot-meeting",
-      "at": "2026-12-23T10:06:54+00:00",
-      "title": "US backs Israel on Hamas: Key takeaways from Trump-Eisenkot meeting",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/23/outrageous-florida-blacklists-eu-nations-over-israeli-settlement-curbs",
-      "at": "2026-12-23T08:42:43+00:00",
-      "title": "‘Outrageous’: Florida blacklists EU nations over Israeli settlement curbs",
       "summary": ""
     },
     {
