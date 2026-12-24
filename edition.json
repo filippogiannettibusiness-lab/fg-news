@@ -49,6 +49,22 @@
   },
   "stories": [
     {
+      "source": "MIT News",
+      "desk": "AI",
+      "url": "https://news.mit.edu/2026/mit-cop31-progress-beyond-negotiating-table-1224",
+      "at": "2026-12-24T16:40:00+00:00",
+      "title": "MIT at COP31: Progress beyond the negotiating table",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast",
+      "at": "2026-12-24T16:04:11+00:00",
+      "title": "Two Indian crew missing after tankers struck off Oman coast",
+      "summary": ""
+    },
+    {
       "source": "Al Jazeera",
       "desk": "Global",
       "url": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus",
@@ -721,14 +737,6 @@
       "summary": ""
     },
     {
-      "source": "Council of the EU",
-      "desk": "Europe",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/23/statement-by-the-high-representative-on-behalf-of-the-eu-on-the-alignment-of-certain-countries-concerning-restrictive-measures-in-view-of-the-situation-in-the-democratic-republic-of-the-congo/",
-      "at": "2026-12-23T11:46:00+00:00",
-      "title": "Statement by the High Representative on behalf of the EU on the alignment of certain countries concerning restrictive measures in view of the situation in the Democratic Republic of the Congo",
-      "summary": ""
-    },
-    {
       "source": "OpenAI",
       "desk": "AI",
       "url": "https://openai.com/index/animating-worlds",
@@ -758,14 +766,6 @@
       "url": "https://openai.com/index/chatgpt-financial-services-updates",
       "at": "2026-12-22T19:00:00+00:00",
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "summary": ""
-    },
-    {
-      "source": "Google DeepMind",
-      "desk": "AI",
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "at": "2026-12-22T14:02:46+00:00",
-      "title": "Bringing real-time security oversight to AI agents",
       "summary": ""
     },
     {
