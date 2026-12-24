@@ -51,6 +51,22 @@
     {
       "source": "Al Jazeera",
       "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/24/can-west-africa-stay-economically-united-after-the-sahel-split",
+      "at": "2026-12-24T02:33:44+00:00",
+      "title": "Can West Africa stay economically united after the Sahel split?",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use",
+      "at": "2026-12-24T02:10:17+00:00",
+      "title": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
       "url": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees",
       "at": "2026-12-24T01:12:41+00:00",
       "title": "US judge halts Trump administration’s bid to expel Somali refugees",
@@ -625,6 +641,14 @@
       "summary": ""
     },
     {
+      "source": "OpenAI",
+      "desk": "AI",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "at": "2026-12-23T00:00:00+00:00",
+      "title": "A Sonnet for Another Machine",
+      "summary": ""
+    },
+    {
       "source": "Al Jazeera",
       "desk": "Global",
       "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know",
@@ -729,35 +753,11 @@
       "summary": ""
     },
     {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/22/serbian-ex-pm-arrested-for-alleged-corruption-could-vucic-be-next",
-      "at": "2026-12-22T18:38:08+00:00",
-      "title": "Serbian ex-PM arrested for alleged corruption: Could Vucic be next?",
-      "summary": ""
-    },
-    {
-      "source": "Council of the EU",
-      "desk": "Europe",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/22/yemen-eu-27-statement-on-the-humanitarian-situation/",
-      "at": "2026-12-22T18:35:00+00:00",
-      "title": "EU 27 statement on the humanitarian situation",
-      "summary": "According to Council of the EU, the EU issued a statement on worsening humanitarian catastrophe in Yemen caused by Houthi escalation, the siege of Taiz and blocked humanitarian access."
-    },
-    {
       "source": "Google DeepMind",
       "desk": "AI",
       "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
       "at": "2026-12-22T14:02:46+00:00",
       "title": "Bringing real-time security oversight to AI agents",
-      "summary": ""
-    },
-    {
-      "source": "OpenAI",
-      "desk": "AI",
-      "url": "https://openai.com/index/openai-safety-cases-update",
-      "at": "2026-12-22T12:00:00+00:00",
-      "title": "An update on OpenAI’s approach to safety cases",
       "summary": ""
     },
     {
