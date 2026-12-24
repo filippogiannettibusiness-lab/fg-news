@@ -49,6 +49,70 @@
   },
   "stories": [
     {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/24/ufo-transparency-or-political-distraction-critics-doubt-trumps-disclosure",
+      "at": "2026-12-24T19:17:56+00:00",
+      "title": "UFO transparency or political distraction? Critics doubt Trump’s disclosure",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/24/astronauts-spacewalk-to-fix-international-space-station-cooling-equipment",
+      "at": "2026-12-24T18:51:14+00:00",
+      "title": "Astronauts spacewalk to fix International Space Station cooling equipment",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters",
+      "at": "2026-12-24T18:38:02+00:00",
+      "title": "Hezbollah pauses protests for Christmas as Lebanon’s PM condemns rioters",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border",
+      "at": "2026-12-24T18:01:52+00:00",
+      "title": "Ethiopia’s Abiy warns Sudan’s paramilitary RSF to stay away from border",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/24/yemens-children-take-on-the-burden-of-feeding-families-as-war-rages",
+      "at": "2026-12-24T17:38:04+00:00",
+      "title": "Yemen’s children take on the burden of feeding families as war rages",
+      "summary": ""
+    },
+    {
+      "source": "France 24 Europe",
+      "desk": "Europe",
+      "url": "https://www.france24.com/en/europe/20261224-usa-made-brie-european-producers-slam-us-law-targeting-flagship-food-names",
+      "at": "2026-12-24T17:03:38+00:00",
+      "title": "USA-made 'Brie'?: European producers slam US law targeting flagship food names",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears",
+      "at": "2026-12-24T17:00:29+00:00",
+      "title": "Dutch court orders Meta to halt sales of smart glasses over privacy fears",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/24/why-is-ethiopia-demanding-egypt-pay-22-5bn-for-nile-water-projects",
+      "at": "2026-12-24T16:57:21+00:00",
+      "title": "Why is Ethiopia demanding Egypt pay $22.5bn for Nile water projects?",
+      "summary": ""
+    },
+    {
       "source": "MIT News",
       "desk": "AI",
       "url": "https://news.mit.edu/2026/mit-cop31-progress-beyond-negotiating-table-1224",
@@ -174,6 +238,22 @@
       "url": "https://news.un.org/en/story/2026/12/1169071",
       "at": "2026-12-24T12:00:00+00:00",
       "title": "WHO supports national emergency medical teams in conflict-ravaged Yemen",
+      "summary": ""
+    },
+    {
+      "source": "UN News",
+      "desk": "Global",
+      "url": "https://news.un.org/en/story/2026/12/1169073",
+      "at": "2026-12-24T12:00:00+00:00",
+      "title": "UN rights chief ‘appalled’ by US plan to deport Somali refugees",
+      "summary": ""
+    },
+    {
+      "source": "UN News",
+      "desk": "Global",
+      "url": "https://news.un.org/en/story/2026/12/1169063",
+      "at": "2026-12-24T12:00:00+00:00",
+      "title": "Making Christmas miracles possible in Ukraine’s frontline communities",
       "summary": ""
     },
     {
@@ -654,86 +734,6 @@
       "url": "https://www.aljazeera.com/news/2026/12/23/after-eisenkot-talks-trump-puts-israeli-withdrawal-from-syria-on-the-table",
       "at": "2026-12-23T12:55:20+00:00",
       "title": "After Eisenkot talks, Trump puts Israeli withdrawal from Syria on the table",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/23/israeli-forces-intensify-occupied-west-bank-raids-arrest-dozens",
-      "at": "2026-12-23T12:42:18+00:00",
-      "title": "Israeli forces intensify occupied West Bank raids, arrest dozens",
-      "summary": ""
-    },
-    {
-      "source": "DW",
-      "desk": "Global",
-      "url": "https://www.dw.com/en/can-the-us-and-china-preserve-their-brittle-truce-in-2027/a-80284283",
-      "at": "2026-12-23T12:09:00+00:00",
-      "title": "Can the US and China preserve their brittle truce in 2027?",
-      "summary": ""
-    },
-    {
-      "source": "UN News",
-      "desk": "Global",
-      "url": "https://news.un.org/en/story/2026/12/1169060",
-      "at": "2026-12-23T12:00:00+00:00",
-      "title": "WHO congratulates Kenya on ending Ebola, but upholds need for vigilance",
-      "summary": ""
-    },
-    {
-      "source": "UN News",
-      "desk": "Global",
-      "url": "https://news.un.org/en/story/2026/12/1169062",
-      "at": "2026-12-23T12:00:00+00:00",
-      "title": "Iran: Repression intensifies a year after protest crackdown",
-      "summary": ""
-    },
-    {
-      "source": "UN News",
-      "desk": "Global",
-      "url": "https://news.un.org/en/story/2026/12/1169061",
-      "at": "2026-12-23T12:00:00+00:00",
-      "title": "Sudan: 380,000 people now displaced by the escalation amid ‘colossal’ needs",
-      "summary": ""
-    },
-    {
-      "source": "UN News",
-      "desk": "Global",
-      "url": "https://news.un.org/en/story/2026/12/1169064",
-      "at": "2026-12-23T12:00:00+00:00",
-      "title": "UN chief: ‘Choose peace’ as millions face war this holiday season",
-      "summary": ""
-    },
-    {
-      "source": "UN News",
-      "desk": "Global",
-      "url": "https://news.un.org/en/story/2026/12/1169066",
-      "at": "2026-12-23T12:00:00+00:00",
-      "title": "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks",
-      "summary": ""
-    },
-    {
-      "source": "UN News",
-      "desk": "Global",
-      "url": "https://news.un.org/en/story/2026/12/1169065",
-      "at": "2026-12-23T12:00:00+00:00",
-      "title": "UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General",
-      "summary": ""
-    },
-    {
-      "source": "Council of the EU",
-      "desk": "Europe",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/23/statement-by-the-high-representative-on-behalf-of-the-eu-on-the-alignment-of-certain-countries-concerning-restrictive-measures-in-view-of-russia-s-destabilising-activities/",
-      "at": "2026-12-23T11:58:00+00:00",
-      "title": "Statement by the High Representative on behalf of the EU on the alignment of certain countries concerning restrictive measures in view of Russia’s destabilising activities",
-      "summary": ""
-    },
-    {
-      "source": "Council of the EU",
-      "desk": "Europe",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/23/statement-by-the-high-representative-on-behalf-of-the-eu-on-the-alignment-of-certain-countries-concerning-restrictive-measures-against-cyber-attacks-threatening-the-union-or-its-member-states/",
-      "at": "2026-12-23T11:53:00+00:00",
-      "title": "Statement by the High Representative on behalf of the EU on the alignment of certain countries concerning restrictive measures against cyber-attacks threatening the Union or its Member States",
       "summary": ""
     },
     {
