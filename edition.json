@@ -49,6 +49,54 @@
   },
   "stories": [
     {
+      "source": "France 24",
+      "desk": "Global",
+      "url": "https://www.france24.com/en/americas/20261224-heavy-rain-and-snow-distrupts-holiday-air-travel-across-the-eastern-us",
+      "at": "2026-12-24T07:39:57+00:00",
+      "title": "Heavy rain and snow distrupts holiday air travel across the eastern US",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/24/malaysia-king-orders-ministers-who-resigned-to-stay-on-amid-political-row",
+      "at": "2026-12-24T07:13:41+00:00",
+      "title": "Malaysia king orders ministers who resigned to stay on amid political row",
+      "summary": ""
+    },
+    {
+      "source": "ECB",
+      "desk": "Markets",
+      "url": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
+      "at": "2026-12-24T07:00:00+00:00",
+      "title": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/24/he-wants-to-tell-stories-again-how-reading-sessions-help-gaza-children",
+      "at": "2026-12-24T06:29:52+00:00",
+      "title": "‘He wants to tell stories again’: How reading sessions help Gaza children",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes",
+      "at": "2026-12-24T05:45:04+00:00",
+      "title": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/24/serbias-ex-central-bank-chief-dejan-soskic-asked-to-form-next-government",
+      "at": "2026-12-24T05:21:14+00:00",
+      "title": "Serbia’s ex-central bank chief Dejan Soskic asked to form next government",
+      "summary": ""
+    },
+    {
       "source": "Al Jazeera",
       "desk": "Global",
       "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites",
@@ -182,6 +230,14 @@
       "url": "https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays",
       "at": "2026-12-23T21:32:01+00:00",
       "title": "Record El Nino unleashes deadly South American floods ahead of holidays",
+      "summary": ""
+    },
+    {
+      "source": "France 24",
+      "desk": "Global",
+      "url": "https://www.france24.com/en/americas/20261223-death-toll-rises-to-61-in-peru-mudslide-linked-to-el-nino",
+      "at": "2026-12-23T21:29:40+00:00",
+      "title": "Death toll from Peru mudslide linked to El Nino rises to 61",
       "summary": ""
     },
     {
@@ -350,6 +406,14 @@
       "url": "https://www.dw.com/en/german-cities-turn-to-controversial-tax-to-bolster-budgets/a-80247514",
       "at": "2026-12-23T13:33:00+00:00",
       "title": "German cities turn to controversial tax to bolster budgets",
+      "summary": ""
+    },
+    {
+      "source": "DW",
+      "desk": "Global",
+      "url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193",
+      "at": "2026-12-23T13:17:00+00:00",
+      "title": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
       "summary": ""
     },
     {
@@ -665,14 +729,6 @@
       "summary": ""
     },
     {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire",
-      "at": "2026-12-23T00:18:25+00:00",
-      "title": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
-      "summary": ""
-    },
-    {
       "source": "OpenAI",
       "desk": "AI",
       "url": "https://openai.com/index/animating-worlds",
@@ -686,54 +742,6 @@
       "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
       "at": "2026-12-23T00:00:00+00:00",
       "title": "A Sonnet for Another Machine",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know",
-      "at": "2026-12-22T22:36:31+00:00",
-      "title": "US approves $12bn ballistic warning system for Saudi Arabia: What we know",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/22/more-than-70-quarantined-in-swiss-border-city-after-measles-outbreak",
-      "at": "2026-12-22T22:06:12+00:00",
-      "title": "More than 70 quarantined in Swiss border city after measles outbreak",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/22/un-raises-palestinian-aid-appeal-as-israeli-barriers-hike-costs",
-      "at": "2026-12-22T21:09:30+00:00",
-      "title": "UN raises Palestinian aid appeal as Israeli barriers hike costs",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/22/top-senate-democrat-summons-hegseth-to-face-congress-in-january",
-      "at": "2026-12-22T20:57:23+00:00",
-      "title": "Hegseth summoned to answer for Iran war when Democrats take Senate control",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/22/trump-picks-energy-official-jarrod-agen-as-new-white-house-comms-director",
-      "at": "2026-12-22T20:57:10+00:00",
-      "title": "Trump picks energy official Jarrod Agen as new White House comms director",
-      "summary": ""
-    },
-    {
-      "source": "DW",
-      "desk": "Global",
-      "url": "https://www.dw.com/en/gaza-s-board-of-peace-ceasefire-process-stalls-amid-political-deadlock/a-80278041",
-      "at": "2026-12-22T20:41:00+00:00",
-      "title": "Gaza's Board of Peace ceasefire process stalls amid political deadlock",
       "summary": ""
     },
     {
@@ -798,14 +806,6 @@
       "url": "https://www.dw.com/en/buying-salmon-here-s-what-the-label-doesn-t-tell-you/a-80270019",
       "at": "2026-12-22T08:11:00+00:00",
       "title": "Buying salmon? Here's what the label doesn't tell you",
-      "summary": ""
-    },
-    {
-      "source": "Federal Reserve",
-      "desk": "Markets",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
-      "at": "2026-12-21T21:00:00+00:00",
-      "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
       "summary": ""
     },
     {
