@@ -51,6 +51,54 @@
     {
       "source": "Al Jazeera",
       "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees",
+      "at": "2026-12-24T01:12:41+00:00",
+      "title": "US judge halts Trump administration’s bid to expel Somali refugees",
+      "summary": ""
+    },
+    {
+      "source": "France 24",
+      "desk": "Global",
+      "url": "https://www.france24.com/en/americas/20261224-us-and-china-extend-trade-truce-by-six-months-freezing-tariffs-until-july",
+      "at": "2026-12-24T00:54:09+00:00",
+      "title": "US and China extend trade truce by six months, freezing tariffs until July",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/24/malaysias-anwar-survives-barisan-nasional-exit-but-tough-tests-lie-ahead",
+      "at": "2026-12-24T00:01:20+00:00",
+      "title": "Malaysia’s Anwar survives Barisan Nasional exit, but tough tests lie ahead",
+      "summary": ""
+    },
+    {
+      "source": "France 24 Europe",
+      "desk": "Europe",
+      "url": "https://www.france24.com/en/europe/20261223-fragile-christmas-truce-begins-in-ukraine-after-deadly-russian-strikes",
+      "at": "2026-12-23T23:38:15+00:00",
+      "title": "Fragile Christmas truce begins in Ukraine after deadly Russian strikes",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/23/myanmar-to-pause-offensives-over-christmas-as-air-strikes-continue",
+      "at": "2026-12-23T23:37:15+00:00",
+      "title": "Myanmar to pause offensives over Christmas as air strikes continue",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock",
+      "at": "2026-12-23T23:36:16+00:00",
+      "title": "Catherine Pollard sworn in as interim UN chief amid leadership deadlock",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
       "url": "https://www.aljazeera.com/news/2026/12/23/international-force-to-deploy-to-gaza-by-february-board-of-peace-official",
       "at": "2026-12-23T21:43:13+00:00",
       "title": "International force to deploy to Gaza by February: Board of Peace official",
@@ -619,6 +667,14 @@
     {
       "source": "DW",
       "desk": "Global",
+      "url": "https://www.dw.com/en/gaza-s-board-of-peace-ceasefire-process-stalls-amid-political-deadlock/a-80278041",
+      "at": "2026-12-22T20:41:00+00:00",
+      "title": "Gaza's Board of Peace ceasefire process stalls amid political deadlock",
+      "summary": ""
+    },
+    {
+      "source": "DW",
+      "desk": "Global",
       "url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193",
       "at": "2026-12-22T20:38:00+00:00",
       "title": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
@@ -687,62 +743,6 @@
       "at": "2026-12-22T18:35:00+00:00",
       "title": "EU 27 statement on the humanitarian situation",
       "summary": "According to Council of the EU, the EU issued a statement on worsening humanitarian catastrophe in Yemen caused by Houthi escalation, the siege of Taiz and blocked humanitarian access."
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/22/us-red-cross-decries-25m-sale-of-historic-headquarters-to-trump-family-org",
-      "at": "2026-12-22T18:34:17+00:00",
-      "title": "US Red Cross decries $25m sale of historic headquarters to Trump family org",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/22/frances-macron-proposes-new-multinational-force-in-lebanon",
-      "at": "2026-12-22T18:29:48+00:00",
-      "title": "France’s Macron proposes new multinational force in Lebanon",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/22/im-a-nazi-israeli-students-call-palestinian-prisoners-animals",
-      "at": "2026-12-22T17:50:37+00:00",
-      "title": "‘I’m a Nazi’: Israeli students call Palestinian prisoners ‘animals’",
-      "summary": ""
-    },
-    {
-      "source": "DW",
-      "desk": "Global",
-      "url": "https://www.dw.com/en/hezbollah-s-protests-grow-as-lebanon-israel-push-disarmament/a-80277834",
-      "at": "2026-12-22T17:11:00+00:00",
-      "title": "Hezbollah's protests grow as Lebanon, Israel push disarmament",
-      "summary": ""
-    },
-    {
-      "source": "DW",
-      "desk": "Global",
-      "url": "https://www.dw.com/en/sudan-and-ethiopia-is-a-broader-war-looming-at-the-horn-of-africa/a-80270800",
-      "at": "2026-12-22T16:42:00+00:00",
-      "title": "Sudan and Ethiopia: Is a broader war looming at the Horn of Africa?",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know",
-      "at": "2026-12-22T16:35:18+00:00",
-      "title": "Mystery drone attack kills one Iraqi and three Iranians: What do we know?",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/22/indias-deadly-coal-mine-disaster-families-clash-with-police-over-delays",
-      "at": "2026-12-22T15:55:13+00:00",
-      "title": "India’s coal mine disaster: Families clash with government over delays",
-      "summary": ""
     },
     {
       "source": "Google DeepMind",
