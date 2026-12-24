@@ -49,11 +49,59 @@
   },
   "stories": [
     {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/24/death-toll-from-nepal-flood-disaster-rises-to-4568",
+      "at": "2026-12-24T08:57:40+00:00",
+      "title": "Death toll from Nepal flood disaster rises to 4,568",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/24/whats-an-fp-7-ukraines-first-indigenously-produced-ballistic-missile",
+      "at": "2026-12-24T08:25:13+00:00",
+      "title": "What’s an FP-7, Ukraine’s first indigenously produced ballistic missile?",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/24/south-korean-students-protest-against-chief-justices-impeachment",
+      "at": "2026-12-24T08:07:24+00:00",
+      "title": "South Korean students protest against chief justice’s impeachment",
+      "summary": ""
+    },
+    {
+      "source": "Council of the EU",
+      "desk": "Europe",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/24/statement-by-the-leaders-of-the-european-council-the-european-commission-france-germany-italy-poland-and-the-united-kingdom/",
+      "at": "2026-12-24T07:55:00+00:00",
+      "title": "Statement by the Leaders of the European Council, the European Commission, France, Germany, Italy, Poland and the United Kingdom",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan",
+      "at": "2026-12-24T07:41:07+00:00",
+      "title": "Bomb kills at least 14 people at funeral ceremony in northwestern Pakistan",
+      "summary": ""
+    },
+    {
       "source": "France 24",
       "desk": "Global",
       "url": "https://www.france24.com/en/americas/20261224-heavy-rain-and-snow-distrupts-holiday-air-travel-across-the-eastern-us",
       "at": "2026-12-24T07:39:57+00:00",
       "title": "Heavy rain and snow distrupts holiday air travel across the eastern US",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/24/it-wasnt-easy-the-rohingya-who-went-to-icj-to-win-rare-genocide-ruling",
+      "at": "2026-12-24T07:33:27+00:00",
+      "title": "‘It wasn’t easy’: The Rohingya who went to ICJ to win rare genocide ruling",
       "summary": ""
     },
     {
@@ -678,54 +726,6 @@
       "url": "https://www.aljazeera.com/news/2026/12/23/un-says-exceptional-el-nino-will-peak-in-january-then-remain-strong",
       "at": "2026-12-23T02:55:49+00:00",
       "title": "UN says ‘exceptional’ El Nino will peak in January, then remain strong",
-      "summary": ""
-    },
-    {
-      "source": "France 24",
-      "desk": "Global",
-      "url": "https://www.france24.com/en/americas/20261223-us-forces-conduct-military-exercises-near-cuba-as-pressure-mounts-on-havana",
-      "at": "2026-12-23T02:22:24+00:00",
-      "title": "US forces conduct military exercises near Cuba as pressure mounts on Havana",
-      "summary": ""
-    },
-    {
-      "source": "France 24",
-      "desk": "Global",
-      "url": "https://www.france24.com/en/africa/20261223-senegal-secures-2-billion-imf-loan-as-debt-restructuring-looms",
-      "at": "2026-12-23T01:54:07+00:00",
-      "title": "Senegal secures $2 billion IMF loan as debt restructuring looms",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran",
-      "at": "2026-12-23T01:49:45+00:00",
-      "title": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/23/lebanons-ex-pm-among-more-than-50-accused-of-murder-over-beirut-blast",
-      "at": "2026-12-23T01:08:42+00:00",
-      "title": "Lebanon’s ex-PM among more than 50 accused of murder over Beirut blast",
-      "summary": ""
-    },
-    {
-      "source": "France 24 Europe",
-      "desk": "Europe",
-      "url": "https://www.france24.com/en/europe/20261223-live-russian-ballistic-missiles-strike-kyiv-and-zaporizhzhia-ahead-of-holiday-ceasefires",
-      "at": "2026-12-23T00:52:58+00:00",
-      "title": "Christmas ceasefire begins after hourslong Russian barrage on Ukraine",
-      "summary": ""
-    },
-    {
-      "source": "France 24",
-      "desk": "Global",
-      "url": "https://www.france24.com/en/middle-east/20261223-trump-says-no-immediate-plan-for-new-strikes-on-iran-after-meeting-eisenkot",
-      "at": "2026-12-23T00:39:40+00:00",
-      "title": "Trump says 'no immediate plan' for new strikes on Iran after meeting Eisenkot",
       "summary": ""
     },
     {
