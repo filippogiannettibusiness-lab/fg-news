@@ -49,6 +49,22 @@
   },
   "stories": [
     {
+      "source": "DW",
+      "desk": "Global",
+      "url": "https://www.dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334",
+      "at": "2026-12-24T21:31:00+00:00",
+      "title": "Storms spark US holiday travel chaos",
+      "summary": ""
+    },
+    {
+      "source": "France 24",
+      "desk": "Global",
+      "url": "https://www.france24.com/en/americas/20261224-trump-says-weighing-whether-cuba-military-action-necessary",
+      "at": "2026-12-24T21:29:40+00:00",
+      "title": "Trump says weighing whether Cuba military action necessary",
+      "summary": ""
+    },
+    {
       "source": "Al Jazeera",
       "desk": "Global",
       "url": "https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas",
@@ -710,22 +726,6 @@
       "url": "https://www.aljazeera.com/news/2026/12/23/board-of-peace-accused-of-adopting-israeli-position-by-hamas",
       "at": "2026-12-23T13:53:39+00:00",
       "title": "‘Board of Peace’ accused of adopting Israeli position by Hamas",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/23/french-students-from-jewish-schools-volunteered-at-israeli-bases",
-      "at": "2026-12-23T13:47:47+00:00",
-      "title": "French students from Jewish schools ‘volunteered at Israeli bases’",
-      "summary": ""
-    },
-    {
-      "source": "France 24",
-      "desk": "Global",
-      "url": "https://www.france24.com/en/africa/20261223-kenya-declares-end-of-ebola-outbreak-after-42-days-without-new-case",
-      "at": "2026-12-23T13:44:43+00:00",
-      "title": "Kenya declares end of Ebola outbreak after 42 days without new case",
       "summary": ""
     },
     {
