@@ -49,6 +49,22 @@
   },
   "stories": [
     {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea",
+      "at": "2026-12-25T16:09:27+00:00",
+      "title": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile",
+      "at": "2026-12-25T15:10:00+00:00",
+      "title": "Finland says it likely shot down an armed Russian cruise missile",
+      "summary": ""
+    },
+    {
       "source": "France 24 Europe",
       "desk": "Europe",
       "url": "https://www.france24.com/en/europe/20261225-finland-summons-russian-ambassador-after-serious-and-exceptional-violation-of-country-s-airspace",
@@ -150,6 +166,14 @@
       "url": "https://www.aljazeera.com/news/2026/12/25/whats-behind-a-viral-photo-israeli-officers-took-with-elderly-palestinian",
       "at": "2026-12-25T10:37:24+00:00",
       "title": "What’s behind a viral photo Israeli officers took with elderly Palestinian?",
+      "summary": ""
+    },
+    {
+      "source": "France 24",
+      "desk": "Global",
+      "url": "https://www.france24.com/en/americas/20261225-wretched-us-weather-prompts-holiday-travel-chaos",
+      "at": "2026-12-25T10:09:40+00:00",
+      "title": "Hundreds of flights cancelled as wretched US weather sparks holiday travel chaos",
       "summary": ""
     },
     {
@@ -694,30 +718,6 @@
       "url": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
       "at": "2026-12-24T07:00:00+00:00",
       "title": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
-      "summary": ""
-    },
-    {
-      "source": "France 24 Europe",
-      "desk": "Europe",
-      "url": "https://www.france24.com/en/europe/20261224-live-ukrainian-drone-strikes-kill-two-people-in-russia-overnight-say-governors",
-      "at": "2026-12-24T06:56:59+00:00",
-      "title": "Putin says Christmas truce with Ukraine broadly ‘observed by both sides’",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/24/he-wants-to-tell-stories-again-how-reading-sessions-help-gaza-children",
-      "at": "2026-12-24T06:29:52+00:00",
-      "title": "‘He wants to tell stories again’: How reading sessions help Gaza children",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes",
-      "at": "2026-12-24T05:45:04+00:00",
-      "title": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
       "summary": ""
     },
     {
