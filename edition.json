@@ -49,6 +49,54 @@
   },
   "stories": [
     {
+      "source": "DW",
+      "desk": "Global",
+      "url": "https://www.dw.com/en/saudi-pop-music-is-thriving-but-for-the-right-reasons/a-80036013",
+      "at": "2026-12-25T18:30:00+00:00",
+      "title": "Saudi pop music is thriving — but for the right reasons?",
+      "summary": ""
+    },
+    {
+      "source": "DW",
+      "desk": "Global",
+      "url": "https://www.dw.com/en/falling-birth-rates-russia-s-controversial-anti-abortion-drive/a-80111404",
+      "at": "2026-12-25T18:28:00+00:00",
+      "title": "Falling birth rates: Russia's controversial anti-abortion drive",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau",
+      "at": "2026-12-25T18:23:08+00:00",
+      "title": "Al Jazeera ‘strongly condemns’ Pakistan move to close its Islamabad bureau",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade",
+      "at": "2026-12-25T18:18:20+00:00",
+      "title": "How is Iran exporting oil despite the US naval blockade?",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19",
+      "at": "2026-12-25T17:57:12+00:00",
+      "title": "Stampede at Nigeria Christmas charity event kills 19",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port",
+      "at": "2026-12-25T17:51:58+00:00",
+      "title": "Air attack kills two at Yemen fuel port",
+      "summary": ""
+    },
+    {
       "source": "Al Jazeera",
       "desk": "Global",
       "url": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea",
@@ -118,6 +166,14 @@
       "url": "https://news.un.org/en/story/2026/12/1169056",
       "at": "2026-12-25T12:00:00+00:00",
       "title": "Yemen: Women forced into roadside births amid funding cuts",
+      "summary": ""
+    },
+    {
+      "source": "UN News",
+      "desk": "Global",
+      "url": "https://news.un.org/en/story/2026/12/1169074",
+      "at": "2026-12-25T12:00:00+00:00",
+      "title": "Christmas in Gaza: Wishes of peace and justice for all",
       "summary": ""
     },
     {
@@ -654,62 +710,6 @@
       "url": "https://www.aljazeera.com/news/2026/12/24/death-toll-from-nepal-flood-disaster-rises-to-4568",
       "at": "2026-12-24T08:57:40+00:00",
       "title": "Death toll from Nepal flood disaster rises to 4,568",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/24/whats-an-fp-7-ukraines-first-indigenously-produced-ballistic-missile",
-      "at": "2026-12-24T08:25:13+00:00",
-      "title": "What’s an FP-7, Ukraine’s first indigenously produced ballistic missile?",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/24/south-korean-students-protest-against-chief-justices-impeachment",
-      "at": "2026-12-24T08:07:24+00:00",
-      "title": "South Korean students protest against chief justice’s impeachment",
-      "summary": ""
-    },
-    {
-      "source": "Council of the EU",
-      "desk": "Europe",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/24/statement-by-the-leaders-of-the-european-council-the-european-commission-france-germany-italy-poland-and-the-united-kingdom/",
-      "at": "2026-12-24T07:55:00+00:00",
-      "title": "Statement by the Leaders of the European Council, the European Commission, France, Germany, Italy, Poland and the United Kingdom",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan",
-      "at": "2026-12-24T07:41:07+00:00",
-      "title": "Bomb kills at least 14 people at funeral ceremony in northwestern Pakistan",
-      "summary": ""
-    },
-    {
-      "source": "France 24",
-      "desk": "Global",
-      "url": "https://www.france24.com/en/americas/20261224-heavy-rain-and-snow-distrupts-holiday-air-travel-across-the-eastern-us",
-      "at": "2026-12-24T07:39:57+00:00",
-      "title": "Heavy rain and snow distrupts holiday air travel across the eastern US",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/24/it-wasnt-easy-the-rohingya-who-went-to-icj-to-win-rare-genocide-ruling",
-      "at": "2026-12-24T07:33:27+00:00",
-      "title": "‘It wasn’t easy’: The Rohingya who went to ICJ to win rare genocide ruling",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/24/malaysia-king-orders-ministers-who-resigned-to-stay-on-amid-political-row",
-      "at": "2026-12-24T07:13:41+00:00",
-      "title": "Malaysia king orders ministers who resigned to stay on amid political row",
       "summary": ""
     },
     {
