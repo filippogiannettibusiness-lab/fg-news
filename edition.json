@@ -49,11 +49,59 @@
   },
   "stories": [
     {
+      "source": "France 24 Europe",
+      "desk": "Europe",
+      "url": "https://www.france24.com/en/europe/20261225-finland-summons-russian-ambassador-after-serious-and-exceptional-violation-of-country-s-airspace",
+      "at": "2026-12-25T14:42:36+00:00",
+      "title": "Finland summons Russian ambassador after 'serious and exceptional' violation of country's airspace",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing",
+      "at": "2026-12-25T14:29:32+00:00",
+      "title": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
+      "summary": ""
+    },
+    {
+      "source": "DW",
+      "desk": "Global",
+      "url": "https://www.dw.com/en/bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina/a-80295739",
+      "at": "2026-12-25T13:34:00+00:00",
+      "title": "Bangladesh braces for possible return of ex-PM Sheikh Hasina",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations",
+      "at": "2026-12-25T13:23:27+00:00",
+      "title": "Russia says ceasefire holding as both sides report thousands of violations",
+      "summary": ""
+    },
+    {
+      "source": "DW",
+      "desk": "Global",
+      "url": "https://www.dw.com/en/iran-victims-without-justice-one-year-after-protests/a-80295560",
+      "at": "2026-12-25T13:20:00+00:00",
+      "title": "Iran: Victims without justice one year after protests",
+      "summary": ""
+    },
+    {
       "source": "Al Jazeera",
       "desk": "Global",
       "url": "https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest",
       "at": "2026-12-25T12:38:55+00:00",
       "title": "Christmas travel disrupted as storms, floods hit US: What’s the latest?",
+      "summary": ""
+    },
+    {
+      "source": "UN News",
+      "desk": "Global",
+      "url": "https://news.un.org/en/story/2026/12/1169056",
+      "at": "2026-12-25T12:00:00+00:00",
+      "title": "Yemen: Women forced into roadside births amid funding cuts",
       "summary": ""
     },
     {
@@ -670,54 +718,6 @@
       "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes",
       "at": "2026-12-24T05:45:04+00:00",
       "title": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/24/serbias-ex-central-bank-chief-dejan-soskic-asked-to-form-next-government",
-      "at": "2026-12-24T05:21:14+00:00",
-      "title": "Serbia’s ex-central bank chief Dejan Soskic asked to form next government",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites",
-      "at": "2026-12-24T04:36:40+00:00",
-      "title": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
-      "summary": ""
-    },
-    {
-      "source": "France 24",
-      "desk": "Global",
-      "url": "https://www.france24.com/en/asia-pacific/20261224-pakistani-airstrikes-kill-several-in-afghanistan-as-cross-border-fighting-escalates",
-      "at": "2026-12-24T04:19:44+00:00",
-      "title": "Pakistani airstrikes kill several in Afghanistan as cross-border fighting escalates",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation",
-      "at": "2026-12-24T03:46:57+00:00",
-      "title": "Finland shoots down flying object, probes suspected airspace violation",
-      "summary": ""
-    },
-    {
-      "source": "France 24",
-      "desk": "Global",
-      "url": "https://www.france24.com/en/americas/20261224-dozens-killed-by-el-ni%C3%B1o-fueled-heavy-rain-in-peru",
-      "at": "2026-12-24T03:31:05+00:00",
-      "title": "Dozens killed by El Niño-fueled heavy rain in Peru",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/24/can-west-africa-stay-economically-united-after-the-sahel-split",
-      "at": "2026-12-24T02:33:44+00:00",
-      "title": "Can West Africa stay economically united after the Sahel split?",
       "summary": ""
     },
     {
