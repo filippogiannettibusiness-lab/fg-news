@@ -51,6 +51,38 @@
     {
       "source": "Al Jazeera",
       "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know",
+      "at": "2026-12-25T08:54:51+00:00",
+      "title": "Trump set to sign bill seeking AI chip curbs on China: What we know",
+      "summary": ""
+    },
+    {
+      "source": "France 24",
+      "desk": "Global",
+      "url": "https://www.france24.com/en/americas/20261225-china-urges-us-to-cease-threats-of-force-against-cuba-as-trump-weighs-military-action",
+      "at": "2026-12-25T08:22:34+00:00",
+      "title": "China urges US to 'cease threats of force' against Cuba as Trump weighs military action",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/25/japan-boosts-five-year-spending-on-us-troops-to-record-10-25bn",
+      "at": "2026-12-25T07:47:58+00:00",
+      "title": "Japan boosts five-year spending on US troops to record $10.25bn",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning",
+      "at": "2026-12-25T07:26:31+00:00",
+      "title": "Russia launches blitz on Ukraine before ceasefire, insists it is winning",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
       "url": "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue",
       "at": "2026-12-25T06:55:02+00:00",
       "title": "Peru landslide death toll climbs to 64 as rescue operations continue",
@@ -70,6 +102,14 @@
       "url": "https://www.aljazeera.com/news/2026/12/25/iraqs-prime-minister-says-army-to-be-deployed-across-country",
       "at": "2026-12-25T06:40:04+00:00",
       "title": "Iraq’s prime minister says army to be deployed across country",
+      "summary": ""
+    },
+    {
+      "source": "France 24 Europe",
+      "desk": "Europe",
+      "url": "https://www.france24.com/en/europe/20261225-in-pictures-santa-claus-pops-up-in-unexpected-places-around-the-world-this-christmas",
+      "at": "2026-12-25T05:42:05+00:00",
+      "title": "In pictures: Santa Claus pops up in unexpected places around the world this Christmas",
       "summary": ""
     },
     {
@@ -110,6 +150,14 @@
       "url": "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households",
       "at": "2026-12-25T03:31:33+00:00",
       "title": "Floods kill at least 115 in DR Congo’s capital, affecting 5,600 households",
+      "summary": ""
+    },
+    {
+      "source": "France 24 Europe",
+      "desk": "Europe",
+      "url": "https://www.france24.com/en/europe/20261225-pope-leo-prays-for-peace-as-world-celebrates-christmas",
+      "at": "2026-12-25T03:25:43+00:00",
+      "title": "Pope Leo prays for peace as world celebrates Christmas",
       "summary": ""
     },
     {
@@ -670,54 +718,6 @@
       "url": "https://www.aljazeera.com/news/2026/12/23/beirut-port-blast-are-victims-families-closer-to-justice",
       "at": "2026-12-23T21:33:30+00:00",
       "title": "Beirut port blast: Are victims’ families closer to justice?",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/23/is-trump-planning-to-invade-cuba-what-we-know",
-      "at": "2026-12-23T21:33:27+00:00",
-      "title": "Is Trump planning to invade Cuba? What we know",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays",
-      "at": "2026-12-23T21:32:01+00:00",
-      "title": "Record El Nino unleashes deadly South American floods ahead of holidays",
-      "summary": ""
-    },
-    {
-      "source": "France 24",
-      "desk": "Global",
-      "url": "https://www.france24.com/en/americas/20261223-death-toll-rises-to-61-in-peru-mudslide-linked-to-el-nino",
-      "at": "2026-12-23T21:29:40+00:00",
-      "title": "Death toll from Peru mudslide linked to El Nino rises to 61",
-      "summary": ""
-    },
-    {
-      "source": "France 24",
-      "desk": "Global",
-      "url": "https://www.france24.com/en/americas/20261223-un-gives-final-approval-to-catherine-pollard-as-caretaker-secretary-general",
-      "at": "2026-12-23T21:05:23+00:00",
-      "title": "UN gives final approval to Catherine Pollard as caretaker secretary-general",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire",
-      "at": "2026-12-23T20:42:49+00:00",
-      "title": "Russian strikes kill at least 7 in Kyiv hours before Christmas ceasefire",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports",
-      "at": "2026-12-23T19:50:40+00:00",
-      "title": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
       "summary": ""
     },
     {
