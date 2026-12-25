@@ -49,6 +49,22 @@
   },
   "stories": [
     {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027",
+      "at": "2026-12-25T20:12:52+00:00",
+      "title": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
+      "summary": ""
+    },
+    {
+      "source": "France 24",
+      "desk": "Global",
+      "url": "https://www.france24.com/en/americas/20261225-death-toll-in-peru-rises-to-73-after-mudslide-triggered-by-heavy-rains",
+      "at": "2026-12-25T18:45:39+00:00",
+      "title": "Peru's mudslide death toll rises to more than 70, with scores still missing",
+      "summary": ""
+    },
+    {
       "source": "DW",
       "desk": "Global",
       "url": "https://www.dw.com/en/saudi-pop-music-is-thriving-but-for-the-right-reasons/a-80036013",
@@ -94,6 +110,14 @@
       "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port",
       "at": "2026-12-25T17:51:58+00:00",
       "title": "Air attack kills two at Yemen fuel port",
+      "summary": ""
+    },
+    {
+      "source": "France 24 Europe",
+      "desk": "Europe",
+      "url": "https://www.france24.com/en/europe/20261225-king-charles-iii-technology-must-not-eclipse-humanity-annual-christmas-message",
+      "at": "2026-12-25T17:18:34+00:00",
+      "title": "King Charles III says technology must not 'eclipse' humanity in annual Christmas message",
       "summary": ""
     },
     {
@@ -686,30 +710,6 @@
       "url": "https://www.france24.com/en/asia-pacific/20261224-suicide-bomber-kills-at-least-27-in-northwest-pakistan",
       "at": "2026-12-24T10:07:41+00:00",
       "title": "At least 27 killed in suicide bombing in northwest Pakistan",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/24/holiday-travellers-face-delays-as-storms-sweep-across-us",
-      "at": "2026-12-24T09:59:33+00:00",
-      "title": "Holiday travellers face delays as storms sweep across US",
-      "summary": ""
-    },
-    {
-      "source": "France 24",
-      "desk": "Global",
-      "url": "https://www.france24.com/en/americas/20261224-un-warns-that-340-000-people-in-haiti-need-urgent-assistance",
-      "at": "2026-12-24T09:34:10+00:00",
-      "title": "UN warns that 340,000 people in Haiti need 'urgent assistance'",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/24/death-toll-from-nepal-flood-disaster-rises-to-4568",
-      "at": "2026-12-24T08:57:40+00:00",
-      "title": "Death toll from Nepal flood disaster rises to 4,568",
       "summary": ""
     },
     {
