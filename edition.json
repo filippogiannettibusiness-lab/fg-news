@@ -49,6 +49,62 @@
   },
   "stories": [
     {
+      "source": "DW",
+      "desk": "Global",
+      "url": "https://www.dw.com/en/georgia-s-surrogacy-industry-is-booming-but-at-what-cost/a-79629971",
+      "at": "2026-12-25T10:51:00+00:00",
+      "title": "Georgia's surrogacy industry is booming, but at what cost?",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return",
+      "at": "2026-12-25T10:48:41+00:00",
+      "title": "Sandbags and diplomacy: Bangladesh on alert for possible Hasina return",
+      "summary": ""
+    },
+    {
+      "source": "France 24",
+      "desk": "Global",
+      "url": "https://www.france24.com/en/africa/20261225-at-least-115-people-killed-in-dr-congo-after-days-of-flooding-in-kinshasa",
+      "at": "2026-12-25T10:38:01+00:00",
+      "title": "At least 115 people killed in DR Congo after days of flooding in Kinshasa",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/25/whats-behind-a-viral-photo-israeli-officers-took-with-elderly-palestinian",
+      "at": "2026-12-25T10:37:24+00:00",
+      "title": "What’s behind a viral photo Israeli officers took with elderly Palestinian?",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia",
+      "at": "2026-12-25T10:04:12+00:00",
+      "title": "Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza",
+      "at": "2026-12-25T09:54:06+00:00",
+      "title": "Israel finds its military most likely killed captive soldier in Gaza",
+      "summary": ""
+    },
+    {
+      "source": "France 24",
+      "desk": "Global",
+      "url": "https://www.france24.com/en/asia-pacific/20261225-ousted-pm-sheikh-hasina-plans-to-return-to-bangladesh-by-saturday-despite-death-sentence",
+      "at": "2026-12-25T09:42:12+00:00",
+      "title": "What to know as ex-PM Hasina defies death sentence to plan return to Bangladesh",
+      "summary": ""
+    },
+    {
       "source": "Al Jazeera",
       "desk": "Global",
       "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know",
@@ -665,62 +721,6 @@
       "summary": ""
     },
     {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/24/malaysias-anwar-survives-barisan-nasional-exit-but-tough-tests-lie-ahead",
-      "at": "2026-12-24T00:01:20+00:00",
-      "title": "Malaysia’s Anwar survives Barisan Nasional exit, but tough tests lie ahead",
-      "summary": ""
-    },
-    {
-      "source": "France 24 Europe",
-      "desk": "Europe",
-      "url": "https://www.france24.com/en/europe/20261223-fragile-christmas-truce-begins-in-ukraine-after-deadly-russian-strikes",
-      "at": "2026-12-23T23:38:15+00:00",
-      "title": "Fragile Christmas truce begins in Ukraine after deadly Russian strikes",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/23/myanmar-to-pause-offensives-over-christmas-as-air-strikes-continue",
-      "at": "2026-12-23T23:37:15+00:00",
-      "title": "Myanmar to pause offensives over Christmas as air strikes continue",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock",
-      "at": "2026-12-23T23:36:16+00:00",
-      "title": "Catherine Pollard sworn in as interim UN chief amid leadership deadlock",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/23/international-force-to-deploy-to-gaza-by-february-board-of-peace-official",
-      "at": "2026-12-23T21:43:13+00:00",
-      "title": "International force to deploy to Gaza by February: Board of Peace official",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/23/borrowing-to-eat-how-yemeni-families-are-surviving-on-credit",
-      "at": "2026-12-23T21:34:45+00:00",
-      "title": "Borrowing to eat: How Yemeni families are surviving on credit",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/23/beirut-port-blast-are-victims-families-closer-to-justice",
-      "at": "2026-12-23T21:33:30+00:00",
-      "title": "Beirut port blast: Are victims’ families closer to justice?",
-      "summary": ""
-    },
-    {
       "source": "MIT News",
       "desk": "AI",
       "url": "https://news.mit.edu/2026/samuel-madden-named-eecs-department-head-1223",
@@ -735,6 +735,14 @@
       "at": "2026-12-23T13:33:00+00:00",
       "title": "German cities turn to controversial tax to bolster budgets",
       "summary": ""
+    },
+    {
+      "source": "Istat",
+      "desk": "Italy",
+      "url": "https://www.istat.it/en/press-release/foreign-trade-with-non-eu-countries-november-2026/",
+      "at": "2026-12-23T09:01:00+00:00",
+      "title": "Foreign trade with non-EU countries – November 2026",
+      "summary": "Istat reported that in November 2026, in seasonally adjusted terms, exports increased by 6.3%, while imports decreased by 1.3%, compared with October."
     },
     {
       "source": "OpenAI",
@@ -839,14 +847,6 @@
       "at": "2026-12-18T09:00:00+00:00",
       "title": "Turnover of industry and services – October 2026",
       "summary": "Istat reported that in September 2026 the calendar adjusted industry turnover index was up 5.6% in value year over year."
-    },
-    {
-      "source": "Istat",
-      "desk": "Italy",
-      "url": "https://www.istat.it/en/press-release/house-prices-provisional-q3-2026/",
-      "at": "2026-12-17T10:00:57+00:00",
-      "title": "House prices (provisional)- Q3 2026",
-      "summary": ""
     }
   ],
   "profiles": {
