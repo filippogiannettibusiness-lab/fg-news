@@ -51,6 +51,22 @@
     {
       "source": "Al Jazeera",
       "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake",
+      "at": "2026-12-25T22:13:39+00:00",
+      "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
+      "summary": ""
+    },
+    {
+      "source": "France 24",
+      "desk": "Global",
+      "url": "https://www.france24.com/en/asia-pacific/20261225-al-jazeera-slams-pakistan-serious-escalation-against-press-freedom-after-operations-ban",
+      "at": "2026-12-25T22:07:57+00:00",
+      "title": "Al Jazeera slams Pakistan's 'serious escalation' against press freedom after operations ban",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
       "url": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027",
       "at": "2026-12-25T20:12:52+00:00",
       "title": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
@@ -334,6 +350,14 @@
       "url": "https://www.aljazeera.com/news/2026/12/25/iraqs-prime-minister-says-army-to-be-deployed-across-country",
       "at": "2026-12-25T06:40:04+00:00",
       "title": "Iraq’s prime minister says army to be deployed across country",
+      "summary": ""
+    },
+    {
+      "source": "France 24 Europe",
+      "desk": "Europe",
+      "url": "https://www.france24.com/en/europe/20261225-ukraine-war-live-four-injured-in-russian-strikes-on-zaporizhzhia-despite-holiday-truce",
+      "at": "2026-12-25T06:18:22+00:00",
+      "title": "Christmas truce between Russia, Ukraine ends as Finland reports new airspace incursion",
       "summary": ""
     },
     {
@@ -686,30 +710,6 @@
       "url": "https://www.aljazeera.com/news/2026/12/24/turkiye-begins-transfer-of-russian-s-400-missile-systems",
       "at": "2026-12-24T11:43:44+00:00",
       "title": "Turkiye begins transfer of Russian S-400 missile systems",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails",
-      "at": "2026-12-24T10:46:42+00:00",
-      "title": "Israeli strike kills two in Gaza as children’s hospital generator fails",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-ceasefire-begins-history-suggests-these-deals-rarely-hold",
-      "at": "2026-12-24T10:34:32+00:00",
-      "title": "Russia-Ukraine ceasefire begins. History suggests these deals rarely hold",
-      "summary": ""
-    },
-    {
-      "source": "France 24",
-      "desk": "Global",
-      "url": "https://www.france24.com/en/asia-pacific/20261224-suicide-bomber-kills-at-least-27-in-northwest-pakistan",
-      "at": "2026-12-24T10:07:41+00:00",
-      "title": "At least 27 killed in suicide bombing in northwest Pakistan",
       "summary": ""
     },
     {
