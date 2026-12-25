@@ -49,6 +49,30 @@
   },
   "stories": [
     {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/25/libya-reopens-tripoli-international-airport-after-12-years-of-closure",
+      "at": "2026-12-25T01:15:21+00:00",
+      "title": "Libya reopens Tripoli International Airport after 12 years of closure",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation",
+      "at": "2026-12-25T00:21:25+00:00",
+      "title": "Trump says Rubio talks to Cuba ‘a lot’, calls island a ‘failed nation’",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations",
+      "at": "2026-12-24T23:37:00+00:00",
+      "title": "In call with Macron, Iranian president rejects cyberattack accusations",
+      "summary": ""
+    },
+    {
       "source": "DW",
       "desk": "Global",
       "url": "https://www.dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334",
@@ -702,30 +726,6 @@
       "url": "https://news.mit.edu/2026/samuel-madden-named-eecs-department-head-1223",
       "at": "2026-12-23T14:40:00+00:00",
       "title": "Samuel Madden named head of the Department of Electrical Engineering and Computer Science",
-      "summary": ""
-    },
-    {
-      "source": "DW",
-      "desk": "Global",
-      "url": "https://www.dw.com/en/pakistan-s-mineral-ambitions-hampered-by-division-violence/a-80287877",
-      "at": "2026-12-23T14:15:00+00:00",
-      "title": "Pakistan's mineral ambitions hampered by division, violence",
-      "summary": ""
-    },
-    {
-      "source": "France 24 Europe",
-      "desk": "Europe",
-      "url": "https://www.france24.com/en/europe/20261223-deadly-factory-blast-in-serbia-puts-spotlight-on-complex-relations-with-russia",
-      "at": "2026-12-23T14:13:34+00:00",
-      "title": "Deadly factory blast in Serbia puts spotlight on complex relations with Russia",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/23/board-of-peace-accused-of-adopting-israeli-position-by-hamas",
-      "at": "2026-12-23T13:53:39+00:00",
-      "title": "‘Board of Peace’ accused of adopting Israeli position by Hamas",
       "summary": ""
     },
     {
