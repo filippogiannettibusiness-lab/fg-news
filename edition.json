@@ -49,6 +49,30 @@
   },
   "stories": [
     {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest",
+      "at": "2026-12-25T12:38:55+00:00",
+      "title": "Christmas travel disrupted as storms, floods hit US: What’s the latest?",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/25/we-pray-to-stop-war-gazas-christians-mark-christmas-amid-uncertainty",
+      "at": "2026-12-25T11:32:57+00:00",
+      "title": "‘We pray to stop war’: Gaza’s Christians mark Christmas amid uncertainty",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/25/whats-behind-russian-workers-deaths-at-bangladeshs-nuclear-power-plant",
+      "at": "2026-12-25T11:17:31+00:00",
+      "title": "What’s behind Russian workers’ deaths at Bangladesh’s nuclear power plant?",
+      "summary": ""
+    },
+    {
       "source": "DW",
       "desk": "Global",
       "url": "https://www.dw.com/en/georgia-s-surrogacy-industry-is-booming-but-at-what-cost/a-79629971",
@@ -694,30 +718,6 @@
       "url": "https://www.aljazeera.com/news/2026/12/24/can-west-africa-stay-economically-united-after-the-sahel-split",
       "at": "2026-12-24T02:33:44+00:00",
       "title": "Can West Africa stay economically united after the Sahel split?",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use",
-      "at": "2026-12-24T02:10:17+00:00",
-      "title": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees",
-      "at": "2026-12-24T01:12:41+00:00",
-      "title": "US judge halts Trump administration’s bid to expel Somali refugees",
-      "summary": ""
-    },
-    {
-      "source": "France 24",
-      "desk": "Global",
-      "url": "https://www.france24.com/en/americas/20261224-us-and-china-extend-trade-truce-by-six-months-freezing-tariffs-until-july",
-      "at": "2026-12-24T00:54:09+00:00",
-      "title": "US and China extend trade truce by six months, freezing tariffs until July",
       "summary": ""
     },
     {
