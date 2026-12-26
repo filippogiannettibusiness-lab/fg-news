@@ -51,6 +51,30 @@
     {
       "source": "France 24",
       "desk": "Global",
+      "url": "https://www.france24.com/en/americas/20261226-el-nino-linked-landslides-kill-at-least-17-in-ecuador",
+      "at": "2026-12-26T08:25:23+00:00",
+      "title": "El Nino-linked landslides kill at least 17 in Ecuador",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of",
+      "at": "2026-12-26T07:55:15+00:00",
+      "title": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil",
+      "at": "2026-12-26T07:30:35+00:00",
+      "title": "At least 14 people killed in retirement home fire in southern Brazil",
+      "summary": ""
+    },
+    {
+      "source": "France 24",
+      "desk": "Global",
       "url": "https://www.france24.com/en/africa/20261226-boko-haram-attack-kills-more-than-50-chadian-soldiers",
       "at": "2026-12-26T07:15:13+00:00",
       "title": "Boko Haram attack kills more than 50 Chadian soldiers",
@@ -686,30 +710,6 @@
       "url": "https://www.aljazeera.com/news/2026/12/24/musk-confirms-ukraine-starlink-slowdown-did-kyiv-breach-spacex-contract",
       "at": "2026-12-24T14:36:36+00:00",
       "title": "Musk confirms Ukraine Starlink slowdown: Did Kyiv breach SpaceX contract?",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/24/hundreds-of-palestinians-gather-in-bethlehem-for-christmas-eve-celebrations",
-      "at": "2026-12-24T13:35:54+00:00",
-      "title": "Hundreds of Palestinians gather in Bethlehem for Christmas Eve celebrations",
-      "summary": ""
-    },
-    {
-      "source": "France 24",
-      "desk": "Global",
-      "url": "https://www.france24.com/en/middle-east/20261224-bethlehem-celebrates-christmas-with-hopes-for-post-war-future-in-occupied-west-bank",
-      "at": "2026-12-24T13:07:40+00:00",
-      "title": "Bethlehem celebrates Christmas with hopes for better future in occupied West Bank",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/24/eu-israel-reset-roadmap-what-to-know",
-      "at": "2026-12-24T13:00:19+00:00",
-      "title": "‘New wine in old bottles’: EU, Israel agree to reset ties under Eisenkot",
       "summary": ""
     },
     {
