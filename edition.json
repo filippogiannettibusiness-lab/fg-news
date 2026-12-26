@@ -49,6 +49,62 @@
   },
   "stories": [
     {
+      "source": "DW",
+      "desk": "Global",
+      "url": "https://www.dw.com/en/congo-ebola-outbreak-death-toll-tops-7-000/a-80297642",
+      "at": "2026-12-26T10:48:00+00:00",
+      "title": "Congo: Ebola outbreak death toll tops 7,000",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return",
+      "at": "2026-12-26T10:25:09+00:00",
+      "title": "Thousands protest in Bangladesh as ousted PM Hasina plans Monday return",
+      "summary": ""
+    },
+    {
+      "source": "France 24",
+      "desk": "Global",
+      "url": "https://www.france24.com/en/africa/20261226-ebola-death-toll-tops-7-000-in-record-outbreak-government-data-shows",
+      "at": "2026-12-26T10:12:49+00:00",
+      "title": "Ebola death toll tops 7,000 in record outbreak, government data shows",
+      "summary": ""
+    },
+    {
+      "source": "DW",
+      "desk": "Global",
+      "url": "https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295",
+      "at": "2026-12-26T10:10:00+00:00",
+      "title": "Sudan: Rival armies clash near Ethiopian border, both claim victory",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border",
+      "at": "2026-12-26T09:48:32+00:00",
+      "title": "What’s happening along the Sudan-Ethiopia border?",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far",
+      "at": "2026-12-26T09:35:41+00:00",
+      "title": "US warship seen near Cuba after Trump’s latest threat: What we know so far",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack",
+      "at": "2026-12-26T09:08:28+00:00",
+      "title": "Chad says 56 soldiers killed in Boko Haram attack",
+      "summary": ""
+    },
+    {
       "source": "France 24",
       "desk": "Global",
       "url": "https://www.france24.com/en/americas/20261226-el-nino-linked-landslides-kill-at-least-17-in-ecuador",
@@ -649,67 +705,11 @@
       "summary": ""
     },
     {
-      "source": "France 24 Europe",
-      "desk": "Europe",
-      "url": "https://www.france24.com/en/europe/20261224-usa-made-brie-european-producers-slam-us-law-targeting-flagship-food-names",
-      "at": "2026-12-24T17:03:38+00:00",
-      "title": "USA-made 'Brie'?: European producers slam US law targeting flagship food names",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears",
-      "at": "2026-12-24T17:00:29+00:00",
-      "title": "Dutch court orders Meta to halt sales of smart glasses over privacy fears",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/24/why-is-ethiopia-demanding-egypt-pay-22-5bn-for-nile-water-projects",
-      "at": "2026-12-24T16:57:21+00:00",
-      "title": "Why is Ethiopia demanding Egypt pay $22.5bn for Nile water projects?",
-      "summary": ""
-    },
-    {
       "source": "MIT News",
       "desk": "AI",
       "url": "https://news.mit.edu/2026/mit-cop31-progress-beyond-negotiating-table-1224",
       "at": "2026-12-24T16:40:00+00:00",
       "title": "MIT at COP31: Progress beyond the negotiating table",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast",
-      "at": "2026-12-24T16:04:11+00:00",
-      "title": "Two Indian crew missing after tankers struck off Oman coast",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus",
-      "at": "2026-12-24T15:00:34+00:00",
-      "title": "Two killed, several injured in car explosion in Syria’s Damascus",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/24/turkiye-drops-s-400s-for-f-35s-is-russia-losing-the-global-arms-market",
-      "at": "2026-12-24T14:39:19+00:00",
-      "title": "Turkiye drops S-400s for F-35s: Is Russia losing the global arms market?",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/24/musk-confirms-ukraine-starlink-slowdown-did-kyiv-breach-spacex-contract",
-      "at": "2026-12-24T14:36:36+00:00",
-      "title": "Musk confirms Ukraine Starlink slowdown: Did Kyiv breach SpaceX contract?",
       "summary": ""
     },
     {
