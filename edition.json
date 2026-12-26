@@ -49,6 +49,30 @@
   },
   "stories": [
     {
+      "source": "France 24",
+      "desk": "Global",
+      "url": "https://www.france24.com/en/africa/20261226-boko-haram-attack-kills-more-than-50-chadian-soldiers",
+      "at": "2026-12-26T07:15:13+00:00",
+      "title": "Boko Haram attack kills more than 50 Chadian soldiers",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/26/government-versus-hezbollah-can-lebanons-political-system-change",
+      "at": "2026-12-26T06:09:11+00:00",
+      "title": "Government versus Hezbollah: Can Lebanon’s political system change?",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/26/north-koreas-leader-attends-opening-of-ski-resort-with-daughter-in-tow",
+      "at": "2026-12-26T05:32:04+00:00",
+      "title": "North Korea’s leader attends opening of ski resort with daughter in tow",
+      "summary": ""
+    },
+    {
       "source": "Al Jazeera",
       "desk": "Global",
       "url": "https://www.aljazeera.com/news/2026/12/26/eisenkot-to-restore-regular-briefings-for-opposition-head-netanyahu",
@@ -686,30 +710,6 @@
       "url": "https://www.aljazeera.com/news/2026/12/24/eu-israel-reset-roadmap-what-to-know",
       "at": "2026-12-24T13:00:19+00:00",
       "title": "‘New wine in old bottles’: EU, Israel agree to reset ties under Eisenkot",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/24/how-advertising-and-commerce-shaped-christmas-traditions",
-      "at": "2026-12-24T12:58:09+00:00",
-      "title": "How advertising and commerce shaped Christmas traditions",
-      "summary": ""
-    },
-    {
-      "source": "DW",
-      "desk": "Global",
-      "url": "https://www.dw.com/en/india-and-pakistan-close-2026-with-old-rows-new-accusations/a-80292177",
-      "at": "2026-12-24T12:56:00+00:00",
-      "title": "India and Pakistan close 2026 with old rows, new accusations",
-      "summary": ""
-    },
-    {
-      "source": "DW",
-      "desk": "Global",
-      "url": "https://www.dw.com/en/why-japan-s-lgbtq-campaigners-see-resistance-as-progress/a-80292315",
-      "at": "2026-12-24T12:55:00+00:00",
-      "title": "Why Japan's LGBTQ+ campaigners see resistance as progress",
       "summary": ""
     },
     {
