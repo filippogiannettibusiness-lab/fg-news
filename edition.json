@@ -49,6 +49,30 @@
   },
   "stories": [
     {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/26/mexico-announces-seizure-of-1-2-tonnes-of-cocaine-off-pacific-coast",
+      "at": "2026-12-26T20:47:28+00:00",
+      "title": "Mexico announces seizure of 1.2 tonnes of cocaine off Pacific coast",
+      "summary": ""
+    },
+    {
+      "source": "France 24",
+      "desk": "Global",
+      "url": "https://www.france24.com/en/middle-east/20261226-hezbollah-supporters-keep-up-beirut-airport-roads-blockade-in-fresh-protests",
+      "at": "2026-12-26T19:35:39+00:00",
+      "title": "Hezbollah supporters keep up Beirut airport roads blockade in fresh protests",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding",
+      "at": "2026-12-26T19:31:34+00:00",
+      "title": "Paraguay announces evacuation of town before anticipated El Nino flooding",
+      "summary": ""
+    },
+    {
       "source": "DW",
       "desk": "Global",
       "url": "https://www.dw.com/en/mada-masr-case-puts-press-freedom-on-trial-in-egypt/a-80285705",
@@ -62,6 +86,14 @@
       "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant",
       "at": "2026-12-26T18:44:12+00:00",
       "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
+      "summary": ""
+    },
+    {
+      "source": "France 24",
+      "desk": "Global",
+      "url": "https://www.france24.com/en/middle-east/20261226-israeli-forces-kill-11-including-child-in-gaza-civil-defence",
+      "at": "2026-12-26T18:17:40+00:00",
+      "title": "Israeli strikes on Gaza kill at least 11, including child",
       "summary": ""
     },
     {
@@ -638,38 +670,6 @@
       "url": "https://www.aljazeera.com/news/2026/12/25/japan-boosts-five-year-spending-on-us-troops-to-record-10-25bn",
       "at": "2026-12-25T07:47:58+00:00",
       "title": "Japan boosts five-year spending on US troops to record $10.25bn",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning",
-      "at": "2026-12-25T07:26:31+00:00",
-      "title": "Russia launches blitz on Ukraine before ceasefire, insists it is winning",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue",
-      "at": "2026-12-25T06:55:02+00:00",
-      "title": "Peru landslide death toll climbs to 64 as rescue operations continue",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/25/did-iran-use-smuggled-nvidia-chips-on-its-drones-to-target-us-bases",
-      "at": "2026-12-25T06:47:54+00:00",
-      "title": "Did Iran use smuggled Nvidia chips on its drones to target US bases?",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/25/iraqs-prime-minister-says-army-to-be-deployed-across-country",
-      "at": "2026-12-25T06:40:04+00:00",
-      "title": "Iraq’s prime minister says army to be deployed across country",
       "summary": ""
     },
     {
