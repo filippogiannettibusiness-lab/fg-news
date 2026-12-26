@@ -49,6 +49,30 @@
   },
   "stories": [
     {
+      "source": "DW",
+      "desk": "Global",
+      "url": "https://www.dw.com/en/north-korea-s-kim-opens-ski-resort-in-tourism-drive/a-80297900",
+      "at": "2026-12-26T13:47:00+00:00",
+      "title": "North Korea's Kim opens ski resort in tourism drive",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl",
+      "at": "2026-12-26T13:13:59+00:00",
+      "title": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/26/what-to-expect-as-serbia-heads-to-key-presidential-election",
+      "at": "2026-12-26T13:00:57+00:00",
+      "title": "What to expect as Serbia heads to key presidential election?",
+      "summary": ""
+    },
+    {
       "source": "Al Jazeera",
       "desk": "Global",
       "url": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy",
@@ -670,30 +694,6 @@
       "url": "https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation",
       "at": "2026-12-25T00:21:25+00:00",
       "title": "Trump says Rubio talks to Cuba ‘a lot’, calls island a ‘failed nation’",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations",
-      "at": "2026-12-24T23:37:00+00:00",
-      "title": "In call with Macron, Iranian president rejects cyberattack accusations",
-      "summary": ""
-    },
-    {
-      "source": "DW",
-      "desk": "Global",
-      "url": "https://www.dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334",
-      "at": "2026-12-24T21:31:00+00:00",
-      "title": "Storms spark US holiday travel chaos",
-      "summary": ""
-    },
-    {
-      "source": "France 24",
-      "desk": "Global",
-      "url": "https://www.france24.com/en/americas/20261224-trump-says-weighing-whether-cuba-military-action-necessary",
-      "at": "2026-12-24T21:29:40+00:00",
-      "title": "Trump says weighing whether Cuba military action necessary",
       "summary": ""
     },
     {
