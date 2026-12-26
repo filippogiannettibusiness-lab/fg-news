@@ -49,6 +49,30 @@
   },
   "stories": [
     {
+      "source": "DW",
+      "desk": "Global",
+      "url": "https://www.dw.com/en/mada-masr-case-puts-press-freedom-on-trial-in-egypt/a-80285705",
+      "at": "2026-12-26T18:59:00+00:00",
+      "title": "Mada Masr case puts press freedom on trial in Egypt",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant",
+      "at": "2026-12-26T18:44:12+00:00",
+      "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies",
+      "at": "2026-12-26T17:54:47+00:00",
+      "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
+      "summary": ""
+    },
+    {
       "source": "Al Jazeera",
       "desk": "Global",
       "url": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba",
@@ -662,30 +686,6 @@
       "url": "https://www.france24.com/en/europe/20261225-in-pictures-santa-claus-pops-up-in-unexpected-places-around-the-world-this-christmas",
       "at": "2026-12-25T05:42:05+00:00",
       "title": "In pictures: Santa Claus pops up in unexpected places around the world this Christmas",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/25/khartoums-christians-look-to-church-for-hope-after-years-of-sudan-war",
-      "at": "2026-12-25T05:28:55+00:00",
-      "title": "Khartoum’s Christians look to church for hope after years of Sudan war",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/25/openai-reveals-details-about-wedding-organised-by-its-ai-agents",
-      "at": "2026-12-25T04:58:44+00:00",
-      "title": "OpenAI reveals details about ‘wedding’ organised by its AI agents",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill",
-      "at": "2026-12-25T04:52:42+00:00",
-      "title": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill",
       "summary": ""
     },
     {
