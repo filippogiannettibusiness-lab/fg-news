@@ -51,6 +51,14 @@
     {
       "source": "Al Jazeera",
       "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow",
+      "at": "2026-12-26T02:38:16+00:00",
+      "title": "US warship spotted off Cuban coast as fears of strike grow",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
       "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor",
       "at": "2026-12-26T01:27:27+00:00",
       "title": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
@@ -702,14 +710,6 @@
       "url": "https://news.un.org/en/story/2026/12/1169069",
       "at": "2026-12-24T12:00:00+00:00",
       "title": "UN urges ratification of cybercrime treaty as threat grows",
-      "summary": ""
-    },
-    {
-      "source": "UN News",
-      "desk": "Global",
-      "url": "https://news.un.org/en/story/2026/12/1169071",
-      "at": "2026-12-24T12:00:00+00:00",
-      "title": "WHO supports national emergency medical teams in conflict-ravaged Yemen",
       "summary": ""
     },
     {
