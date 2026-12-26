@@ -49,6 +49,46 @@
   },
   "stories": [
     {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba",
+      "at": "2026-12-26T16:39:26+00:00",
+      "title": "US lawmakers increasingly warn Trump against taking military action in Cuba",
+      "summary": ""
+    },
+    {
+      "source": "DW",
+      "desk": "Global",
+      "url": "https://www.dw.com/en/mada-masr-case-in-egypt-puts-independent-journalism-on-trial/a-80285705",
+      "at": "2026-12-26T16:36:00+00:00",
+      "title": "Mada Masr case in Egypt puts independent journalism on trial",
+      "summary": ""
+    },
+    {
+      "source": "DW",
+      "desk": "Global",
+      "url": "https://www.dw.com/en/russians-snap-up-new-homes-built-on-ukraine-graveyard/a-78360176",
+      "at": "2026-12-26T16:03:00+00:00",
+      "title": "Russians snap up new homes built on Ukraine 'graveyard'",
+      "summary": ""
+    },
+    {
+      "source": "DW",
+      "desk": "Global",
+      "url": "https://www.dw.com/en/fact-check-did-you-fall-for-these-viral-fakes-in-2026/a-80270048",
+      "at": "2026-12-26T15:50:00+00:00",
+      "title": "Fact check: Did you fall for these viral fakes in 2026?",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days",
+      "at": "2026-12-26T15:43:43+00:00",
+      "title": "At least 20 dead as Nigeria suffers second Christmas crush in two days",
+      "summary": ""
+    },
+    {
       "source": "DW",
       "desk": "Global",
       "url": "https://www.dw.com/en/north-korea-s-kim-opens-ski-resort-in-tourism-drive/a-80297900",
@@ -86,6 +126,14 @@
       "url": "https://www.aljazeera.com/news/2026/12/26/as-the-us-threatens-cuba-what-are-the-possible-scenarios",
       "at": "2026-12-26T12:17:42+00:00",
       "title": "As the US threatens Cuba, what are the possible scenarios?",
+      "summary": ""
+    },
+    {
+      "source": "UN News",
+      "desk": "Global",
+      "url": "https://news.un.org/en/story/2026/12/1169068",
+      "at": "2026-12-26T12:00:00+00:00",
+      "title": "‘It is never the same work’: The field veterans behind the UN’s biggest emergency aid hub",
       "summary": ""
     },
     {
@@ -641,59 +689,11 @@
       "summary": ""
     },
     {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/25/trinidad-and-tobago-downgrades-ties-with-cuba-as-us-tensions-mount",
-      "at": "2026-12-25T04:16:29+00:00",
-      "title": "Trinidad and Tobago downgrades ties with Cuba as US tensions mount",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households",
-      "at": "2026-12-25T03:31:33+00:00",
-      "title": "Floods kill at least 115 in DR Congo’s capital, affecting 5,600 households",
-      "summary": ""
-    },
-    {
       "source": "France 24 Europe",
       "desk": "Europe",
       "url": "https://www.france24.com/en/europe/20261225-pope-leo-prays-for-peace-as-world-celebrates-christmas",
       "at": "2026-12-25T03:25:43+00:00",
       "title": "Pope Leo prays for peace as world celebrates Christmas",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/25/eisenkot-talks-with-top-us-democrats-seeks-broad-support-for-israel",
-      "at": "2026-12-25T03:07:41+00:00",
-      "title": "Eisenkot talks with top US Democrats, seeks ‘broad’ support for Israel",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/25/can-libya-overcome-its-divisions-and-build-a-unified-army",
-      "at": "2026-12-25T02:30:16+00:00",
-      "title": "Can Libya overcome its divisions and build a unified army?",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/25/libya-reopens-tripoli-international-airport-after-12-years-of-closure",
-      "at": "2026-12-25T01:15:21+00:00",
-      "title": "Libya reopens Tripoli International Airport after 12 years of closure",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation",
-      "at": "2026-12-25T00:21:25+00:00",
-      "title": "Trump says Rubio talks to Cuba ‘a lot’, calls island a ‘failed nation’",
       "summary": ""
     },
     {
