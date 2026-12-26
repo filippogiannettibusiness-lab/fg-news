@@ -51,6 +51,22 @@
     {
       "source": "Al Jazeera",
       "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations",
+      "at": "2026-12-26T21:25:48+00:00",
+      "title": "Poland and Finland report new Russian military airspace violations",
+      "summary": ""
+    },
+    {
+      "source": "France 24 Europe",
+      "desk": "Europe",
+      "url": "https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends",
+      "at": "2026-12-26T21:11:33+00:00",
+      "title": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
       "url": "https://www.aljazeera.com/news/2026/12/26/mexico-announces-seizure-of-1-2-tonnes-of-cocaine-off-pacific-coast",
       "at": "2026-12-26T20:47:28+00:00",
       "title": "Mexico announces seizure of 1.2 tonnes of cocaine off Pacific coast",
@@ -326,6 +342,14 @@
       "url": "https://www.aljazeera.com/news/2026/12/26/government-versus-hezbollah-can-lebanons-political-system-change",
       "at": "2026-12-26T06:09:11+00:00",
       "title": "Government versus Hezbollah: Can Lebanon’s political system change?",
+      "summary": ""
+    },
+    {
+      "source": "France 24 Europe",
+      "desk": "Europe",
+      "url": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends",
+      "at": "2026-12-26T06:05:34+00:00",
+      "title": "Polish army says airspace breached by Russian drone",
       "summary": ""
     },
     {
@@ -665,14 +689,6 @@
       "summary": ""
     },
     {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/25/japan-boosts-five-year-spending-on-us-troops-to-record-10-25bn",
-      "at": "2026-12-25T07:47:58+00:00",
-      "title": "Japan boosts five-year spending on US troops to record $10.25bn",
-      "summary": ""
-    },
-    {
       "source": "France 24 Europe",
       "desk": "Europe",
       "url": "https://www.france24.com/en/europe/20261225-ukraine-war-live-four-injured-in-russian-strikes-on-zaporizhzhia-despite-holiday-truce",
@@ -686,22 +702,6 @@
       "url": "https://www.france24.com/en/europe/20261225-in-pictures-santa-claus-pops-up-in-unexpected-places-around-the-world-this-christmas",
       "at": "2026-12-25T05:42:05+00:00",
       "title": "In pictures: Santa Claus pops up in unexpected places around the world this Christmas",
-      "summary": ""
-    },
-    {
-      "source": "France 24 Europe",
-      "desk": "Europe",
-      "url": "https://www.france24.com/en/europe/20261225-pope-leo-prays-for-peace-as-world-celebrates-christmas",
-      "at": "2026-12-25T03:25:43+00:00",
-      "title": "Pope Leo prays for peace as world celebrates Christmas",
-      "summary": ""
-    },
-    {
-      "source": "France 24 Europe",
-      "desk": "Europe",
-      "url": "https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides",
-      "at": "2026-12-24T19:54:09+00:00",
-      "title": "Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides",
       "summary": ""
     },
     {
