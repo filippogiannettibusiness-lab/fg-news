@@ -49,11 +49,59 @@
   },
   "stories": [
     {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy",
+      "at": "2026-12-26T12:38:46+00:00",
+      "title": "Iraq tightens security as Kataib Hezbollah warns people to avoid US embassy",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/26/as-the-us-threatens-cuba-what-are-the-possible-scenarios",
+      "at": "2026-12-26T12:17:42+00:00",
+      "title": "As the US threatens Cuba, what are the possible scenarios?",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo",
+      "at": "2026-12-26T11:35:49+00:00",
+      "title": "Ebola death toll surpasses 7,000 in DR Congo",
+      "summary": ""
+    },
+    {
+      "source": "France 24",
+      "desk": "Global",
+      "url": "https://www.france24.com/en/americas/20261226-us-warship-spotted-off-the-coast-of-cuba-amid-mounting-tensions",
+      "at": "2026-12-26T11:11:43+00:00",
+      "title": "US warship spotted off the coast of Cuba amid mounting tensions",
+      "summary": ""
+    },
+    {
+      "source": "DW",
+      "desk": "Global",
+      "url": "https://www.dw.com/en/far-right-in-power-how-europe-s-parties-compare-to-afd/a-80272507",
+      "at": "2026-12-26T10:58:00+00:00",
+      "title": "Far right in power: How Europe's parties compare to AfD",
+      "summary": ""
+    },
+    {
       "source": "DW",
       "desk": "Global",
       "url": "https://www.dw.com/en/congo-ebola-outbreak-death-toll-tops-7-000/a-80297642",
       "at": "2026-12-26T10:48:00+00:00",
       "title": "Congo: Ebola outbreak death toll tops 7,000",
+      "summary": ""
+    },
+    {
+      "source": "DW",
+      "desk": "Global",
+      "url": "https://www.dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7-000/a-80297642",
+      "at": "2026-12-26T10:48:00+00:00",
+      "title": "DR Congo: Ebola outbreak death toll tops 7,000",
       "summary": ""
     },
     {
@@ -94,6 +142,14 @@
       "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far",
       "at": "2026-12-26T09:35:41+00:00",
       "title": "US warship seen near Cuba after Trump’s latest threat: What we know so far",
+      "summary": ""
+    },
+    {
+      "source": "France 24",
+      "desk": "Global",
+      "url": "https://www.france24.com/en/asia-pacific/20261226-thousands-protest-in-bangladesh-as-ousted-pm-hasina-set-to-return-from-exile",
+      "at": "2026-12-26T09:27:39+00:00",
+      "title": "Thousands protest in Bangladesh as ousted PM Hasina set to return from exile",
       "summary": ""
     },
     {
@@ -641,67 +697,11 @@
       "summary": ""
     },
     {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas",
-      "at": "2026-12-24T20:24:59+00:00",
-      "title": "Raging storm leaves more than 250,000 US homes powerless before Christmas",
-      "summary": ""
-    },
-    {
       "source": "France 24 Europe",
       "desk": "Europe",
       "url": "https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides",
       "at": "2026-12-24T19:54:09+00:00",
       "title": "Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq",
-      "at": "2026-12-24T19:36:19+00:00",
-      "title": "Explosion hits vehicles in former Kataib Hezbollah stronghold in Iraq",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/24/ufo-transparency-or-political-distraction-critics-doubt-trumps-disclosure",
-      "at": "2026-12-24T19:17:56+00:00",
-      "title": "UFO transparency or political distraction? Critics doubt Trump’s disclosure",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/24/astronauts-spacewalk-to-fix-international-space-station-cooling-equipment",
-      "at": "2026-12-24T18:51:14+00:00",
-      "title": "Astronauts spacewalk to fix International Space Station cooling equipment",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters",
-      "at": "2026-12-24T18:38:02+00:00",
-      "title": "Hezbollah pauses protests for Christmas as Lebanon’s PM condemns rioters",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border",
-      "at": "2026-12-24T18:01:52+00:00",
-      "title": "Ethiopia’s Abiy warns Sudan’s paramilitary RSF to stay away from border",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/24/yemens-children-take-on-the-burden-of-feeding-families-as-war-rages",
-      "at": "2026-12-24T17:38:04+00:00",
-      "title": "Yemen’s children take on the burden of feeding families as war rages",
       "summary": ""
     },
     {
