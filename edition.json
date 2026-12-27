@@ -49,6 +49,30 @@
   },
   "stories": [
     {
+      "source": "DW",
+      "desk": "Global",
+      "url": "https://www.dw.com/en/israel-pro-netanyahu-protesters-clash-with-police-in-tel-aviv/a-80299682",
+      "at": "2026-12-27T08:44:00+00:00",
+      "title": "Israel: Pro-Netanyahu protesters clash with police in Tel Aviv",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border",
+      "at": "2026-12-27T08:23:42+00:00",
+      "title": "Thousands flee Sudan’s Gallabat as army, RSF battle near Ethiopia border",
+      "summary": ""
+    },
+    {
+      "source": "France 24 Europe",
+      "desk": "Europe",
+      "url": "https://www.france24.com/en/europe/20261227-polls-open-in-serbian-presidential-vote-after-deadly-factory-blasts-overshadow-campaign",
+      "at": "2026-12-27T07:54:49+00:00",
+      "title": "Polls open in Serbian presidential vote in wake of deadly factory blast",
+      "summary": ""
+    },
+    {
       "source": "Al Jazeera",
       "desk": "Global",
       "url": "https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence",
@@ -118,6 +142,14 @@
       "url": "https://www.aljazeera.com/news/2026/12/26/how-europes-security-organisation-narrowly-avoided-a-breakdown",
       "at": "2026-12-26T23:05:52+00:00",
       "title": "How Europe’s security organisation narrowly avoided a breakdown",
+      "summary": ""
+    },
+    {
+      "source": "France 24",
+      "desk": "Global",
+      "url": "https://www.france24.com/en/americas/20261226-wave-of-us-military-aircraft-positioning-near-cuba-afp-analysis",
+      "at": "2026-12-26T22:57:41+00:00",
+      "title": "Wave of US military aircrafts deploy near Cuba as fears of strike grow",
       "summary": ""
     },
     {
@@ -665,43 +697,11 @@
       "summary": ""
     },
     {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/25/we-pray-to-stop-war-gazas-christians-mark-christmas-amid-uncertainty",
-      "at": "2026-12-25T11:32:57+00:00",
-      "title": "‘We pray to stop war’: Gaza’s Christians mark Christmas amid uncertainty",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/25/whats-behind-russian-workers-deaths-at-bangladeshs-nuclear-power-plant",
-      "at": "2026-12-25T11:17:31+00:00",
-      "title": "What’s behind Russian workers’ deaths at Bangladesh’s nuclear power plant?",
-      "summary": ""
-    },
-    {
-      "source": "DW",
-      "desk": "Global",
-      "url": "https://www.dw.com/en/georgia-s-surrogacy-industry-is-booming-but-at-what-cost/a-79629971",
-      "at": "2026-12-25T10:51:00+00:00",
-      "title": "Georgia's surrogacy industry is booming, but at what cost?",
-      "summary": ""
-    },
-    {
       "source": "France 24 Europe",
       "desk": "Europe",
       "url": "https://www.france24.com/en/europe/20261225-ukraine-war-live-four-injured-in-russian-strikes-on-zaporizhzhia-despite-holiday-truce",
       "at": "2026-12-25T06:18:22+00:00",
       "title": "Christmas truce between Russia, Ukraine ends as Finland reports new airspace incursion",
-      "summary": ""
-    },
-    {
-      "source": "France 24 Europe",
-      "desk": "Europe",
-      "url": "https://www.france24.com/en/europe/20261225-in-pictures-santa-claus-pops-up-in-unexpected-places-around-the-world-this-christmas",
-      "at": "2026-12-25T05:42:05+00:00",
-      "title": "In pictures: Santa Claus pops up in unexpected places around the world this Christmas",
       "summary": ""
     },
     {
