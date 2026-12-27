@@ -49,6 +49,46 @@
   },
   "stories": [
     {
+      "source": "Google DeepMind",
+      "desk": "AI",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "at": "2026-12-27T14:50:31+00:00",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "summary": ""
+    },
+    {
+      "source": "France 24",
+      "desk": "Global",
+      "url": "https://www.france24.com/en/americas/20261227-the-week-in-pictures-solstice-at-stonehenge-a-winter-supermoon-and-santa-comes-to-town",
+      "at": "2026-12-27T14:23:39+00:00",
+      "title": "The week in pictures: Solstice at Stonehenge, a winter supermoon and Santa comes to town",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/27/tracking-the-us-warship-spotted-off-cuba",
+      "at": "2026-12-27T14:02:39+00:00",
+      "title": "Tracking the US warship spotted off Cuba",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/27/israeli-forces-bombard-several-areas-of-southern-syria",
+      "at": "2026-12-27T13:09:16+00:00",
+      "title": "Israeli forces bombard several areas of southern Syria",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/27/iraqs-pm-walks-a-tightrope-in-escalating-kataib-hezbollah-standoff",
+      "at": "2026-12-27T13:07:15+00:00",
+      "title": "Iraq’s PM walks a ‘tightrope’ in escalating Kataib Hezbollah standoff",
+      "summary": ""
+    },
+    {
       "source": "Al Jazeera",
       "desk": "Global",
       "url": "https://www.aljazeera.com/news/2026/12/27/afghan-foreign-minister-says-pakistans-demands-unacceptable",
@@ -169,6 +209,14 @@
       "summary": ""
     },
     {
+      "source": "France 24",
+      "desk": "Global",
+      "url": "https://www.france24.com/en/asia-pacific/20261227-ousted-pm-hasina-faces-arrest-if-she-returns-bangladesh-prosecutor-says",
+      "at": "2026-12-27T06:49:40+00:00",
+      "title": "Ousted PM Hasina faces arrest if she returns, Bangladesh prosecutor says",
+      "summary": ""
+    },
+    {
       "source": "Al Jazeera",
       "desk": "Global",
       "url": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts",
@@ -246,6 +294,14 @@
       "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations",
       "at": "2026-12-26T21:25:48+00:00",
       "title": "Poland and Finland report new Russian military airspace violations",
+      "summary": ""
+    },
+    {
+      "source": "France 24",
+      "desk": "Global",
+      "url": "https://www.france24.com/en/middle-east/20261226-thousands-rally-against-israel-s-new-govt-sparking-clashes-with-police",
+      "at": "2026-12-26T21:11:41+00:00",
+      "title": "Thousands rally against Israel's new government, sparking clashes with police",
       "summary": ""
     },
     {
@@ -633,54 +689,6 @@
       "summary": ""
     },
     {
-      "source": "France 24",
-      "desk": "Global",
-      "url": "https://www.france24.com/en/asia-pacific/20261225-al-jazeera-slams-pakistan-serious-escalation-against-press-freedom-after-operations-ban",
-      "at": "2026-12-25T22:07:57+00:00",
-      "title": "Al Jazeera slams Pakistan's 'serious escalation' against press freedom after operations ban",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027",
-      "at": "2026-12-25T20:12:52+00:00",
-      "title": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
-      "summary": ""
-    },
-    {
-      "source": "France 24",
-      "desk": "Global",
-      "url": "https://www.france24.com/en/americas/20261225-death-toll-in-peru-rises-to-73-after-mudslide-triggered-by-heavy-rains",
-      "at": "2026-12-25T18:45:39+00:00",
-      "title": "Peru's mudslide death toll rises to more than 70, with scores still missing",
-      "summary": ""
-    },
-    {
-      "source": "DW",
-      "desk": "Global",
-      "url": "https://www.dw.com/en/saudi-pop-music-is-thriving-but-for-the-right-reasons/a-80036013",
-      "at": "2026-12-25T18:30:00+00:00",
-      "title": "Saudi pop music is thriving — but for the right reasons?",
-      "summary": ""
-    },
-    {
-      "source": "DW",
-      "desk": "Global",
-      "url": "https://www.dw.com/en/falling-birth-rates-russia-s-controversial-anti-abortion-drive/a-80111404",
-      "at": "2026-12-25T18:28:00+00:00",
-      "title": "Falling birth rates: Russia's controversial anti-abortion drive",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau",
-      "at": "2026-12-25T18:23:08+00:00",
-      "title": "Al Jazeera ‘strongly condemns’ Pakistan move to close its Islamabad bureau",
-      "summary": ""
-    },
-    {
       "source": "France 24 Europe",
       "desk": "Europe",
       "url": "https://www.france24.com/en/europe/20261225-king-charles-iii-technology-must-not-eclipse-humanity-annual-christmas-message",
@@ -766,14 +774,6 @@
       "url": "https://news.mit.edu/2026/mit-community-members-elected-national-academy-inventors-1222",
       "at": "2026-12-22T20:15:00+00:00",
       "title": "MIT community members elected to the National Academy of Inventors for 2026",
-      "summary": ""
-    },
-    {
-      "source": "OpenAI",
-      "desk": "AI",
-      "url": "https://openai.com/index/chatgpt-financial-services-updates",
-      "at": "2026-12-22T19:00:00+00:00",
-      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
       "summary": ""
     },
     {
