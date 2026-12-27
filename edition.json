@@ -51,6 +51,38 @@
     {
       "source": "Al Jazeera",
       "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment",
+      "at": "2026-12-27T00:00:02+00:00",
+      "title": "Dominican Republic seizes Cuba-bound fuel shipment",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know",
+      "at": "2026-12-26T23:53:03+00:00",
+      "title": "Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv",
+      "at": "2026-12-26T23:26:07+00:00",
+      "title": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/26/how-europes-security-organisation-narrowly-avoided-a-breakdown",
+      "at": "2026-12-26T23:05:52+00:00",
+      "title": "How Europe’s security organisation narrowly avoided a breakdown",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
       "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations",
       "at": "2026-12-26T21:25:48+00:00",
       "title": "Poland and Finland report new Russian military airspace violations",
@@ -654,38 +686,6 @@
       "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia",
       "at": "2026-12-25T10:04:12+00:00",
       "title": "Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza",
-      "at": "2026-12-25T09:54:06+00:00",
-      "title": "Israel finds its military most likely killed captive soldier in Gaza",
-      "summary": ""
-    },
-    {
-      "source": "France 24",
-      "desk": "Global",
-      "url": "https://www.france24.com/en/asia-pacific/20261225-ousted-pm-sheikh-hasina-plans-to-return-to-bangladesh-by-saturday-despite-death-sentence",
-      "at": "2026-12-25T09:42:12+00:00",
-      "title": "What to know as ex-PM Hasina defies death sentence to plan return to Bangladesh",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know",
-      "at": "2026-12-25T08:54:51+00:00",
-      "title": "Trump set to sign bill seeking AI chip curbs on China: What we know",
-      "summary": ""
-    },
-    {
-      "source": "France 24",
-      "desk": "Global",
-      "url": "https://www.france24.com/en/americas/20261225-china-urges-us-to-cease-threats-of-force-against-cuba-as-trump-weighs-military-action",
-      "at": "2026-12-25T08:22:34+00:00",
-      "title": "China urges US to 'cease threats of force' against Cuba as Trump weighs military action",
       "summary": ""
     },
     {
