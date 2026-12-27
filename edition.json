@@ -49,6 +49,46 @@
   },
   "stories": [
     {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/27/afghan-foreign-minister-says-pakistans-demands-unacceptable",
+      "at": "2026-12-27T12:35:57+00:00",
+      "title": "Afghan foreign minister says Pakistan’s demands ‘unacceptable’",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba",
+      "at": "2026-12-27T12:13:07+00:00",
+      "title": "Why have US lawmakers warned Trump over attacking Cuba?",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander",
+      "at": "2026-12-27T11:24:35+00:00",
+      "title": "Israel pounds Lebanon’s Bekaa after killing top Hezbollah commander",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/27/you-think-things-cant-get-worse-irans-civilians-endure-tumultuous-year",
+      "at": "2026-12-27T11:11:06+00:00",
+      "title": "‘You think things can’t get worse’: Iran’s civilians endure tumultuous year",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/27/gaza-doctor-abu-safia-completes-two-years-in-israeli-detention-all-to-know",
+      "at": "2026-12-27T11:09:07+00:00",
+      "title": "Gaza doctor Abu Safia completes two years in Israeli detention: All to know",
+      "summary": ""
+    },
+    {
       "source": "DW",
       "desk": "Global",
       "url": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556",
@@ -473,6 +513,14 @@
       "summary": ""
     },
     {
+      "source": "DW",
+      "desk": "Global",
+      "url": "https://www.dw.com/en/iran-victims-without-justice-one-year-after-protests/a-80295560",
+      "at": "2026-12-26T07:40:00+00:00",
+      "title": "Iran: Victims without justice one year after protests",
+      "summary": ""
+    },
+    {
       "source": "Al Jazeera",
       "desk": "Global",
       "url": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil",
@@ -633,30 +681,6 @@
       "summary": ""
     },
     {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade",
-      "at": "2026-12-25T18:18:20+00:00",
-      "title": "How is Iran exporting oil despite the US naval blockade?",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19",
-      "at": "2026-12-25T17:57:12+00:00",
-      "title": "Stampede at Nigeria Christmas charity event kills 19",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port",
-      "at": "2026-12-25T17:51:58+00:00",
-      "title": "Air attack kills two at Yemen fuel port",
-      "summary": ""
-    },
-    {
       "source": "France 24 Europe",
       "desk": "Europe",
       "url": "https://www.france24.com/en/europe/20261225-king-charles-iii-technology-must-not-eclipse-humanity-annual-christmas-message",
@@ -665,35 +689,11 @@
       "summary": ""
     },
     {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea",
-      "at": "2026-12-25T16:09:27+00:00",
-      "title": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile",
-      "at": "2026-12-25T15:10:00+00:00",
-      "title": "Finland says it likely shot down an armed Russian cruise missile",
-      "summary": ""
-    },
-    {
       "source": "France 24 Europe",
       "desk": "Europe",
       "url": "https://www.france24.com/en/europe/20261225-finland-summons-russian-ambassador-after-serious-and-exceptional-violation-of-country-s-airspace",
       "at": "2026-12-25T14:42:36+00:00",
       "title": "Finland summons Russian ambassador after 'serious and exceptional' violation of country's airspace",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing",
-      "at": "2026-12-25T14:29:32+00:00",
-      "title": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
       "summary": ""
     },
     {
