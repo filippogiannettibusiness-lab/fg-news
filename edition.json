@@ -51,6 +51,54 @@
     {
       "source": "DW",
       "desk": "Global",
+      "url": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556",
+      "at": "2026-12-27T10:53:00+00:00",
+      "title": "Israel hits east Lebanon after strike kills Hezbollah leader",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/27/cuba-approves-homegrown-alzheimers-drug",
+      "at": "2026-12-27T10:14:17+00:00",
+      "title": "Cuba approves homegrown Alzheimer’s drug",
+      "summary": ""
+    },
+    {
+      "source": "France 24",
+      "desk": "Global",
+      "url": "https://www.france24.com/en/africa/20261227-at-least-nine-people-killed-in-stadium-crush-before-french-rapper-s-cameroon-concert",
+      "at": "2026-12-27T10:08:35+00:00",
+      "title": "At least nine killed in stadium crush before French rapper's Cameroon concert",
+      "summary": ""
+    },
+    {
+      "source": "DW",
+      "desk": "Global",
+      "url": "https://www.dw.com/en/serbia-votes-for-president-in-shadow-of-factory-blasts/a-80299723",
+      "at": "2026-12-27T09:46:00+00:00",
+      "title": "Serbia votes for president in shadow of factory blasts",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/27/yemen-govt-forces-launch-air-raids-on-houthi-targets-in-several-provinces",
+      "at": "2026-12-27T09:41:08+00:00",
+      "title": "Yemen gov’t forces launch air raids on Houthi targets in several provinces",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know",
+      "at": "2026-12-27T09:15:20+00:00",
+      "title": "Israel kills Hezbollah commander, Lebanon protests suspended: What we know",
+      "summary": ""
+    },
+    {
+      "source": "DW",
+      "desk": "Global",
       "url": "https://www.dw.com/en/israel-pro-netanyahu-protesters-clash-with-police-in-tel-aviv/a-80299682",
       "at": "2026-12-27T08:44:00+00:00",
       "title": "Israel: Pro-Netanyahu protesters clash with police in Tel Aviv",
@@ -646,54 +694,6 @@
       "url": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing",
       "at": "2026-12-25T14:29:32+00:00",
       "title": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
-      "summary": ""
-    },
-    {
-      "source": "DW",
-      "desk": "Global",
-      "url": "https://www.dw.com/en/bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina/a-80295739",
-      "at": "2026-12-25T13:34:00+00:00",
-      "title": "Bangladesh braces for possible return of ex-PM Sheikh Hasina",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations",
-      "at": "2026-12-25T13:23:27+00:00",
-      "title": "Russia says ceasefire holding as both sides report thousands of violations",
-      "summary": ""
-    },
-    {
-      "source": "DW",
-      "desk": "Global",
-      "url": "https://www.dw.com/en/iran-victims-without-justice-one-year-after-protests/a-80295560",
-      "at": "2026-12-25T13:20:00+00:00",
-      "title": "Iran: Victims without justice one year after protests",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest",
-      "at": "2026-12-25T12:38:55+00:00",
-      "title": "Christmas travel disrupted as storms, floods hit US: What’s the latest?",
-      "summary": ""
-    },
-    {
-      "source": "UN News",
-      "desk": "Global",
-      "url": "https://news.un.org/en/story/2026/12/1169056",
-      "at": "2026-12-25T12:00:00+00:00",
-      "title": "Yemen: Women forced into roadside births amid funding cuts",
-      "summary": ""
-    },
-    {
-      "source": "UN News",
-      "desk": "Global",
-      "url": "https://news.un.org/en/story/2026/12/1169074",
-      "at": "2026-12-25T12:00:00+00:00",
-      "title": "Christmas in Gaza: Wishes of peace and justice for all",
       "summary": ""
     },
     {
