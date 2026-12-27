@@ -51,6 +51,22 @@
     {
       "source": "Al Jazeera",
       "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo",
+      "at": "2026-12-27T18:01:45+00:00",
+      "title": "Ebola cases soar to 14,000 in DR Congo",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/27/helicopter-crash-in-nepal-kills-all-four-on-board",
+      "at": "2026-12-27T17:59:10+00:00",
+      "title": "Helicopter crash in Nepal kills all four on board",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
       "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine",
       "at": "2026-12-27T16:30:35+00:00",
       "title": "Russian attacks kill at least 12 across Ukraine",
@@ -129,6 +145,14 @@
       "summary": ""
     },
     {
+      "source": "UN News",
+      "desk": "Global",
+      "url": "https://news.un.org/en/story/2026/12/1169076",
+      "at": "2026-12-27T12:00:00+00:00",
+      "title": "Escalating violence forces thousands to flee in Sudan",
+      "summary": ""
+    },
+    {
       "source": "Al Jazeera",
       "desk": "Global",
       "url": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander",
@@ -182,6 +206,14 @@
       "url": "https://www.dw.com/en/serbia-votes-for-president-in-shadow-of-factory-blasts/a-80299723",
       "at": "2026-12-27T09:46:00+00:00",
       "title": "Serbia votes for president in shadow of factory blasts",
+      "summary": ""
+    },
+    {
+      "source": "DW",
+      "desk": "Global",
+      "url": "https://www.dw.com/en/serbia-voting-wraps-up-as-country-awaits-new-president/a-80299723",
+      "at": "2026-12-27T09:46:00+00:00",
+      "title": "Serbia: Voting wraps up as country awaits new president",
       "summary": ""
     },
     {
@@ -654,38 +686,6 @@
       "url": "https://www.aljazeera.com/news/2026/12/26/new-zealand-wildfire-destroys-16-homes-forces-hundreds-to-evacuate",
       "at": "2026-12-26T04:19:01+00:00",
       "title": "New Zealand wildfire destroys 16 homes, forces hundreds to evacuate",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/26/mahamacares-after-us-aid-cuts-ghana-looks-within",
-      "at": "2026-12-26T03:54:11+00:00",
-      "title": "MahamaCares: After US aid cuts, Ghana looks within",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides",
-      "at": "2026-12-26T03:31:11+00:00",
-      "title": "17 dead in Ecuador after El Nino-linked floods and landslides",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow",
-      "at": "2026-12-26T02:38:16+00:00",
-      "title": "US warship spotted off Cuban coast as fears of strike grow",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor",
-      "at": "2026-12-26T01:27:27+00:00",
-      "title": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
       "summary": ""
     },
     {
