@@ -49,6 +49,30 @@
   },
   "stories": [
     {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally",
+      "at": "2026-12-28T23:01:08+00:00",
+      "title": "Gunmen kill at least 21 in Nigeria’s northwest ahead of election rally",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/28/why-did-trump-strike-cuba-now",
+      "at": "2026-12-28T22:34:25+00:00",
+      "title": "Why did Trump strike Cuba now?",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/28/five-key-takeaways-from-donald-trumps-speech-about-the-us-strikes-in-cuba",
+      "at": "2026-12-28T21:57:04+00:00",
+      "title": "Five key takeaways from Donald Trump’s speech about the US strikes in Cuba",
+      "summary": ""
+    },
+    {
       "source": "France 24",
       "desk": "Global",
       "url": "https://www.france24.com/en/americas/20261228-strikes-on-cuba-met-with-scattered-support-but-widespread-doubt-in-the-united-states",
@@ -78,6 +102,14 @@
       "url": "https://www.aljazeera.com/news/2026/12/28/experts-say-us-strike-on-cuba-violates-domestic-and-international-law",
       "at": "2026-12-28T20:02:11+00:00",
       "title": "Experts say US strike on Cuba violates domestic and international law",
+      "summary": ""
+    },
+    {
+      "source": "France 24 Europe",
+      "desk": "Europe",
+      "url": "https://www.france24.com/en/europe/20261228-thousands-rally-in-europe-against-us-strikes-on-cuba",
+      "at": "2026-12-28T19:19:40+00:00",
+      "title": "Thousands rally in Europe against US strikes on Cuba",
       "summary": ""
     },
     {
@@ -673,43 +705,11 @@
       "summary": ""
     },
     {
-      "source": "UN News",
-      "desk": "Global",
-      "url": "https://news.un.org/en/story/2026/12/1169077",
-      "at": "2026-12-27T12:00:00+00:00",
-      "title": "Ecuador: El Niño-linked rains leave over 100 dead, trigger oil spill",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander",
-      "at": "2026-12-27T11:24:35+00:00",
-      "title": "Israel pounds Lebanon’s Bekaa after killing top Hezbollah commander",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/27/you-think-things-cant-get-worse-irans-civilians-endure-tumultuous-year",
-      "at": "2026-12-27T11:11:06+00:00",
-      "title": "‘You think things can’t get worse’: Iran’s civilians endure tumultuous year",
-      "summary": ""
-    },
-    {
       "source": "France 24 Europe",
       "desk": "Europe",
       "url": "https://www.france24.com/en/europe/20261227-polls-open-in-serbian-presidential-vote-after-deadly-factory-blasts-overshadow-campaign",
       "at": "2026-12-27T07:54:49+00:00",
       "title": "Polls open in Serbian presidential vote in wake of deadly factory blast",
-      "summary": ""
-    },
-    {
-      "source": "France 24 Europe",
-      "desk": "Europe",
-      "url": "https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends",
-      "at": "2026-12-26T21:11:33+00:00",
-      "title": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
       "summary": ""
     },
     {
