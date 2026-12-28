@@ -49,6 +49,30 @@
   },
   "stories": [
     {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case",
+      "at": "2026-12-28T18:41:07+00:00",
+      "title": "Thailand’s Supreme Court suspends 25 senators in alleged vote-rigging case",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland",
+      "at": "2026-12-28T18:15:48+00:00",
+      "title": "Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland",
+      "summary": ""
+    },
+    {
+      "source": "France 24",
+      "desk": "Global",
+      "url": "https://www.france24.com/en/americas/20261228-trump-gives-shifting-justifications-for-cuba-strikes",
+      "at": "2026-12-28T17:15:40+00:00",
+      "title": "Trump gives shifting justifications for Cuba strikes",
+      "summary": ""
+    },
+    {
       "source": "France 24 Europe",
       "desk": "Europe",
       "url": "https://www.france24.com/en/europe/20261228-russian-strikes-ukraine-kill-at-least-4-cut-power-kyiv-ahead-planned-holiday-ceasefire",
@@ -670,30 +694,6 @@
       "url": "https://www.aljazeera.com/news/2026/12/27/cuba-approves-homegrown-alzheimers-drug",
       "at": "2026-12-27T10:14:17+00:00",
       "title": "Cuba approves homegrown Alzheimer’s drug",
-      "summary": ""
-    },
-    {
-      "source": "France 24",
-      "desk": "Global",
-      "url": "https://www.france24.com/en/africa/20261227-at-least-nine-people-killed-in-stadium-crush-before-french-rapper-s-cameroon-concert",
-      "at": "2026-12-27T10:08:35+00:00",
-      "title": "At least nine killed in stadium crush before French rapper's Cameroon concert",
-      "summary": ""
-    },
-    {
-      "source": "DW",
-      "desk": "Global",
-      "url": "https://www.dw.com/en/serbia-votes-for-president-in-shadow-of-factory-blasts/a-80299723",
-      "at": "2026-12-27T09:46:00+00:00",
-      "title": "Serbia votes for president in shadow of factory blasts",
-      "summary": ""
-    },
-    {
-      "source": "DW",
-      "desk": "Global",
-      "url": "https://www.dw.com/en/serbia-voting-wraps-up-as-country-awaits-new-president/a-80299723",
-      "at": "2026-12-27T09:46:00+00:00",
-      "title": "Serbia: Voting wraps up as country awaits new president",
       "summary": ""
     },
     {
