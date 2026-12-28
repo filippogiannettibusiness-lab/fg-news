@@ -51,6 +51,30 @@
     {
       "source": "Al Jazeera",
       "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china",
+      "at": "2026-12-28T09:06:26+00:00",
+      "title": "Taiwan rejects ‘erroneous remarks’ after Trump calls it part of China",
+      "summary": ""
+    },
+    {
+      "source": "France 24",
+      "desk": "Global",
+      "url": "https://www.france24.com/en/asia-pacific/20261228-eisenkot-orders-task-force-to-tackle-violence-after-100-arrested-during-anti-govt-riots",
+      "at": "2026-12-28T09:04:25+00:00",
+      "title": "Eisenkot orders task force to tackle violence after 100 arrested during anti-govt riots",
+      "summary": ""
+    },
+    {
+      "source": "France 24",
+      "desk": "Global",
+      "url": "https://www.france24.com/en/americas/20261228-chance-to-free-cuba-trump-announces-us-precision-strike-on-the-port-of-havana",
+      "at": "2026-12-28T08:35:39+00:00",
+      "title": "'Chance to free Cuba': Trump announces US 'precision' strike on the Port of Havana",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
       "url": "https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president",
       "at": "2026-12-28T07:51:47+00:00",
       "title": "Political earthquake: Serbia elects student-backed professor as president",
@@ -537,6 +561,14 @@
       "summary": ""
     },
     {
+      "source": "DW",
+      "desk": "Global",
+      "url": "https://www.dw.com/en/hezbollah-blocks-roads-to-beirut-airport-flights-canceled/a-80299510",
+      "at": "2026-12-26T23:28:00+00:00",
+      "title": "Hezbollah blocks roads to Beirut airport, flights canceled",
+      "summary": ""
+    },
+    {
       "source": "Al Jazeera",
       "desk": "Global",
       "url": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv",
@@ -662,38 +694,6 @@
       "url": "https://www.dw.com/en/russians-snap-up-new-homes-built-on-ukraine-graveyard/a-78360176",
       "at": "2026-12-26T16:03:00+00:00",
       "title": "Russians snap up new homes built on Ukraine 'graveyard'",
-      "summary": ""
-    },
-    {
-      "source": "DW",
-      "desk": "Global",
-      "url": "https://www.dw.com/en/fact-check-did-you-fall-for-these-viral-fakes-in-2026/a-80270048",
-      "at": "2026-12-26T15:50:00+00:00",
-      "title": "Fact check: Did you fall for these viral fakes in 2026?",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days",
-      "at": "2026-12-26T15:43:43+00:00",
-      "title": "At least 20 dead as Nigeria suffers second Christmas crush in two days",
-      "summary": ""
-    },
-    {
-      "source": "DW",
-      "desk": "Global",
-      "url": "https://www.dw.com/en/north-korea-s-kim-opens-ski-resort-in-tourism-drive/a-80297900",
-      "at": "2026-12-26T13:47:00+00:00",
-      "title": "North Korea's Kim opens ski resort in tourism drive",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl",
-      "at": "2026-12-26T13:13:59+00:00",
-      "title": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
       "summary": ""
     },
     {
