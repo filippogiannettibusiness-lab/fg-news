@@ -49,6 +49,54 @@
   },
   "stories": [
     {
+      "source": "DW",
+      "desk": "Global",
+      "url": "https://www.dw.com/en/why-south-korea-s-students-have-lost-faith-in-another-leader/a-80306447",
+      "at": "2026-12-28T13:34:00+00:00",
+      "title": "Why South Korea's students have lost faith in another leader",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks",
+      "at": "2026-12-28T13:03:58+00:00",
+      "title": "Cuba warns it will respond forcefully to any further US attacks",
+      "summary": ""
+    },
+    {
+      "source": "UN News",
+      "desk": "Global",
+      "url": "https://news.un.org/en/story/2026/12/1169075",
+      "at": "2026-12-28T12:00:00+00:00",
+      "title": "12 reasons to be optimistic about global health in 2026",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/28/israeli-attacks-on-gaza-kill-one-person-as-hospital-generators-fail",
+      "at": "2026-12-28T11:53:44+00:00",
+      "title": "Israeli attacks on Gaza kill one person as hospital generators fail",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba",
+      "at": "2026-12-28T11:43:04+00:00",
+      "title": "World reacts to US military attack on Cuba",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/28/who-is-radomir-saicic-serbias-new-president",
+      "at": "2026-12-28T11:40:55+00:00",
+      "title": "Who is Radomir Saicic, Serbia’s new president?",
+      "summary": ""
+    },
+    {
       "source": "Al Jazeera",
       "desk": "Global",
       "url": "https://www.aljazeera.com/news/2026/12/28/from-the-bay-of-pigs-to-havana-air-strikes-a-timeline-of-us-cuba-tensions",
@@ -78,6 +126,14 @@
       "url": "https://www.aljazeera.com/news/2026/12/28/us-strikes-cuba-the-caribbean-island-explained-in-maps-and-charts",
       "at": "2026-12-28T09:50:18+00:00",
       "title": "US strikes Cuba: The Caribbean island explained in maps and charts",
+      "summary": ""
+    },
+    {
+      "source": "DW",
+      "desk": "Global",
+      "url": "https://www.dw.com/en/mukbang-the-psychology-of-watching-strangers-eat/a-80256141",
+      "at": "2026-12-28T09:24:00+00:00",
+      "title": "Mukbang: The psychology of watching strangers eat",
       "summary": ""
     },
     {
@@ -633,67 +689,11 @@
       "summary": ""
     },
     {
-      "source": "France 24",
-      "desk": "Global",
-      "url": "https://www.france24.com/en/middle-east/20261226-thousands-rally-against-israel-s-new-govt-sparking-clashes-with-police",
-      "at": "2026-12-26T21:11:41+00:00",
-      "title": "Thousands rally against Israel's new government, sparking clashes with police",
-      "summary": ""
-    },
-    {
       "source": "France 24 Europe",
       "desk": "Europe",
       "url": "https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends",
       "at": "2026-12-26T21:11:33+00:00",
       "title": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/26/mexico-announces-seizure-of-1-2-tonnes-of-cocaine-off-pacific-coast",
-      "at": "2026-12-26T20:47:28+00:00",
-      "title": "Mexico announces seizure of 1.2 tonnes of cocaine off Pacific coast",
-      "summary": ""
-    },
-    {
-      "source": "France 24",
-      "desk": "Global",
-      "url": "https://www.france24.com/en/middle-east/20261226-hezbollah-supporters-keep-up-beirut-airport-roads-blockade-in-fresh-protests",
-      "at": "2026-12-26T19:35:39+00:00",
-      "title": "Hezbollah supporters keep up Beirut airport roads blockade in fresh protests",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding",
-      "at": "2026-12-26T19:31:34+00:00",
-      "title": "Paraguay announces evacuation of town before anticipated El Nino flooding",
-      "summary": ""
-    },
-    {
-      "source": "DW",
-      "desk": "Global",
-      "url": "https://www.dw.com/en/mada-masr-case-puts-press-freedom-on-trial-in-egypt/a-80285705",
-      "at": "2026-12-26T18:59:00+00:00",
-      "title": "Mada Masr case puts press freedom on trial in Egypt",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant",
-      "at": "2026-12-26T18:44:12+00:00",
-      "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
-      "summary": ""
-    },
-    {
-      "source": "France 24",
-      "desk": "Global",
-      "url": "https://www.france24.com/en/middle-east/20261226-israeli-forces-kill-11-including-child-in-gaza-civil-defence",
-      "at": "2026-12-26T18:17:40+00:00",
-      "title": "Israeli strikes on Gaza kill at least 11, including child",
       "summary": ""
     },
     {
