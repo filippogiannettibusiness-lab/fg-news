@@ -49,6 +49,22 @@
   },
   "stories": [
     {
+      "source": "France 24",
+      "desk": "Global",
+      "url": "https://www.france24.com/en/americas/20261228-haiti-2027-elections-former-presidents-barred",
+      "at": "2026-12-28T03:49:30+00:00",
+      "title": "Haiti bars two former presidents and slain leader’s widow from 2027 elections",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/28/japan-executes-two-death-row-inmates-local-media-report",
+      "at": "2026-12-28T03:41:31+00:00",
+      "title": "Japan executes two death-row inmates, local media report",
+      "summary": ""
+    },
+    {
       "source": "Al Jazeera",
       "desk": "Global",
       "url": "https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs",
@@ -678,22 +694,6 @@
       "url": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo",
       "at": "2026-12-26T11:35:49+00:00",
       "title": "Ebola death toll surpasses 7,000 in DR Congo",
-      "summary": ""
-    },
-    {
-      "source": "France 24",
-      "desk": "Global",
-      "url": "https://www.france24.com/en/americas/20261226-us-warship-spotted-off-the-coast-of-cuba-amid-mounting-tensions",
-      "at": "2026-12-26T11:11:43+00:00",
-      "title": "US warship spotted off the coast of Cuba amid mounting tensions",
-      "summary": ""
-    },
-    {
-      "source": "DW",
-      "desk": "Global",
-      "url": "https://www.dw.com/en/far-right-in-power-how-europe-s-parties-compare-to-afd/a-80272507",
-      "at": "2026-12-26T10:58:00+00:00",
-      "title": "Far right in power: How Europe's parties compare to AfD",
       "summary": ""
     },
     {
