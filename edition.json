@@ -49,6 +49,78 @@
   },
   "stories": [
     {
+      "source": "France 24 Europe",
+      "desk": "Europe",
+      "url": "https://www.france24.com/en/europe/20261228-russian-strikes-ukraine-kill-at-least-4-cut-power-kyiv-ahead-planned-holiday-ceasefire",
+      "at": "2026-12-28T17:07:01+00:00",
+      "title": "Russian strikes on Ukraine kill at least 4, cut power in Kyiv ahead of planned holiday ceasefire",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/28/a-happy-memory-turned-into-an-obituary-the-wedding-photos-of-gaza",
+      "at": "2026-12-28T16:53:12+00:00",
+      "title": "A happy memory turned into an obituary: The wedding photos of Gaza",
+      "summary": ""
+    },
+    {
+      "source": "France 24",
+      "desk": "Global",
+      "url": "https://www.france24.com/en/middle-east/20261228-israel-ready-ban-christianity",
+      "at": "2026-12-28T16:42:36+00:00",
+      "title": "No, Israel isn’t getting ready to ban Christianity",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/28/us-congress-reacts-to-trumps-military-attack-on-cuba",
+      "at": "2026-12-28T16:39:37+00:00",
+      "title": "US Congress reacts to Trump’s military attack on Cuba",
+      "summary": ""
+    },
+    {
+      "source": "DW",
+      "desk": "Global",
+      "url": "https://www.dw.com/en/why-cuba-s-economy-is-collapsing/a-80303624",
+      "at": "2026-12-28T16:33:00+00:00",
+      "title": "Why Cuba's economy is collapsing",
+      "summary": ""
+    },
+    {
+      "source": "France 24 Europe",
+      "desk": "Europe",
+      "url": "https://www.france24.com/en/europe/20261228-putin-blames-technical-malfunction-russian-missile-finland-airspace-president-says",
+      "at": "2026-12-28T16:27:24+00:00",
+      "title": "Putin blames 'technical malfunction' for Russian missile in Finland's airspace, president says",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/28/did-cubas-missiles-drones-really-pose-a-threat-to-the-us",
+      "at": "2026-12-28T16:06:56+00:00",
+      "title": "Did Cuba’s missiles, drones really pose a threat to the US?",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/28/from-roosevelt-to-trump-whats-behind-the-us-anti-cuba-policy",
+      "at": "2026-12-28T15:34:24+00:00",
+      "title": "From Roosevelt to Trump, what’s behind the US’ anti-Cuba policy?",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/28/us-launches-strike-on-cuba-what-we-know",
+      "at": "2026-12-28T15:22:57+00:00",
+      "title": "US launches strike on Cuba: What we know",
+      "summary": ""
+    },
+    {
       "source": "Al Jazeera",
       "desk": "Global",
       "url": "https://www.aljazeera.com/news/2026/12/28/yemeni-government-forces-advance-in-taiz-lahij-whats-the-latest",
@@ -625,38 +697,6 @@
       "summary": ""
     },
     {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/27/yemen-govt-forces-launch-air-raids-on-houthi-targets-in-several-provinces",
-      "at": "2026-12-27T09:41:08+00:00",
-      "title": "Yemen gov’t forces launch air raids on Houthi targets in several provinces",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know",
-      "at": "2026-12-27T09:15:20+00:00",
-      "title": "Israel kills Hezbollah commander, Lebanon protests suspended: What we know",
-      "summary": ""
-    },
-    {
-      "source": "DW",
-      "desk": "Global",
-      "url": "https://www.dw.com/en/israel-pro-netanyahu-protesters-clash-with-police-in-tel-aviv/a-80299682",
-      "at": "2026-12-27T08:44:00+00:00",
-      "title": "Israel: Pro-Netanyahu protesters clash with police in Tel Aviv",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border",
-      "at": "2026-12-27T08:23:42+00:00",
-      "title": "Thousands flee Sudan’s Gallabat as army, RSF battle near Ethiopia border",
-      "summary": ""
-    },
-    {
       "source": "France 24 Europe",
       "desk": "Europe",
       "url": "https://www.france24.com/en/europe/20261227-polls-open-in-serbian-presidential-vote-after-deadly-factory-blasts-overshadow-campaign",
@@ -665,51 +705,11 @@
       "summary": ""
     },
     {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence",
-      "at": "2026-12-27T07:17:03+00:00",
-      "title": "Why Sheikh Hasina wants to return to Bangladesh despite a death sentence",
-      "summary": ""
-    },
-    {
-      "source": "France 24",
-      "desk": "Global",
-      "url": "https://www.france24.com/en/asia-pacific/20261227-ousted-pm-hasina-faces-arrest-if-she-returns-bangladesh-prosecutor-says",
-      "at": "2026-12-27T06:49:40+00:00",
-      "title": "Ousted PM Hasina faces arrest if she returns, Bangladesh prosecutor says",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts",
-      "at": "2026-12-27T03:55:34+00:00",
-      "title": "Serbia heads to presidential polls in shadow of deadly factory blasts",
-      "summary": ""
-    },
-    {
       "source": "France 24 Europe",
       "desk": "Europe",
       "url": "https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends",
       "at": "2026-12-26T21:11:33+00:00",
       "title": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
-      "summary": ""
-    },
-    {
-      "source": "France 24 Europe",
-      "desk": "Europe",
-      "url": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends",
-      "at": "2026-12-26T06:05:34+00:00",
-      "title": "Polish army says airspace breached by Russian drone",
-      "summary": ""
-    },
-    {
-      "source": "France 24 Europe",
-      "desk": "Europe",
-      "url": "https://www.france24.com/en/europe/20261225-king-charles-iii-technology-must-not-eclipse-humanity-annual-christmas-message",
-      "at": "2026-12-25T17:18:34+00:00",
-      "title": "King Charles III says technology must not 'eclipse' humanity in annual Christmas message",
       "summary": ""
     },
     {
