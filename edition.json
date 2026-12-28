@@ -49,6 +49,70 @@
   },
   "stories": [
     {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/28/key-malaysian-political-coalition-heeds-king-agrees-to-stay-in-government",
+      "at": "2026-12-28T00:52:59+00:00",
+      "title": "Key Malaysian political coalition heeds king, agrees to stay in government",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/28/after-france-who-will-shape-the-sahel",
+      "at": "2026-12-28T00:33:07+00:00",
+      "title": "After France, who will shape the Sahel?",
+      "summary": ""
+    },
+    {
+      "source": "France 24",
+      "desk": "Global",
+      "url": "https://www.france24.com/en/americas/20261228-us-lawmakers-warn-against-cuba-military-action",
+      "at": "2026-12-28T00:31:23+00:00",
+      "title": "US lawmakers warn against military action in Cuba as fears of attack grow",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba",
+      "at": "2026-12-28T00:17:14+00:00",
+      "title": "How Trump’s fuel embargo is devastating healthcare in Cuba",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china",
+      "at": "2026-12-28T00:09:28+00:00",
+      "title": "Trump refuses to sign US Congress’s effort to restrict chip sales to China",
+      "summary": ""
+    },
+    {
+      "source": "France 24",
+      "desk": "Global",
+      "url": "https://www.france24.com/en/asia-pacific/20261227-bangladesh-sheikh-hasina-return-exile-death-sentence",
+      "at": "2026-12-27T23:43:00+00:00",
+      "title": "Ousted Bangladesh PM Sheikh Hasina plans return from exile despite death sentence",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return",
+      "at": "2026-12-27T23:30:10+00:00",
+      "title": "Deadly riots rock Bangladesh ahead of Sheikh Hasina’s anticipated return",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/27/boat-accident-in-ecuador-kills-at-least-six-during-el-nino-fuelled-storms",
+      "at": "2026-12-27T23:11:19+00:00",
+      "title": "Boat accident in Ecuador kills at least six during El Nino-fuelled storms",
+      "summary": ""
+    },
+    {
       "source": "France 24 Europe",
       "desk": "Europe",
       "url": "https://www.france24.com/en/europe/20261227-russian-strikes-kill-at-least-12-in-ukraine-as-neighbouring-countries-report-airspace-incursions",
@@ -214,6 +278,14 @@
       "url": "https://news.un.org/en/story/2026/12/1169076",
       "at": "2026-12-27T12:00:00+00:00",
       "title": "Escalating violence forces thousands to flee in Sudan",
+      "summary": ""
+    },
+    {
+      "source": "UN News",
+      "desk": "Global",
+      "url": "https://news.un.org/en/story/2026/12/1169077",
+      "at": "2026-12-27T12:00:00+00:00",
+      "title": "Ecuador: El Niño-linked rains leave over 100 dead, trigger oil spill",
       "summary": ""
     },
     {
@@ -622,78 +694,6 @@
       "url": "https://www.dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7-000/a-80297642",
       "at": "2026-12-26T10:48:00+00:00",
       "title": "DR Congo: Ebola outbreak death toll tops 7,000",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return",
-      "at": "2026-12-26T10:25:09+00:00",
-      "title": "Thousands protest in Bangladesh as ousted PM Hasina plans Monday return",
-      "summary": ""
-    },
-    {
-      "source": "France 24",
-      "desk": "Global",
-      "url": "https://www.france24.com/en/africa/20261226-ebola-death-toll-tops-7-000-in-record-outbreak-government-data-shows",
-      "at": "2026-12-26T10:12:49+00:00",
-      "title": "Ebola death toll tops 7,000 in record outbreak, government data shows",
-      "summary": ""
-    },
-    {
-      "source": "DW",
-      "desk": "Global",
-      "url": "https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295",
-      "at": "2026-12-26T10:10:00+00:00",
-      "title": "Sudan: Rival armies clash near Ethiopian border, both claim victory",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border",
-      "at": "2026-12-26T09:48:32+00:00",
-      "title": "What’s happening along the Sudan-Ethiopia border?",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far",
-      "at": "2026-12-26T09:35:41+00:00",
-      "title": "US warship seen near Cuba after Trump’s latest threat: What we know so far",
-      "summary": ""
-    },
-    {
-      "source": "France 24",
-      "desk": "Global",
-      "url": "https://www.france24.com/en/asia-pacific/20261226-thousands-protest-in-bangladesh-as-ousted-pm-hasina-set-to-return-from-exile",
-      "at": "2026-12-26T09:27:39+00:00",
-      "title": "Thousands protest in Bangladesh as ousted PM Hasina set to return from exile",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack",
-      "at": "2026-12-26T09:08:28+00:00",
-      "title": "Chad says 56 soldiers killed in Boko Haram attack",
-      "summary": ""
-    },
-    {
-      "source": "France 24",
-      "desk": "Global",
-      "url": "https://www.france24.com/en/americas/20261226-el-nino-linked-landslides-kill-at-least-17-in-ecuador",
-      "at": "2026-12-26T08:25:23+00:00",
-      "title": "El Nino-linked landslides kill at least 17 in Ecuador",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of",
-      "at": "2026-12-26T07:55:15+00:00",
-      "title": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
       "summary": ""
     },
     {
