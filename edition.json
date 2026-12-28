@@ -51,6 +51,22 @@
     {
       "source": "Al Jazeera",
       "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs",
+      "at": "2026-12-28T01:52:16+00:00",
+      "title": "Three blasts destroy buildings in Lebanon’s Beirut suburbs",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/28/third-christmas-stampede-in-nigeria-kills-12",
+      "at": "2026-12-28T01:29:16+00:00",
+      "title": "Third Christmas stampede in Nigeria kills 12",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
       "url": "https://www.aljazeera.com/news/2026/12/28/key-malaysian-political-coalition-heeds-king-agrees-to-stay-in-government",
       "at": "2026-12-28T00:52:59+00:00",
       "title": "Key Malaysian political coalition heeds king, agrees to stay in government",
@@ -678,22 +694,6 @@
       "url": "https://www.dw.com/en/far-right-in-power-how-europe-s-parties-compare-to-afd/a-80272507",
       "at": "2026-12-26T10:58:00+00:00",
       "title": "Far right in power: How Europe's parties compare to AfD",
-      "summary": ""
-    },
-    {
-      "source": "DW",
-      "desk": "Global",
-      "url": "https://www.dw.com/en/congo-ebola-outbreak-death-toll-tops-7-000/a-80297642",
-      "at": "2026-12-26T10:48:00+00:00",
-      "title": "Congo: Ebola outbreak death toll tops 7,000",
-      "summary": ""
-    },
-    {
-      "source": "DW",
-      "desk": "Global",
-      "url": "https://www.dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7-000/a-80297642",
-      "at": "2026-12-26T10:48:00+00:00",
-      "title": "DR Congo: Ebola outbreak death toll tops 7,000",
       "summary": ""
     },
     {
