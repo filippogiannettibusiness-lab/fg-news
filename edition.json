@@ -1,53 +1,101 @@
 {
   "version": 1,
   "fx": {
-    "day": "2026-12-24",
-    "previous": "2026-12-23",
-    "checked": "2026-12-24T15:24:32.035885+00:00",
+    "day": "2026-12-28",
+    "previous": "2026-12-24",
+    "checked": "2026-12-28T15:21:43.526085+00:00",
     "quotes": [
       {
         "code": "USD",
-        "rate": "1.0695",
-        "pct": "+0.16"
+        "rate": "1.0677",
+        "pct": "-0.17"
       },
       {
         "code": "GBP",
-        "rate": "0.83718",
-        "pct": "+0.06"
+        "rate": "0.83538",
+        "pct": "-0.22"
       },
       {
         "code": "JPY",
-        "rate": "173.21",
-        "pct": "+0.28"
+        "rate": "173.58",
+        "pct": "+0.21"
       },
       {
         "code": "CHF",
-        "rate": "0.9249",
-        "pct": "+0.00"
+        "rate": "0.9237",
+        "pct": "-0.13"
       },
       {
         "code": "CAD",
-        "rate": "1.5362",
-        "pct": "+0.04"
+        "rate": "1.5321",
+        "pct": "-0.27"
       },
       {
         "code": "AUD",
-        "rate": "1.6412",
-        "pct": "-0.15"
+        "rate": "1.6424",
+        "pct": "+0.07"
       },
       {
         "code": "CNY",
-        "rate": "7.1433",
-        "pct": "-0.20"
+        "rate": "7.1355",
+        "pct": "-0.11"
       },
       {
         "code": "SEK",
-        "rate": "11.238",
-        "pct": "+0.13"
+        "rate": "11.2335",
+        "pct": "-0.04"
       }
     ]
   },
   "stories": [
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/28/yemeni-government-forces-advance-in-taiz-lahij-whats-the-latest",
+      "at": "2026-12-28T14:40:10+00:00",
+      "title": "Yemeni government forces advance in Taiz, Lahij: What’s the latest?",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/28/can-sudans-war-finally-end-in-2027",
+      "at": "2026-12-28T14:37:38+00:00",
+      "title": "Can Sudan’s war finally end in 2027?",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/28/how-months-of-oil-blockades-rhetoric-preceded-the-us-strikes-on-cuba",
+      "at": "2026-12-28T14:33:25+00:00",
+      "title": "How months of oil blockades, rhetoric preceded the US strikes on Cuba",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/28/no-joy-russia-steps-up-attacks-on-ukrainians-economy",
+      "at": "2026-12-28T14:25:55+00:00",
+      "title": "‘No joy’: Russia steps up attacks on Ukrainians, economy",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/28/sheikh-hasina-denied-entry-into-bangladesh-in-first-attempt-since-2024-exile",
+      "at": "2026-12-28T14:06:41+00:00",
+      "title": "Sheikh Hasina denied Bangladesh entry in first attempt since 2024 exile",
+      "summary": ""
+    },
+    {
+      "source": "France 24",
+      "desk": "Global",
+      "url": "https://www.france24.com/en/americas/20261228-seen-and-heard-in-havana-after-us-strikes-on-cuba",
+      "at": "2026-12-28T13:47:40+00:00",
+      "title": "Seen and heard in Havana after US strikes on Cuba",
+      "summary": ""
+    },
     {
       "source": "DW",
       "desk": "Global",
@@ -70,6 +118,22 @@
       "url": "https://news.un.org/en/story/2026/12/1169075",
       "at": "2026-12-28T12:00:00+00:00",
       "title": "12 reasons to be optimistic about global health in 2026",
+      "summary": ""
+    },
+    {
+      "source": "UN News",
+      "desk": "Global",
+      "url": "https://news.un.org/en/story/2026/12/1169080",
+      "at": "2026-12-28T12:00:00+00:00",
+      "title": "Increasing attacks against LGBTIQ+ people harm us all: UN rights chief",
+      "summary": ""
+    },
+    {
+      "source": "UN News",
+      "desk": "Global",
+      "url": "https://news.un.org/en/story/2026/12/1169079",
+      "at": "2026-12-28T12:00:00+00:00",
+      "title": "UN envoy urges stronger protection for children caught in armed conflict",
       "summary": ""
     },
     {
@@ -121,6 +185,14 @@
       "summary": ""
     },
     {
+      "source": "DW",
+      "desk": "Global",
+      "url": "https://www.dw.com/en/mada-masr-case-puts-press-freedom-on-trial-in-egypt/a-80285705",
+      "at": "2026-12-28T10:07:00+00:00",
+      "title": "Mada Masr case puts press freedom on trial in Egypt",
+      "summary": ""
+    },
+    {
       "source": "Al Jazeera",
       "desk": "Global",
       "url": "https://www.aljazeera.com/news/2026/12/28/us-strikes-cuba-the-caribbean-island-explained-in-maps-and-charts",
@@ -150,6 +222,14 @@
       "url": "https://www.france24.com/en/asia-pacific/20261228-eisenkot-orders-task-force-to-tackle-violence-after-100-arrested-during-anti-govt-riots",
       "at": "2026-12-28T09:04:25+00:00",
       "title": "Eisenkot orders task force to tackle violence after 100 arrested during anti-govt riots",
+      "summary": ""
+    },
+    {
+      "source": "France 24",
+      "desk": "Global",
+      "url": "https://www.france24.com/en/middle-east/20261228-israel-s-eisenkot-orders-task-force-to-tackle-violence-after-100-arrested-during-anti-govt-riots",
+      "at": "2026-12-28T09:04:25+00:00",
+      "title": "Israel's Eisenkot orders task force to tackle violence after 100 arrested during anti-govt riots",
       "summary": ""
     },
     {
@@ -606,86 +686,6 @@
       "url": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts",
       "at": "2026-12-27T03:55:34+00:00",
       "title": "Serbia heads to presidential polls in shadow of deadly factory blasts",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut",
-      "at": "2026-12-27T03:11:59+00:00",
-      "title": "Targeted Israeli strike kills Hezbollah’s chief of staff near Beirut",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict",
-      "at": "2026-12-27T02:30:37+00:00",
-      "title": "Could Sudan’s eastern front trigger a wider regional conflict?",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet",
-      "at": "2026-12-27T01:53:44+00:00",
-      "title": "Beirut airport to suspend flights as Hezbollah stages longest sit-in yet",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment",
-      "at": "2026-12-27T00:00:02+00:00",
-      "title": "Dominican Republic seizes Cuba-bound fuel shipment",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know",
-      "at": "2026-12-26T23:53:03+00:00",
-      "title": "Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know",
-      "summary": ""
-    },
-    {
-      "source": "DW",
-      "desk": "Global",
-      "url": "https://www.dw.com/en/hezbollah-blocks-roads-to-beirut-airport-flights-canceled/a-80299510",
-      "at": "2026-12-26T23:28:00+00:00",
-      "title": "Hezbollah blocks roads to Beirut airport, flights canceled",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv",
-      "at": "2026-12-26T23:26:07+00:00",
-      "title": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/26/how-europes-security-organisation-narrowly-avoided-a-breakdown",
-      "at": "2026-12-26T23:05:52+00:00",
-      "title": "How Europe’s security organisation narrowly avoided a breakdown",
-      "summary": ""
-    },
-    {
-      "source": "France 24",
-      "desk": "Global",
-      "url": "https://www.france24.com/en/americas/20261226-wave-of-us-military-aircraft-positioning-near-cuba-afp-analysis",
-      "at": "2026-12-26T22:57:41+00:00",
-      "title": "Wave of US military aircrafts deploy near Cuba as fears of strike grow",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations",
-      "at": "2026-12-26T21:25:48+00:00",
-      "title": "Poland and Finland report new Russian military airspace violations",
       "summary": ""
     },
     {
