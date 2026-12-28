@@ -49,6 +49,38 @@
   },
   "stories": [
     {
+      "source": "France 24",
+      "desk": "Global",
+      "url": "https://www.france24.com/en/americas/20261228-strikes-on-cuba-met-with-scattered-support-but-widespread-doubt-in-the-united-states",
+      "at": "2026-12-28T20:29:21+00:00",
+      "title": "‘What is the plan?’: Even Trump allies are weary over new foreign intervention in Cuba",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/28/six-injured-in-targeted-attack-at-a-sikh-temple-in-california",
+      "at": "2026-12-28T20:28:00+00:00",
+      "title": "Six injured in ‘targeted’ attack at a Sikh temple in California",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/28/yemeni-army-commander-leading-troops-against-houthis-killed-in-taiz",
+      "at": "2026-12-28T20:23:58+00:00",
+      "title": "Yemeni army commander leading troops against Houthis killed in Taiz",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/28/experts-say-us-strike-on-cuba-violates-domestic-and-international-law",
+      "at": "2026-12-28T20:02:11+00:00",
+      "title": "Experts say US strike on Cuba violates domestic and international law",
+      "summary": ""
+    },
+    {
       "source": "Al Jazeera",
       "desk": "Global",
       "url": "https://www.aljazeera.com/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case",
@@ -662,38 +694,6 @@
       "url": "https://www.aljazeera.com/news/2026/12/27/you-think-things-cant-get-worse-irans-civilians-endure-tumultuous-year",
       "at": "2026-12-27T11:11:06+00:00",
       "title": "‘You think things can’t get worse’: Iran’s civilians endure tumultuous year",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/27/gaza-doctor-abu-safia-completes-two-years-in-israeli-detention-all-to-know",
-      "at": "2026-12-27T11:09:07+00:00",
-      "title": "Gaza doctor Abu Safia completes two years in Israeli detention: All to know",
-      "summary": ""
-    },
-    {
-      "source": "France 24",
-      "desk": "Global",
-      "url": "https://www.france24.com/en/middle-east/20261227-hezbollah-says-commander-s-killing-by-israel-will-have-dangerous-consequences",
-      "at": "2026-12-27T10:57:39+00:00",
-      "title": "Hezbollah says commander’s killing by Israel will have ‘dangerous consequences’ on region",
-      "summary": ""
-    },
-    {
-      "source": "DW",
-      "desk": "Global",
-      "url": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556",
-      "at": "2026-12-27T10:53:00+00:00",
-      "title": "Israel hits east Lebanon after strike kills Hezbollah leader",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/27/cuba-approves-homegrown-alzheimers-drug",
-      "at": "2026-12-27T10:14:17+00:00",
-      "title": "Cuba approves homegrown Alzheimer’s drug",
       "summary": ""
     },
     {
