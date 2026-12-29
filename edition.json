@@ -49,6 +49,62 @@
   },
   "stories": [
     {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/29/why-has-trump-accused-cuba-of-funding-black-lives-matter",
+      "at": "2026-12-29T17:04:51+00:00",
+      "title": "Why has Trump accused Cuba of funding Black Lives Matter?",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/29/why-is-trump-doubling-down-on-the-monroe-doctrine-now",
+      "at": "2026-12-29T16:47:17+00:00",
+      "title": "Why is Trump doubling down on the Monroe Doctrine now?",
+      "summary": ""
+    },
+    {
+      "source": "France 24 Europe",
+      "desk": "Europe",
+      "url": "https://www.france24.com/en/europe/20261229-poland-tusk-warns-russian-attempts-divide-nato-airspace-violations",
+      "at": "2026-12-29T15:54:55+00:00",
+      "title": "Poland's Tusk warns of Russian attempts to divide NATO with airspace violations",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile",
+      "at": "2026-12-29T15:53:32+00:00",
+      "title": "Finland boosts air defences after shooting down Russian missile",
+      "summary": ""
+    },
+    {
+      "source": "DW",
+      "desk": "Global",
+      "url": "https://www.dw.com/en/what-did-hasina-achieve-by-trying-to-enter-bangladesh/a-80315739",
+      "at": "2026-12-29T15:51:00+00:00",
+      "title": "What did Hasina achieve by trying to enter Bangladesh?",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/29/iran-sees-misunderstandings-with-baghdad-on-militia-control",
+      "at": "2026-12-29T15:32:13+00:00",
+      "title": "Iran sees ‘misunderstandings’ with Baghdad on militia control",
+      "summary": ""
+    },
+    {
+      "source": "DW",
+      "desk": "Global",
+      "url": "https://www.dw.com/en/who-decides-which-african-stories-gain-global-visibility/a-80313074",
+      "at": "2026-12-29T15:25:00+00:00",
+      "title": "Who decides which African stories gain global visibility?",
+      "summary": ""
+    },
+    {
       "source": "France 24 Europe",
       "desk": "Europe",
       "url": "https://www.france24.com/en/europe/20261229-russian-drone-strikes-ukraine-zaporizhzhia-kill-3-ahead-planned-holiday-ceasefire",
@@ -134,6 +190,22 @@
       "url": "https://news.un.org/en/story/2026/12/1169084",
       "at": "2026-12-29T12:00:00+00:00",
       "title": "Haiti: UN deputy chief calls for peace, security and early recovery",
+      "summary": ""
+    },
+    {
+      "source": "UN News",
+      "desk": "Global",
+      "url": "https://news.un.org/en/story/2026/12/1169086",
+      "at": "2026-12-29T12:00:00+00:00",
+      "title": "Sudan: WFP reaches fewer people as funding falls short",
+      "summary": ""
+    },
+    {
+      "source": "UN News",
+      "desk": "Global",
+      "url": "https://news.un.org/en/story/2026/12/1169085",
+      "at": "2026-12-29T12:00:00+00:00",
+      "title": "Security Council LIVE: US attack on Cuba",
       "summary": ""
     },
     {
@@ -630,78 +702,6 @@
       "url": "https://www.aljazeera.com/news/2026/12/28/israeli-attacks-on-gaza-kill-one-person-as-hospital-generators-fail",
       "at": "2026-12-28T11:53:44+00:00",
       "title": "Israeli attacks on Gaza kill one person as hospital generators fail",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba",
-      "at": "2026-12-28T11:43:04+00:00",
-      "title": "World reacts to US military attack on Cuba",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/28/who-is-radomir-saicic-serbias-new-president",
-      "at": "2026-12-28T11:40:55+00:00",
-      "title": "Who is Radomir Saicic, Serbia’s new president?",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/28/from-the-bay-of-pigs-to-havana-air-strikes-a-timeline-of-us-cuba-tensions",
-      "at": "2026-12-28T10:44:34+00:00",
-      "title": "From the Bay of Pigs to Havana air strikes: A timeline of US-Cuba tensions",
-      "summary": ""
-    },
-    {
-      "source": "France 24",
-      "desk": "Global",
-      "url": "https://www.france24.com/en/americas/20261228-fidel-castro-revolution-us-strikes-five-key-moments-cuba-history",
-      "at": "2026-12-28T10:17:17+00:00",
-      "title": "From Fidel Castro's revolution to US strikes: Five key moments in Cuba's history",
-      "summary": ""
-    },
-    {
-      "source": "DW",
-      "desk": "Global",
-      "url": "https://www.dw.com/en/are-kurdish-gains-unraveling-across-the-middle-east/a-80073867",
-      "at": "2026-12-28T10:14:00+00:00",
-      "title": "Are Kurdish gains unraveling across the Middle East?",
-      "summary": ""
-    },
-    {
-      "source": "DW",
-      "desk": "Global",
-      "url": "https://www.dw.com/en/mada-masr-case-puts-press-freedom-on-trial-in-egypt/a-80285705",
-      "at": "2026-12-28T10:07:00+00:00",
-      "title": "Mada Masr case puts press freedom on trial in Egypt",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/28/us-strikes-cuba-the-caribbean-island-explained-in-maps-and-charts",
-      "at": "2026-12-28T09:50:18+00:00",
-      "title": "US strikes Cuba: The Caribbean island explained in maps and charts",
-      "summary": ""
-    },
-    {
-      "source": "DW",
-      "desk": "Global",
-      "url": "https://www.dw.com/en/mukbang-the-psychology-of-watching-strangers-eat/a-80256141",
-      "at": "2026-12-28T09:24:00+00:00",
-      "title": "Mukbang: The psychology of watching strangers eat",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china",
-      "at": "2026-12-28T09:06:26+00:00",
-      "title": "Taiwan rejects ‘erroneous remarks’ after Trump calls it part of China",
       "summary": ""
     },
     {
