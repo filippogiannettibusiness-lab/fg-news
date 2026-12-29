@@ -49,6 +49,70 @@
   },
   "stories": [
     {
+      "source": "Federal Reserve",
+      "desk": "Markets",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+      "at": "2026-12-29T19:00:00+00:00",
+      "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/29/india-says-bangladeshs-ousted-pm-hasina-wants-to-return-voluntarily",
+      "at": "2026-12-29T18:51:11+00:00",
+      "title": "India says Bangladesh’s ousted PM Hasina wants to return voluntarily",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/29/at-least-69-die-in-sudans-rsf-run-prison-in-a-week-doctors-group-says",
+      "at": "2026-12-29T18:43:30+00:00",
+      "title": "At least 69 die in Sudan’s RSF-run prison in a week, doctors group says",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/29/brazil-canada-and-mexico-issue-joint-condemnation-of-us-attack-on-cuba",
+      "at": "2026-12-29T18:01:22+00:00",
+      "title": "Brazil, Canada and Mexico issue joint condemnation of US attack on Cuba",
+      "summary": ""
+    },
+    {
+      "source": "France 24",
+      "desk": "Global",
+      "url": "https://www.france24.com/en/americas/20261229-direct-threat-or-pretext-do-us-claims-cuban-drone-arsenal-hold-up",
+      "at": "2026-12-29T17:56:02+00:00",
+      "title": "Direct threat or pretext: Do US claims of a Cuban drone arsenal hold up?",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/29/uk-pm-cant-support-but-avoids-condemning-us-attack-on-cuba",
+      "at": "2026-12-29T17:43:02+00:00",
+      "title": "UK PM ‘can’t support’ but avoids condemning US attack on Cuba",
+      "summary": ""
+    },
+    {
+      "source": "DW",
+      "desk": "Global",
+      "url": "https://www.dw.com/en/can-iraq-s-crackdown-on-kataib-hezbollah-help-lebanon/a-80316366",
+      "at": "2026-12-29T17:33:00+00:00",
+      "title": "Can Iraq's crackdown on Kataib Hezbollah help Lebanon?",
+      "summary": ""
+    },
+    {
+      "source": "DW",
+      "desk": "Global",
+      "url": "https://www.dw.com/en/more-than-just-doner-65-years-of-turkish-cuisine-in-germany/a-80135254",
+      "at": "2026-12-29T17:19:00+00:00",
+      "title": "More than just doner: 65 years of Turkish cuisine in Germany",
+      "summary": ""
+    },
+    {
       "source": "Al Jazeera",
       "desk": "Global",
       "url": "https://www.aljazeera.com/news/2026/12/29/why-has-trump-accused-cuba-of-funding-black-lives-matter",
@@ -649,62 +713,6 @@
       "summary": ""
     },
     {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks",
-      "at": "2026-12-28T13:03:58+00:00",
-      "title": "Cuba warns it will respond forcefully to any further US attacks",
-      "summary": ""
-    },
-    {
-      "source": "UN News",
-      "desk": "Global",
-      "url": "https://news.un.org/en/story/2026/12/1169075",
-      "at": "2026-12-28T12:00:00+00:00",
-      "title": "12 reasons to be optimistic about global health in 2026",
-      "summary": ""
-    },
-    {
-      "source": "UN News",
-      "desk": "Global",
-      "url": "https://news.un.org/en/story/2026/12/1169080",
-      "at": "2026-12-28T12:00:00+00:00",
-      "title": "Increasing attacks against LGBTIQ+ people harm us all: UN rights chief",
-      "summary": ""
-    },
-    {
-      "source": "UN News",
-      "desk": "Global",
-      "url": "https://news.un.org/en/story/2026/12/1169079",
-      "at": "2026-12-28T12:00:00+00:00",
-      "title": "UN envoy urges stronger protection for children caught in armed conflict",
-      "summary": ""
-    },
-    {
-      "source": "UN News",
-      "desk": "Global",
-      "url": "https://news.un.org/en/story/2026/12/1169082",
-      "at": "2026-12-28T12:00:00+00:00",
-      "title": "Afghanistan faces deepening humanitarian crisis in 2027",
-      "summary": ""
-    },
-    {
-      "source": "UN News",
-      "desk": "Global",
-      "url": "https://news.un.org/en/story/2026/12/1169081",
-      "at": "2026-12-28T12:00:00+00:00",
-      "title": "US military attack on Cuba violates international law says UN chief",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/28/israeli-attacks-on-gaza-kill-one-person-as-hospital-generators-fail",
-      "at": "2026-12-28T11:53:44+00:00",
-      "title": "Israeli attacks on Gaza kill one person as hospital generators fail",
-      "summary": ""
-    },
-    {
       "source": "Google DeepMind",
       "desk": "AI",
       "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
@@ -807,14 +815,6 @@
       "at": "2026-12-22T09:01:00+00:00",
       "title": "Industrial and Construction producer prices – November 2026",
       "summary": "Istat reported that in November 2026, industrial producer prices increased by 0.3% on the previous month and by 15.2% year-over-year."
-    },
-    {
-      "source": "DW Business",
-      "desk": "Markets",
-      "url": "https://www.dw.com/en/buying-salmon-here-s-what-the-label-doesn-t-tell-you/a-80270019",
-      "at": "2026-12-22T08:11:00+00:00",
-      "title": "Buying salmon? Here's what the label doesn't tell you",
-      "summary": ""
     },
     {
       "source": "Istat",
