@@ -49,6 +49,30 @@
   },
   "stories": [
     {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/29/storm-kills-at-least-three-on-us-east-coast-strands-drivers-in-heavy-snow",
+      "at": "2026-12-29T04:38:17+00:00",
+      "title": "Storm kills at least three on US East Coast, strands drivers in heavy snow",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents",
+      "at": "2026-12-29T03:57:13+00:00",
+      "title": "UK watchdog warns consumers against sharing bank logins with AI agents",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse",
+      "at": "2026-12-29T03:20:50+00:00",
+      "title": "At least two dead, several missing in western Germany building collapse",
+      "summary": ""
+    },
+    {
       "source": "France 24",
       "desk": "Global",
       "url": "https://www.france24.com/en/americas/20261229-brazil-canada-and-mexico-urge-us-to-halt-further-strikes-on-cuba",
@@ -670,30 +694,6 @@
       "url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions",
       "at": "2026-12-27T19:20:39+00:00",
       "title": "CARICOM offers to mediate between Cuba and the US amid rising tensions",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo",
-      "at": "2026-12-27T18:01:45+00:00",
-      "title": "Ebola cases soar to 14,000 in DR Congo",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/27/helicopter-crash-in-nepal-kills-all-four-on-board",
-      "at": "2026-12-27T17:59:10+00:00",
-      "title": "Helicopter crash in Nepal kills all four on board",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine",
-      "at": "2026-12-27T16:30:35+00:00",
-      "title": "Russian attacks kill at least 12 across Ukraine",
       "summary": ""
     },
     {
