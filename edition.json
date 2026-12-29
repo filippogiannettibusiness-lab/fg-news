@@ -49,6 +49,22 @@
   },
   "stories": [
     {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine",
+      "at": "2026-12-29T21:44:57+00:00",
+      "title": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says",
+      "at": "2026-12-29T21:06:31+00:00",
+      "title": "Over 5,700 people died trying to reach Spain this year, aid group says",
+      "summary": ""
+    },
+    {
       "source": "DW",
       "desk": "Global",
       "url": "https://www.dw.com/en/by-attacking-cuba-what-is-trump-trying-to-achieve/a-80315816",
@@ -110,6 +126,14 @@
       "url": "https://www.aljazeera.com/news/2026/12/29/india-says-bangladeshs-ousted-pm-hasina-wants-to-return-voluntarily",
       "at": "2026-12-29T18:51:11+00:00",
       "title": "India says Bangladesh’s ousted PM Hasina wants to return voluntarily",
+      "summary": ""
+    },
+    {
+      "source": "France 24",
+      "desk": "Global",
+      "url": "https://www.france24.com/en/americas/20261229-cuba-warns-un-security-council-that-us-strikes-threaten-regional-security",
+      "at": "2026-12-29T18:50:03+00:00",
+      "title": "Cuba warns UN Security Council that US strikes threaten regional security",
       "summary": ""
     },
     {
@@ -617,6 +641,14 @@
       "summary": ""
     },
     {
+      "source": "DW",
+      "desk": "Global",
+      "url": "https://www.dw.com/en/why-south-korea-s-students-have-lost-faith-in-another-leader/a-80306447",
+      "at": "2026-12-28T17:38:00+00:00",
+      "title": "Why South Korea's students have lost faith in another leader",
+      "summary": ""
+    },
+    {
       "source": "France 24",
       "desk": "Global",
       "url": "https://www.france24.com/en/americas/20261228-trump-gives-shifting-justifications-for-cuba-strikes",
@@ -678,38 +710,6 @@
       "url": "https://www.aljazeera.com/news/2026/12/28/did-cubas-missiles-drones-really-pose-a-threat-to-the-us",
       "at": "2026-12-28T16:06:56+00:00",
       "title": "Did Cuba’s missiles, drones really pose a threat to the US?",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/28/from-roosevelt-to-trump-whats-behind-the-us-anti-cuba-policy",
-      "at": "2026-12-28T15:34:24+00:00",
-      "title": "From Roosevelt to Trump, what’s behind the US’ anti-Cuba policy?",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/28/us-launches-strike-on-cuba-what-we-know",
-      "at": "2026-12-28T15:22:57+00:00",
-      "title": "US launches strike on Cuba: What we know",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/28/yemeni-government-forces-advance-in-taiz-lahij-whats-the-latest",
-      "at": "2026-12-28T14:40:10+00:00",
-      "title": "Yemeni government forces advance in Taiz, Lahij: What’s the latest?",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/28/can-sudans-war-finally-end-in-2027",
-      "at": "2026-12-28T14:37:38+00:00",
-      "title": "Can Sudan’s war finally end in 2027?",
       "summary": ""
     },
     {
