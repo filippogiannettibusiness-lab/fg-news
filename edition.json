@@ -1,53 +1,85 @@
 {
   "version": 1,
   "fx": {
-    "day": "2026-12-28",
-    "previous": "2026-12-24",
-    "checked": "2026-12-28T15:21:43.526085+00:00",
+    "day": "2026-12-29",
+    "previous": "2026-12-28",
+    "checked": "2026-12-29T15:26:36.347341+00:00",
     "quotes": [
       {
         "code": "USD",
-        "rate": "1.0677",
-        "pct": "-0.17"
+        "rate": "1.0662",
+        "pct": "-0.14"
       },
       {
         "code": "GBP",
-        "rate": "0.83538",
-        "pct": "-0.22"
+        "rate": "0.83415",
+        "pct": "-0.15"
       },
       {
         "code": "JPY",
-        "rate": "173.58",
-        "pct": "+0.21"
+        "rate": "173.57",
+        "pct": "-0.01"
       },
       {
         "code": "CHF",
-        "rate": "0.9237",
-        "pct": "-0.13"
+        "rate": "0.9242",
+        "pct": "+0.05"
       },
       {
         "code": "CAD",
-        "rate": "1.5321",
-        "pct": "-0.27"
+        "rate": "1.5336",
+        "pct": "+0.10"
       },
       {
         "code": "AUD",
-        "rate": "1.6424",
-        "pct": "+0.07"
+        "rate": "1.6385",
+        "pct": "-0.24"
       },
       {
         "code": "CNY",
-        "rate": "7.1355",
-        "pct": "-0.11"
+        "rate": "7.1143",
+        "pct": "-0.30"
       },
       {
         "code": "SEK",
-        "rate": "11.2335",
-        "pct": "-0.04"
+        "rate": "11.238",
+        "pct": "+0.04"
       }
     ]
   },
   "stories": [
+    {
+      "source": "France 24 Europe",
+      "desk": "Europe",
+      "url": "https://www.france24.com/en/europe/20261229-russian-drone-strikes-ukraine-zaporizhzhia-kill-3-ahead-planned-holiday-ceasefire",
+      "at": "2026-12-29T14:43:12+00:00",
+      "title": "Russian strikes on Ukraine's Zaporizhzhia kill at least 3 ahead of second holiday ceasefire",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/29/whats-driving-marco-rubio-mastermind-behind-us-strike-on-cuba",
+      "at": "2026-12-29T14:41:51+00:00",
+      "title": "What’s driving Marco Rubio, mastermind behind US strike on Cuba?",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/29/trump-snubs-ai-chip-curbs-calls-taiwan-part-of-china-whats-behind-it",
+      "at": "2026-12-29T13:49:17+00:00",
+      "title": "Trump snubs AI chip curbs, calls Taiwan part of China: What’s behind it?",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap",
+      "at": "2026-12-29T13:11:16+00:00",
+      "title": "Russian attacks kill three in Ukraine’s Zaporizhzhia before prisoner swap",
+      "summary": ""
+    },
     {
       "source": "Al Jazeera",
       "desk": "Global",
@@ -670,38 +702,6 @@
       "url": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china",
       "at": "2026-12-28T09:06:26+00:00",
       "title": "Taiwan rejects ‘erroneous remarks’ after Trump calls it part of China",
-      "summary": ""
-    },
-    {
-      "source": "France 24",
-      "desk": "Global",
-      "url": "https://www.france24.com/en/asia-pacific/20261228-eisenkot-orders-task-force-to-tackle-violence-after-100-arrested-during-anti-govt-riots",
-      "at": "2026-12-28T09:04:25+00:00",
-      "title": "Eisenkot orders task force to tackle violence after 100 arrested during anti-govt riots",
-      "summary": ""
-    },
-    {
-      "source": "France 24",
-      "desk": "Global",
-      "url": "https://www.france24.com/en/middle-east/20261228-israel-s-eisenkot-orders-task-force-to-tackle-violence-after-100-arrested-during-anti-govt-riots",
-      "at": "2026-12-28T09:04:25+00:00",
-      "title": "Israel's Eisenkot orders task force to tackle violence after 100 arrested during anti-govt riots",
-      "summary": ""
-    },
-    {
-      "source": "France 24",
-      "desk": "Global",
-      "url": "https://www.france24.com/en/americas/20261228-chance-to-free-cuba-trump-announces-us-precision-strike-on-the-port-of-havana",
-      "at": "2026-12-28T08:35:39+00:00",
-      "title": "'Chance to free Cuba': Trump announces US 'precision' strike on the Port of Havana",
-      "summary": ""
-    },
-    {
-      "source": "France 24 Europe",
-      "desk": "Europe",
-      "url": "https://www.france24.com/en/europe/20261227-russian-strikes-kill-at-least-12-in-ukraine-as-neighbouring-countries-report-airspace-incursions",
-      "at": "2026-12-27T21:11:34+00:00",
-      "title": "Russian strikes kill at least 12 in Ukraine as neighbouring countries report airspace incursions",
       "summary": ""
     },
     {
