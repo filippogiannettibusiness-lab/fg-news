@@ -49,6 +49,54 @@
   },
   "stories": [
     {
+      "source": "DW",
+      "desk": "Global",
+      "url": "https://www.dw.com/en/by-attacking-cuba-what-is-trump-trying-to-achieve/a-80315816",
+      "at": "2026-12-29T21:04:00+00:00",
+      "title": "By attacking Cuba, what is Trump trying to achieve?",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/29/argentina-raises-price-of-golden-passport-offering-investors-citizenship",
+      "at": "2026-12-29T20:10:37+00:00",
+      "title": "Argentina raises price of ‘golden passport’ offering investors citizenship",
+      "summary": ""
+    },
+    {
+      "source": "DW",
+      "desk": "Global",
+      "url": "https://www.dw.com/en/after-sweeping-victories-serbia-s-student-list-must-now-get-to-work/a-80317128",
+      "at": "2026-12-29T20:04:00+00:00",
+      "title": "After sweeping victories, Serbia's Student List must now get to work",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/29/msf-suspends-south-sudan-clinics-after-staff-attacks",
+      "at": "2026-12-29T20:01:23+00:00",
+      "title": "MSF suspends South Sudan clinics after staff attacks",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law",
+      "at": "2026-12-29T19:15:05+00:00",
+      "title": "UN Security Council members spar over US strike on Cuba, international law",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/29/israel-joining-unicef-board-despite-killing-over-20000-children",
+      "at": "2026-12-29T19:13:28+00:00",
+      "title": "Israel joining UNICEF board despite killing over 20,000 children",
+      "summary": ""
+    },
+    {
       "source": "Federal Reserve",
       "desk": "Markets",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
@@ -662,54 +710,6 @@
       "url": "https://www.aljazeera.com/news/2026/12/28/can-sudans-war-finally-end-in-2027",
       "at": "2026-12-28T14:37:38+00:00",
       "title": "Can Sudan’s war finally end in 2027?",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/28/how-months-of-oil-blockades-rhetoric-preceded-the-us-strikes-on-cuba",
-      "at": "2026-12-28T14:33:25+00:00",
-      "title": "How months of oil blockades, rhetoric preceded the US strikes on Cuba",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/28/no-joy-russia-steps-up-attacks-on-ukrainians-economy",
-      "at": "2026-12-28T14:25:55+00:00",
-      "title": "‘No joy’: Russia steps up attacks on Ukrainians, economy",
-      "summary": ""
-    },
-    {
-      "source": "DW",
-      "desk": "Global",
-      "url": "https://www.dw.com/en/can-africa-build-its-own-humanoid-robots/a-80288161",
-      "at": "2026-12-28T14:09:00+00:00",
-      "title": "Can Africa build its own humanoid robots?",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/28/sheikh-hasina-denied-entry-into-bangladesh-in-first-attempt-since-2024-exile",
-      "at": "2026-12-28T14:06:41+00:00",
-      "title": "Sheikh Hasina denied Bangladesh entry in first attempt since 2024 exile",
-      "summary": ""
-    },
-    {
-      "source": "France 24",
-      "desk": "Global",
-      "url": "https://www.france24.com/en/americas/20261228-seen-and-heard-in-havana-after-us-strikes-on-cuba",
-      "at": "2026-12-28T13:47:40+00:00",
-      "title": "Seen and heard in Havana after US strikes on Cuba",
-      "summary": ""
-    },
-    {
-      "source": "DW",
-      "desk": "Global",
-      "url": "https://www.dw.com/en/why-south-korea-s-students-have-lost-faith-in-another-leader/a-80306447",
-      "at": "2026-12-28T13:34:00+00:00",
-      "title": "Why South Korea's students have lost faith in another leader",
       "summary": ""
     },
     {
