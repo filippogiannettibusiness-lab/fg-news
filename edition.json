@@ -49,6 +49,46 @@
   },
   "stories": [
     {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/29/gaza-tents-flooded-as-officials-warn-storm-poses-extreme-danger",
+      "at": "2026-12-29T10:59:24+00:00",
+      "title": "Gaza tents flooded as officials warn storm poses ‘extreme danger’",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/29/fight-submit-or-rise-up-what-are-cubas-options-after-us-attack",
+      "at": "2026-12-29T10:41:31+00:00",
+      "title": "Fight, submit or rise up? What are Cuba’s options after US attack?",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/29/iran-officials-denounce-us-attack-on-cuba-warn-of-urgent-threat-to-peace",
+      "at": "2026-12-29T09:43:25+00:00",
+      "title": "Iran officials denounce US attack on Cuba, warn of ‘urgent threat’ to peace",
+      "summary": ""
+    },
+    {
+      "source": "France 24 Europe",
+      "desk": "Europe",
+      "url": "https://www.france24.com/en/europe/20261229-pope-leo-xiv-gets-chow-chow-puppy-named-max-breaking-vatican-tradition",
+      "at": "2026-12-29T09:29:37+00:00",
+      "title": "Pope Leo XIV gets a Chow Chow puppy named Max, breaking Vatican tradition",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/29/seven-killed-as-ethnic-violence-flares-in-indias-manipur",
+      "at": "2026-12-29T09:17:09+00:00",
+      "title": "Seven killed as ethnic violence flares in India’s Manipur",
+      "summary": ""
+    },
+    {
       "source": "France 24",
       "desk": "Global",
       "url": "https://www.france24.com/en/asia-pacific/20261229-k-pop-star-rain-faces-backlash-over-new-year-s-eve-myanmar-show",
@@ -657,51 +697,11 @@
       "summary": ""
     },
     {
-      "source": "France 24",
-      "desk": "Global",
-      "url": "https://www.france24.com/en/americas/20261228-us-lawmakers-warn-against-cuba-military-action",
-      "at": "2026-12-28T00:31:23+00:00",
-      "title": "US lawmakers warn against military action in Cuba as fears of attack grow",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba",
-      "at": "2026-12-28T00:17:14+00:00",
-      "title": "How Trump’s fuel embargo is devastating healthcare in Cuba",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china",
-      "at": "2026-12-28T00:09:28+00:00",
-      "title": "Trump refuses to sign US Congress’s effort to restrict chip sales to China",
-      "summary": ""
-    },
-    {
-      "source": "France 24",
-      "desk": "Global",
-      "url": "https://www.france24.com/en/asia-pacific/20261227-bangladesh-sheikh-hasina-return-exile-death-sentence",
-      "at": "2026-12-27T23:43:00+00:00",
-      "title": "Ousted Bangladesh PM Sheikh Hasina plans return from exile despite death sentence",
-      "summary": ""
-    },
-    {
       "source": "France 24 Europe",
       "desk": "Europe",
       "url": "https://www.france24.com/en/europe/20261227-russian-strikes-kill-at-least-12-in-ukraine-as-neighbouring-countries-report-airspace-incursions",
       "at": "2026-12-27T21:11:34+00:00",
       "title": "Russian strikes kill at least 12 in Ukraine as neighbouring countries report airspace incursions",
-      "summary": ""
-    },
-    {
-      "source": "France 24 Europe",
-      "desk": "Europe",
-      "url": "https://www.france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite",
-      "at": "2026-12-27T19:33:40+00:00",
-      "title": "Serbia's student movement declares victory of candidate Radomir Saicic in presidential election",
       "summary": ""
     },
     {
