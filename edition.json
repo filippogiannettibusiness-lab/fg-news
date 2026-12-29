@@ -49,6 +49,22 @@
   },
   "stories": [
     {
+      "source": "France 24",
+      "desk": "Global",
+      "url": "https://www.france24.com/en/asia-pacific/20261229-k-pop-star-rain-faces-backlash-over-new-year-s-eve-myanmar-show",
+      "at": "2026-12-29T08:16:04+00:00",
+      "title": "K-pop star Rain faces backlash over New Year's Eve Myanmar show",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/29/malaysias-anwar-rules-out-zahid-return-as-deputy-pm-offers-new-role",
+      "at": "2026-12-29T07:52:57+00:00",
+      "title": "Malaysia’s Anwar rules out Zahid return as deputy PM, offers new role",
+      "summary": ""
+    },
+    {
       "source": "Al Jazeera",
       "desk": "Global",
       "url": "https://www.aljazeera.com/news/2026/12/29/palestine-weekly-illegal-israeli-outposts-razed-rebuilt-under-new-govt",
@@ -670,22 +686,6 @@
       "url": "https://www.france24.com/en/asia-pacific/20261227-bangladesh-sheikh-hasina-return-exile-death-sentence",
       "at": "2026-12-27T23:43:00+00:00",
       "title": "Ousted Bangladesh PM Sheikh Hasina plans return from exile despite death sentence",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return",
-      "at": "2026-12-27T23:30:10+00:00",
-      "title": "Deadly riots rock Bangladesh ahead of Sheikh Hasina’s anticipated return",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/27/boat-accident-in-ecuador-kills-at-least-six-during-el-nino-fuelled-storms",
-      "at": "2026-12-27T23:11:19+00:00",
-      "title": "Boat accident in Ecuador kills at least six during El Nino-fuelled storms",
       "summary": ""
     },
     {
