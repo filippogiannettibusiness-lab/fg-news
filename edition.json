@@ -51,9 +51,57 @@
     {
       "source": "Al Jazeera",
       "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/29/palestine-weekly-illegal-israeli-outposts-razed-rebuilt-under-new-govt",
+      "at": "2026-12-29T07:39:20+00:00",
+      "title": "Palestine Weekly: Illegal Israeli outposts razed, rebuilt under new gov’t",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz",
+      "at": "2026-12-29T06:37:58+00:00",
+      "title": "Qatari gas carrier struck by unidentified objects in Strait of Hormuz",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/29/chinas-wang-slams-us-attack-on-cuba-but-hails-historic-year-in-us-ties",
+      "at": "2026-12-29T06:31:25+00:00",
+      "title": "China’s Wang slams US attack on Cuba but hails ‘historic’ year in US ties",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/29/climate-change-linked-to-19-of-24-extreme-weather-events-in-2026-report",
+      "at": "2026-12-29T06:25:22+00:00",
+      "title": "Climate change linked to 19 of 24 extreme weather events in 2026: Report",
+      "summary": ""
+    },
+    {
+      "source": "France 24",
+      "desk": "Global",
+      "url": "https://www.france24.com/en/asia-pacific/20261229-bangladesh-accuses-indian-authorities-of-role-in-ousted-leader-hasina-s-return-bid",
+      "at": "2026-12-29T06:00:03+00:00",
+      "title": "Bangladesh accuses Indian authorities of role in ousted leader Hasina's return bid",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
       "url": "https://www.aljazeera.com/news/2026/12/29/storm-kills-at-least-three-on-us-east-coast-strands-drivers-in-heavy-snow",
       "at": "2026-12-29T04:38:17+00:00",
       "title": "Storm kills at least three on US East Coast, strands drivers in heavy snow",
+      "summary": ""
+    },
+    {
+      "source": "France 24 Europe",
+      "desk": "Europe",
+      "url": "https://www.france24.com/en/europe/20261229-russia-and-ukraine-set-to-swap-hundreds-more-pows-moscow-lawmaker-says",
+      "at": "2026-12-29T04:30:06+00:00",
+      "title": "Russia and Ukraine set to swap hundreds more POWs, Moscow lawmaker says",
       "summary": ""
     },
     {
@@ -318,6 +366,14 @@
       "url": "https://www.aljazeera.com/news/2026/12/28/no-joy-russia-steps-up-attacks-on-ukrainians-economy",
       "at": "2026-12-28T14:25:55+00:00",
       "title": "‘No joy’: Russia steps up attacks on Ukrainians, economy",
+      "summary": ""
+    },
+    {
+      "source": "DW",
+      "desk": "Global",
+      "url": "https://www.dw.com/en/can-africa-build-its-own-humanoid-robots/a-80288161",
+      "at": "2026-12-28T14:09:00+00:00",
+      "title": "Can Africa build its own humanoid robots?",
       "summary": ""
     },
     {
@@ -641,46 +697,6 @@
       "summary": ""
     },
     {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election",
-      "at": "2026-12-27T20:50:19+00:00",
-      "title": "Serbia’s student-backed Saicic projected to win presidential election",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers",
-      "at": "2026-12-27T20:45:19+00:00",
-      "title": "Trump threatens US remittance ban to stop alleged Somali ‘scammers’",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz",
-      "at": "2026-12-27T20:37:26+00:00",
-      "title": "Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz",
-      "summary": ""
-    },
-    {
-      "source": "DW",
-      "desk": "Global",
-      "url": "https://www.dw.com/en/serbia-student-list-s-radomir-saicic-set-to-win-presidential-election/a-80299723",
-      "at": "2026-12-27T20:31:00+00:00",
-      "title": "Serbia: Student List's Radomir Saicic set to win presidential election",
-      "summary": ""
-    },
-    {
-      "source": "DW",
-      "desk": "Global",
-      "url": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723",
-      "at": "2026-12-27T20:31:00+00:00",
-      "title": "Serbia's student movement declares victory in presidential election",
-      "summary": ""
-    },
-    {
       "source": "France 24 Europe",
       "desk": "Europe",
       "url": "https://www.france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite",
@@ -689,27 +705,11 @@
       "summary": ""
     },
     {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions",
-      "at": "2026-12-27T19:20:39+00:00",
-      "title": "CARICOM offers to mediate between Cuba and the US amid rising tensions",
-      "summary": ""
-    },
-    {
       "source": "Google DeepMind",
       "desk": "AI",
       "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
       "at": "2026-12-27T14:50:31+00:00",
       "title": "Dedicated cryptanalysis safeguards for Gemini",
-      "summary": ""
-    },
-    {
-      "source": "France 24 Europe",
-      "desk": "Europe",
-      "url": "https://www.france24.com/en/europe/20261227-polls-open-in-serbian-presidential-vote-after-deadly-factory-blasts-overshadow-campaign",
-      "at": "2026-12-27T07:54:49+00:00",
-      "title": "Polls open in Serbian presidential vote in wake of deadly factory blast",
       "summary": ""
     },
     {
