@@ -51,6 +51,62 @@
     {
       "source": "Al Jazeera",
       "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground",
+      "at": "2026-12-30T09:10:03+00:00",
+      "title": "Russian attacks on Ukraine kill at least one, trap miners underground",
+      "summary": ""
+    },
+    {
+      "source": "Istat",
+      "desk": "Italy",
+      "url": "https://www.istat.it/en/press-release/consumer-and-business-confidence-december-2026/",
+      "at": "2026-12-30T09:00:00+00:00",
+      "title": "Consumer and business confidence – December 2026",
+      "summary": ""
+    },
+    {
+      "source": "DW",
+      "desk": "Global",
+      "url": "https://www.dw.com/en/how-has-20-years-in-the-eu-changed-bulgaria-and-romania/a-80264754",
+      "at": "2026-12-30T08:28:00+00:00",
+      "title": "How has 20 years in the EU changed Bulgaria and Romania?",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/30/dune-to-show-in-china-after-premiere-cancelled-over-dalai-lama-row",
+      "at": "2026-12-30T08:07:37+00:00",
+      "title": "Dune to show in China after premiere cancelled over Dalai Lama row",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/30/turkiye-says-russian-made-s-400-missile-systems-leave-the-country",
+      "at": "2026-12-30T08:06:36+00:00",
+      "title": "Turkiye says Russian-made S-400 missile systems have left the country",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/30/israel-considers-427-new-settlement-homes-in-occupied-west-bank",
+      "at": "2026-12-30T07:59:31+00:00",
+      "title": "Israel considers 427 new settlement homes in occupied West Bank",
+      "summary": ""
+    },
+    {
+      "source": "France 24 Europe",
+      "desk": "Europe",
+      "url": "https://www.france24.com/en/europe/20261230-landmark-eu-anti-deforestation-law-takes-effect",
+      "at": "2026-12-30T07:43:40+00:00",
+      "title": "Landmark EU anti-deforestation law takes effect",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
       "url": "https://www.aljazeera.com/news/2026/12/30/residents-in-indias-lakshadweep-protest-as-cargo-curbs-empty-shop-shelves",
       "at": "2026-12-30T06:05:55+00:00",
       "title": "Residents in India’s Lakshadweep protest as cargo curbs empty shop shelves",
@@ -665,54 +721,6 @@
       "summary": ""
     },
     {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/29/moroccos-israel-ties-face-public-opposition-over-gaza-war",
-      "at": "2026-12-29T00:11:14+00:00",
-      "title": "Morocco’s Israel ties face public opposition over Gaza war",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/28/british-couple-imprisoned-in-iran-plead-for-international-help",
-      "at": "2026-12-28T23:34:13+00:00",
-      "title": "British couple imprisoned in Iran plead for international help",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally",
-      "at": "2026-12-28T23:01:08+00:00",
-      "title": "Gunmen kill at least 21 in Nigeria’s northwest ahead of election rally",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/28/why-did-trump-strike-cuba-now",
-      "at": "2026-12-28T22:34:25+00:00",
-      "title": "Why did Trump strike Cuba now?",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/28/five-key-takeaways-from-donald-trumps-speech-about-the-us-strikes-in-cuba",
-      "at": "2026-12-28T21:57:04+00:00",
-      "title": "Five key takeaways from Donald Trump’s speech about the US strikes in Cuba",
-      "summary": ""
-    },
-    {
-      "source": "France 24 Europe",
-      "desk": "Europe",
-      "url": "https://www.france24.com/en/europe/20261228-thousands-rally-in-europe-against-us-strikes-on-cuba",
-      "at": "2026-12-28T19:19:40+00:00",
-      "title": "Thousands rally in Europe against US strikes on Cuba",
-      "summary": ""
-    },
-    {
       "source": "DW Business",
       "desk": "Markets",
       "url": "https://www.dw.com/en/why-cuba-s-economy-is-collapsing/a-80303624",
@@ -839,14 +847,6 @@
       "at": "2026-12-18T10:03:49+00:00",
       "title": "Production in the construction sector – October 2026",
       "summary": "Istat reported that in October 2026, the index of production in construction increased by 0.6% over September and decreased by 1.8% year over year."
-    },
-    {
-      "source": "Istat",
-      "desk": "Italy",
-      "url": "https://www.istat.it/en/press-release/turnover-of-industry-and-services-october-2026/",
-      "at": "2026-12-18T09:00:00+00:00",
-      "title": "Turnover of industry and services – October 2026",
-      "summary": "Istat reported that in September 2026 the calendar adjusted industry turnover index was up 5.6% in value year over year."
     }
   ],
   "profiles": {
