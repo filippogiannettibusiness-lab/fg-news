@@ -49,6 +49,38 @@
   },
   "stories": [
     {
+      "source": "France 24 Europe",
+      "desk": "Europe",
+      "url": "https://www.france24.com/en/europe/20261230-turkey-removes-russian-s-400s-in-major-step-towards-ending-us-dispute",
+      "at": "2026-12-30T10:57:47+00:00",
+      "title": "Turkey removes Russian S-400s in major step towards ending US dispute",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/30/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return",
+      "at": "2026-12-30T10:53:25+00:00",
+      "title": "Bangladesh launches security crackdown after Sheikh Hasina’s failed return",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/30/why-iran-has-warned-south-korea-over-naval-operations-near-hormuz",
+      "at": "2026-12-30T10:49:17+00:00",
+      "title": "Why Iran has warned South Korea over naval operations near Hormuz",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/30/un-warns-heavy-rain-worsening-gaza-crisis-as-tents-flood-for-second-day",
+      "at": "2026-12-30T09:16:55+00:00",
+      "title": "UN warns heavy rain worsening Gaza crisis as tents flood for second day",
+      "summary": ""
+    },
+    {
       "source": "Al Jazeera",
       "desk": "Global",
       "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground",
@@ -686,38 +718,6 @@
       "url": "https://www.france24.com/en/americas/20261229-brazil-canada-and-mexico-urge-us-to-halt-further-strikes-on-cuba",
       "at": "2026-12-29T02:25:03+00:00",
       "title": "Brazil, Canada and Mexico urge US to halt further strikes on Cuba",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise",
-      "at": "2026-12-29T02:11:39+00:00",
-      "title": "Thousands flee Sudan border fighting as Ethiopia tensions rise",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/29/what-does-the-us-stand-to-gain-from-attacking-cuba",
-      "at": "2026-12-29T01:54:56+00:00",
-      "title": "What does the US stand to gain from attacking Cuba?",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/29/southern-australia-warned-of-catastrophic-bushfire-risk",
-      "at": "2026-12-29T00:56:13+00:00",
-      "title": "Southern Australia warned of ‘catastrophic’ bushfire risk",
-      "summary": ""
-    },
-    {
-      "source": "France 24",
-      "desk": "Global",
-      "url": "https://www.france24.com/en/middle-east/20261229-death-toll-in-gaza-strip-reaches-75-000-health-ministry-says",
-      "at": "2026-12-29T00:47:40+00:00",
-      "title": "Death toll in Gaza Strip reaches 75,000, health ministry says",
       "summary": ""
     },
     {
