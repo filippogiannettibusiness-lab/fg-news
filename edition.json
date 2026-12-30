@@ -51,6 +51,126 @@
     {
       "source": "Al Jazeera",
       "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says",
+      "at": "2026-12-30T20:26:15+00:00",
+      "title": "New Ukraine peace talks possible in January, Kremlin says",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/30/in-lebanons-capital-one-crisis-bleeds-into-the-next",
+      "at": "2026-12-30T19:59:29+00:00",
+      "title": "In Lebanon’s capital, one crisis bleeds into the next",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/30/netanyahu-denies-knowledge-of-israel-intel-sharing-on-iran-drones-in-cuba",
+      "at": "2026-12-30T19:08:05+00:00",
+      "title": "Netanyahu denies knowledge of Israel intel-sharing on Iran drones in Cuba",
+      "summary": ""
+    },
+    {
+      "source": "Federal Reserve",
+      "desk": "Markets",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+      "at": "2026-12-30T19:00:00+00:00",
+      "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/30/trump-says-the-us-made-billions-in-venezuela-is-cuba-next",
+      "at": "2026-12-30T18:56:01+00:00",
+      "title": "Trump says the US made billions in Venezuela. Is Cuba next?",
+      "summary": ""
+    },
+    {
+      "source": "France 24 Europe",
+      "desk": "Europe",
+      "url": "https://www.france24.com/en/europe/20261230-german-police-charge-man-murder-fire-triggers-apartment-collapse",
+      "at": "2026-12-30T17:56:06+00:00",
+      "title": "German police charge man with murder after fire triggers apartment collapse",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/30/spains-king-nominates-right-wing-leader-to-face-parliamentary-pm-vote",
+      "at": "2026-12-30T17:42:11+00:00",
+      "title": "Spain’s king nominates right-wing leader to face parliamentary PM vote",
+      "summary": ""
+    },
+    {
+      "source": "France 24",
+      "desk": "Global",
+      "url": "https://www.france24.com/en/americas/20261230-cuban-delcy-rodriguez-why-trump-will-struggle-repeat-his-venezuela-move",
+      "at": "2026-12-30T17:00:07+00:00",
+      "title": "Why Trump can't expect a repeat of Venezuela-style regime change in Cuba",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/30/cuban-president-says-us-claims-of-drone-threat-completely-ridiculous",
+      "at": "2026-12-30T16:57:55+00:00",
+      "title": "Cuban president says US claims of drone threat ‘completely ridiculous’",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/30/switzerland-offers-to-negotiate-us-cuba-crisis-as-european-criticism-grows",
+      "at": "2026-12-30T16:51:37+00:00",
+      "title": "Switzerland offers to negotiate US-Cuba crisis as European criticism grows",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/30/south-korean-regulator-blocks-navers-11b-purchase-of-crypto-exchange",
+      "at": "2026-12-30T16:23:27+00:00",
+      "title": "South Korean regulator blocks Naver’s $11b purchase of crypto exchange",
+      "summary": ""
+    },
+    {
+      "source": "DW",
+      "desk": "Global",
+      "url": "https://www.dw.com/en/emirati-business-women-hit-new-record-in-2026-―-despite-gender-bias/a-80062393",
+      "at": "2026-12-30T16:04:00+00:00",
+      "title": "Emirati business women hit new record in 2026 ― despite gender bias",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/30/how-close-iraq-getting-control-over-iran-aligned-kataib-hezbollah",
+      "at": "2026-12-30T15:56:32+00:00",
+      "title": "How close is Iraq to gaining control over Iran-aligned Kataib Hezbollah?",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/30/sudans-fm-ethiopia-has-allowed-its-territory-to-be-used-by-rebel-groups",
+      "at": "2026-12-30T15:25:56+00:00",
+      "title": "Sudan’s FM: Ethiopia has allowed its territory to be used by rebel groups",
+      "summary": ""
+    },
+    {
+      "source": "DW",
+      "desk": "Global",
+      "url": "https://www.dw.com/en/india-s-astrologers-losing-customers-to-ai-apps/a-80321191",
+      "at": "2026-12-30T15:14:00+00:00",
+      "title": "India's astrologers losing customers to AI apps",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
       "url": "https://www.aljazeera.com/news/2026/12/30/indian-airline-spicejet-extends-flight-suspensions-as-financial-woes-deepen",
       "at": "2026-12-30T15:08:04+00:00",
       "title": "Indian airline SpiceJet extends flight suspensions as financial woes deepen",
@@ -102,6 +222,14 @@
       "url": "https://www.dw.com/en/us-strikes-on-cuba-draw-african-criticism/a-80319339",
       "at": "2026-12-30T13:29:00+00:00",
       "title": "US strikes on Cuba draw African criticism",
+      "summary": ""
+    },
+    {
+      "source": "DW",
+      "desk": "Global",
+      "url": "https://www.dw.com/en/african-states-condemn-us-strikes-on-cuba/a-80319339",
+      "at": "2026-12-30T13:29:00+00:00",
+      "title": "African states condemn US strikes on Cuba",
       "summary": ""
     },
     {
@@ -158,6 +286,14 @@
       "url": "https://news.un.org/en/story/2026/12/1169088",
       "at": "2026-12-30T12:00:00+00:00",
       "title": "UN upholds commitment to Lebanon as peacekeeping force prepares to withdraw",
+      "summary": ""
+    },
+    {
+      "source": "UN News",
+      "desk": "Global",
+      "url": "https://news.un.org/en/story/2026/12/1169090",
+      "at": "2026-12-30T12:00:00+00:00",
+      "title": "Ebola outbreak surpasses 14,000 cases and 7,000 deaths in DR Congo",
       "summary": ""
     },
     {
@@ -593,134 +729,6 @@
       "summary": ""
     },
     {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/29/trump-snubs-ai-chip-curbs-calls-taiwan-part-of-china-whats-behind-it",
-      "at": "2026-12-29T13:49:17+00:00",
-      "title": "Trump snubs AI chip curbs, calls Taiwan part of China: What’s behind it?",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap",
-      "at": "2026-12-29T13:11:16+00:00",
-      "title": "Russian attacks kill three in Ukraine’s Zaporizhzhia before prisoner swap",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/29/israeli-former-pm-bennett-submits-bill-to-designate-qatar-as-enemy-state",
-      "at": "2026-12-29T13:03:00+00:00",
-      "title": "Israeli former PM Bennett submits bill to designate Qatar as ‘enemy state’",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/29/avalanche-kills-four-soldiers-in-indian-administered-kashmir",
-      "at": "2026-12-29T13:01:13+00:00",
-      "title": "Avalanche kills four soldiers in Indian-administered Kashmir",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/29/what-ties-does-cuba-have-to-russia-and-china-and-could-they-act",
-      "at": "2026-12-29T12:46:45+00:00",
-      "title": "What ties does Cuba have to Russia and China, and could they act?",
-      "summary": ""
-    },
-    {
-      "source": "France 24",
-      "desk": "Global",
-      "url": "https://www.france24.com/en/americas/20261229-eyewitness-account-images-cuba-us-strikes",
-      "at": "2026-12-29T12:28:51+00:00",
-      "title": "‘Not really a surprise’: What a Havana resident saw as US strikes hit Cuba",
-      "summary": ""
-    },
-    {
-      "source": "DW",
-      "desk": "Global",
-      "url": "https://www.dw.com/en/hasina-s-failed-return-poses-a-dilemma-for-india/a-80312937",
-      "at": "2026-12-29T12:24:00+00:00",
-      "title": "Hasina's failed return poses a dilemma for India",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/29/what-did-sheikh-hasina-achieve-by-a-failed-attempt-to-return-to-bangladesh",
-      "at": "2026-12-29T12:07:57+00:00",
-      "title": "What did Sheikh Hasina achieve by a failed attempt to return to Bangladesh?",
-      "summary": ""
-    },
-    {
-      "source": "UN News",
-      "desk": "Global",
-      "url": "https://news.un.org/en/story/2026/12/1169084",
-      "at": "2026-12-29T12:00:00+00:00",
-      "title": "Haiti: UN deputy chief calls for peace, security and early recovery",
-      "summary": ""
-    },
-    {
-      "source": "UN News",
-      "desk": "Global",
-      "url": "https://news.un.org/en/story/2026/12/1169086",
-      "at": "2026-12-29T12:00:00+00:00",
-      "title": "Sudan: WFP reaches fewer people as funding falls short",
-      "summary": ""
-    },
-    {
-      "source": "UN News",
-      "desk": "Global",
-      "url": "https://news.un.org/en/story/2026/12/1169085",
-      "at": "2026-12-29T12:00:00+00:00",
-      "title": "Security Council LIVE: US attack on Cuba",
-      "summary": ""
-    },
-    {
-      "source": "UN News",
-      "desk": "Global",
-      "url": "https://news.un.org/en/story/2026/12/1169087",
-      "at": "2026-12-29T12:00:00+00:00",
-      "title": "World News in Brief: More people displaced in Yemen, ‘dire’ conditions in rain-hit Gaza, WHO reports funding crisis",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/29/why-has-sudans-army-accused-ethiopia-of-supporting-rebel-rsf",
-      "at": "2026-12-29T11:55:12+00:00",
-      "title": "Why has Sudan’s army accused Ethiopia of supporting rebel RSF?",
-      "summary": ""
-    },
-    {
-      "source": "DW",
-      "desk": "Global",
-      "url": "https://www.dw.com/en/fact-check-old-videos-falsely-linked-to-us-attack-on-cuba/a-80311775",
-      "at": "2026-12-29T11:51:00+00:00",
-      "title": "Fact check: Old videos falsely linked to US attack on Cuba",
-      "summary": ""
-    },
-    {
-      "source": "DW",
-      "desk": "Global",
-      "url": "https://www.dw.com/en/5-global-economic-risks-in-2027/a-80260692",
-      "at": "2026-12-29T11:42:00+00:00",
-      "title": "5 global economic risks in 2027",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/29/in-miami-us-strikes-on-cuba-draw-mixed-emotions",
-      "at": "2026-12-29T11:36:38+00:00",
-      "title": "In Miami, US strikes on Cuba draw mixed emotions",
-      "summary": ""
-    },
-    {
       "source": "DW Business",
       "desk": "Markets",
       "url": "https://www.dw.com/en/why-cuba-s-economy-is-collapsing/a-80303624",
@@ -806,14 +814,6 @@
       "url": "https://www.bankofengland.co.uk/news/2026/december/bank-of-england-statement-persia-international-bank-plc",
       "at": "2026-12-22T09:10:00+00:00",
       "title": "Bank of England statement: Persia International Bank Plc",
-      "summary": ""
-    },
-    {
-      "source": "DW Business",
-      "desk": "Markets",
-      "url": "https://www.dw.com/en/ai-advances-heighten-cybersecurity-risks-for-digital-banking/a-80268831",
-      "at": "2026-12-22T09:04:00+00:00",
-      "title": "AI advances heighten cybersecurity risks for digital banking",
       "summary": ""
     },
     {
