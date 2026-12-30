@@ -1,53 +1,101 @@
 {
   "version": 1,
   "fx": {
-    "day": "2026-12-29",
-    "previous": "2026-12-28",
-    "checked": "2026-12-29T15:26:36.347341+00:00",
+    "day": "2026-12-30",
+    "previous": "2026-12-29",
+    "checked": "2026-12-30T15:24:21.153388+00:00",
     "quotes": [
       {
         "code": "USD",
-        "rate": "1.0662",
-        "pct": "-0.14"
+        "rate": "1.0597",
+        "pct": "-0.61"
       },
       {
         "code": "GBP",
-        "rate": "0.83415",
-        "pct": "-0.15"
+        "rate": "0.83448",
+        "pct": "+0.04"
       },
       {
         "code": "JPY",
-        "rate": "173.57",
-        "pct": "-0.01"
+        "rate": "172.23",
+        "pct": "-0.77"
       },
       {
         "code": "CHF",
-        "rate": "0.9242",
-        "pct": "+0.05"
+        "rate": "0.921",
+        "pct": "-0.35"
       },
       {
         "code": "CAD",
-        "rate": "1.5336",
-        "pct": "+0.10"
+        "rate": "1.5303",
+        "pct": "-0.22"
       },
       {
         "code": "AUD",
-        "rate": "1.6385",
-        "pct": "-0.24"
+        "rate": "1.637",
+        "pct": "-0.09"
       },
       {
         "code": "CNY",
-        "rate": "7.1143",
-        "pct": "-0.30"
+        "rate": "7.0598",
+        "pct": "-0.77"
       },
       {
         "code": "SEK",
-        "rate": "11.238",
-        "pct": "+0.04"
+        "rate": "11.2325",
+        "pct": "-0.05"
       }
     ]
   },
   "stories": [
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/30/indian-airline-spicejet-extends-flight-suspensions-as-financial-woes-deepen",
+      "at": "2026-12-30T15:08:04+00:00",
+      "title": "Indian airline SpiceJet extends flight suspensions as financial woes deepen",
+      "summary": ""
+    },
+    {
+      "source": "France 24 Europe",
+      "desk": "Europe",
+      "url": "https://www.france24.com/en/europe/20261230-russia-and-ukraine-swap-350-pows-each-ahead-brief-new-year-ceasefire",
+      "at": "2026-12-30T14:12:25+00:00",
+      "title": "Russia and Ukraine swap 350 POWs each ahead of brief New Year ceasefire",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/30/which-countries-support-us-aggression-towards-cuba-and-why",
+      "at": "2026-12-30T14:02:56+00:00",
+      "title": "Which countries support US aggression towards Cuba, and why?",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/30/ben-gvir-appointment-head-of-knesset-child-rights-body-draws-criticism",
+      "at": "2026-12-30T13:59:10+00:00",
+      "title": "Ben-Gvir’s appointment as head of Knesset child rights body draws criticism",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/30/houthis-of-the-caribbean-could-cuba-threaten-shipping-as-the-us-claims",
+      "at": "2026-12-30T13:51:50+00:00",
+      "title": "‘Houthis of the Caribbean’: Could Cuba threaten shipping as the US claims?",
+      "summary": ""
+    },
+    {
+      "source": "France 24",
+      "desk": "Global",
+      "url": "https://www.france24.com/en/americas/20261230-threat-bluff-images-alleged-cuban-drones-trump",
+      "at": "2026-12-30T13:43:06+00:00",
+      "title": "Real threat or bluff?: What images of alleged Cuban drones shared by Trump reveal",
+      "summary": ""
+    },
     {
       "source": "DW",
       "desk": "Global",
@@ -70,6 +118,14 @@
       "url": "https://www.dw.com/en/how-pakistani-music-transcends-political-borders/a-80320484",
       "at": "2026-12-30T12:51:00+00:00",
       "title": "How Pakistani music transcends political borders",
+      "summary": ""
+    },
+    {
+      "source": "DW",
+      "desk": "Global",
+      "url": "https://www.dw.com/en/pakistan-s-music-finds-listeners-beyond-political-borders/a-80320484",
+      "at": "2026-12-30T12:51:00+00:00",
+      "title": "Pakistan's music finds listeners beyond political borders",
       "summary": ""
     },
     {
@@ -662,62 +718,6 @@
       "url": "https://www.aljazeera.com/news/2026/12/29/in-miami-us-strikes-on-cuba-draw-mixed-emotions",
       "at": "2026-12-29T11:36:38+00:00",
       "title": "In Miami, US strikes on Cuba draw mixed emotions",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/29/gaza-tents-flooded-as-officials-warn-storm-poses-extreme-danger",
-      "at": "2026-12-29T10:59:24+00:00",
-      "title": "Gaza tents flooded as officials warn storm poses ‘extreme danger’",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/29/fight-submit-or-rise-up-what-are-cubas-options-after-us-attack",
-      "at": "2026-12-29T10:41:31+00:00",
-      "title": "Fight, submit or rise up? What are Cuba’s options after US attack?",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/29/iran-officials-denounce-us-attack-on-cuba-warn-of-urgent-threat-to-peace",
-      "at": "2026-12-29T09:43:25+00:00",
-      "title": "Iran officials denounce US attack on Cuba, warn of ‘urgent threat’ to peace",
-      "summary": ""
-    },
-    {
-      "source": "France 24 Europe",
-      "desk": "Europe",
-      "url": "https://www.france24.com/en/europe/20261229-pope-leo-xiv-gets-chow-chow-puppy-named-max-breaking-vatican-tradition",
-      "at": "2026-12-29T09:29:37+00:00",
-      "title": "Pope Leo XIV gets a Chow Chow puppy named Max, breaking Vatican tradition",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/29/seven-killed-as-ethnic-violence-flares-in-indias-manipur",
-      "at": "2026-12-29T09:17:09+00:00",
-      "title": "Seven killed as ethnic violence flares in India’s Manipur",
-      "summary": ""
-    },
-    {
-      "source": "France 24",
-      "desk": "Global",
-      "url": "https://www.france24.com/en/asia-pacific/20261229-k-pop-star-rain-faces-backlash-over-new-year-s-eve-myanmar-show",
-      "at": "2026-12-29T08:16:04+00:00",
-      "title": "K-pop star Rain faces backlash over New Year's Eve Myanmar show",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/29/malaysias-anwar-rules-out-zahid-return-as-deputy-pm-offers-new-role",
-      "at": "2026-12-29T07:52:57+00:00",
-      "title": "Malaysia’s Anwar rules out Zahid return as deputy PM, offers new role",
       "summary": ""
     },
     {
