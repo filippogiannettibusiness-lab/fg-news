@@ -49,6 +49,62 @@
   },
   "stories": [
     {
+      "source": "France 24 Europe",
+      "desk": "Europe",
+      "url": "https://www.france24.com/en/europe/20261230-russian-missile-attack-hits-kyiv-hours-before-new-year-ceasefire",
+      "at": "2026-12-30T00:59:52+00:00",
+      "title": "Russian missile attack hits Kyiv hours before New Year ceasefire",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/30/muslims-in-german-town-to-lose-prayer-space-after-afd-resolution",
+      "at": "2026-12-30T00:56:56+00:00",
+      "title": "Muslims in German town to lose prayer space after AfD resolution",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/30/keeps-hope-alive-a-year-of-seeking-accountability-for-us-foreign-policy",
+      "at": "2026-12-30T00:45:12+00:00",
+      "title": "‘Keeps hope alive’: A year of seeking accountability for US foreign policy",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/30/mahamid-arabs-fleeing-niger-raise-tensions-along-nigeria-border",
+      "at": "2026-12-30T00:01:08+00:00",
+      "title": "Mahamid Arabs fleeing Niger raise tensions along Nigeria border",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/29/what-roles-did-marco-rubio-and-pete-hegseth-play-in-us-strikes-on-cuba",
+      "at": "2026-12-29T23:44:52+00:00",
+      "title": "What roles did Marco Rubio and Pete Hegseth play in US strikes on Cuba?",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz",
+      "at": "2026-12-29T23:42:03+00:00",
+      "title": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike",
+      "at": "2026-12-29T23:24:49+00:00",
+      "title": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
+      "summary": ""
+    },
+    {
       "source": "Al Jazeera",
       "desk": "Global",
       "url": "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine",
@@ -654,62 +710,6 @@
       "url": "https://www.france24.com/en/americas/20261228-trump-gives-shifting-justifications-for-cuba-strikes",
       "at": "2026-12-28T17:15:40+00:00",
       "title": "Trump gives shifting justifications for Cuba strikes",
-      "summary": ""
-    },
-    {
-      "source": "France 24 Europe",
-      "desk": "Europe",
-      "url": "https://www.france24.com/en/europe/20261228-russian-strikes-ukraine-kill-at-least-4-cut-power-kyiv-ahead-planned-holiday-ceasefire",
-      "at": "2026-12-28T17:07:01+00:00",
-      "title": "Russian strikes on Ukraine kill at least 4, cut power in Kyiv ahead of planned holiday ceasefire",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/28/a-happy-memory-turned-into-an-obituary-the-wedding-photos-of-gaza",
-      "at": "2026-12-28T16:53:12+00:00",
-      "title": "A happy memory turned into an obituary: The wedding photos of Gaza",
-      "summary": ""
-    },
-    {
-      "source": "France 24",
-      "desk": "Global",
-      "url": "https://www.france24.com/en/middle-east/20261228-israel-ready-ban-christianity",
-      "at": "2026-12-28T16:42:36+00:00",
-      "title": "No, Israel isn’t getting ready to ban Christianity",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/28/us-congress-reacts-to-trumps-military-attack-on-cuba",
-      "at": "2026-12-28T16:39:37+00:00",
-      "title": "US Congress reacts to Trump’s military attack on Cuba",
-      "summary": ""
-    },
-    {
-      "source": "DW",
-      "desk": "Global",
-      "url": "https://www.dw.com/en/why-cuba-s-economy-is-collapsing/a-80303624",
-      "at": "2026-12-28T16:33:00+00:00",
-      "title": "Why Cuba's economy is collapsing",
-      "summary": ""
-    },
-    {
-      "source": "France 24 Europe",
-      "desk": "Europe",
-      "url": "https://www.france24.com/en/europe/20261228-putin-blames-technical-malfunction-russian-missile-finland-airspace-president-says",
-      "at": "2026-12-28T16:27:24+00:00",
-      "title": "Putin blames 'technical malfunction' for Russian missile in Finland's airspace, president says",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/28/did-cubas-missiles-drones-really-pose-a-threat-to-the-us",
-      "at": "2026-12-28T16:06:56+00:00",
-      "title": "Did Cuba’s missiles, drones really pose a threat to the US?",
       "summary": ""
     },
     {
