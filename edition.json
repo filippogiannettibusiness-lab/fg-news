@@ -49,6 +49,78 @@
   },
   "stories": [
     {
+      "source": "DW",
+      "desk": "Global",
+      "url": "https://www.dw.com/en/us-strikes-on-cuba-draw-african-criticism/a-80319339",
+      "at": "2026-12-30T13:29:00+00:00",
+      "title": "US strikes on Cuba draw African criticism",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/30/how-2027-will-be-year-of-the-machines-with-fewer-jobs-for-brits-report",
+      "at": "2026-12-30T12:53:38+00:00",
+      "title": "How 2027 will be ‘year of the machines’ with fewer jobs for Brits: Report",
+      "summary": ""
+    },
+    {
+      "source": "DW",
+      "desk": "Global",
+      "url": "https://www.dw.com/en/how-pakistani-music-transcends-political-borders/a-80320484",
+      "at": "2026-12-30T12:51:00+00:00",
+      "title": "How Pakistani music transcends political borders",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/30/german-police-suspect-leverkusen-explosion-that-killed-eight-was-deliberate",
+      "at": "2026-12-30T12:49:36+00:00",
+      "title": "German police suspect Leverkusen explosion that killed eight was deliberate",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/30/why-is-israel-joining-unicefs-board-despite-killing-21000-children",
+      "at": "2026-12-30T12:23:20+00:00",
+      "title": "Why is Israel joining UNICEF’s board despite killing 21,000 children?",
+      "summary": ""
+    },
+    {
+      "source": "UN News",
+      "desk": "Global",
+      "url": "https://news.un.org/en/story/2026/12/1169089",
+      "at": "2026-12-30T12:00:00+00:00",
+      "title": "UN agencies assist 240 people rescued off southern Thailand amid trafficking concerns",
+      "summary": ""
+    },
+    {
+      "source": "UN News",
+      "desk": "Global",
+      "url": "https://news.un.org/en/story/2026/12/1169088",
+      "at": "2026-12-30T12:00:00+00:00",
+      "title": "UN upholds commitment to Lebanon as peacekeeping force prepares to withdraw",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/30/uae-orders-trial-of-flydubai-co-pilot-for-attempted-murder-and-hijacking",
+      "at": "2026-12-30T11:51:06+00:00",
+      "title": "UAE orders trial of flydubai co-pilot for attempted murder and hijacking",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/30/iraq-says-progress-made-in-al-zaidis-talks-with-iran-aligned-armed-group",
+      "at": "2026-12-30T11:28:25+00:00",
+      "title": "Iraq says progress made in al-Zaidi’s talks with Iran-aligned armed group",
+      "summary": ""
+    },
+    {
       "source": "France 24 Europe",
       "desk": "Europe",
       "url": "https://www.france24.com/en/europe/20261230-turkey-removes-russian-s-400s-in-major-step-towards-ending-us-dispute",
@@ -553,6 +625,14 @@
       "summary": ""
     },
     {
+      "source": "UN News",
+      "desk": "Global",
+      "url": "https://news.un.org/en/story/2026/12/1169087",
+      "at": "2026-12-29T12:00:00+00:00",
+      "title": "World News in Brief: More people displaced in Yemen, ‘dire’ conditions in rain-hit Gaza, WHO reports funding crisis",
+      "summary": ""
+    },
+    {
       "source": "Al Jazeera",
       "desk": "Global",
       "url": "https://www.aljazeera.com/news/2026/12/29/why-has-sudans-army-accused-ethiopia-of-supporting-rebel-rsf",
@@ -638,86 +718,6 @@
       "url": "https://www.aljazeera.com/news/2026/12/29/malaysias-anwar-rules-out-zahid-return-as-deputy-pm-offers-new-role",
       "at": "2026-12-29T07:52:57+00:00",
       "title": "Malaysia’s Anwar rules out Zahid return as deputy PM, offers new role",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/29/palestine-weekly-illegal-israeli-outposts-razed-rebuilt-under-new-govt",
-      "at": "2026-12-29T07:39:20+00:00",
-      "title": "Palestine Weekly: Illegal Israeli outposts razed, rebuilt under new gov’t",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz",
-      "at": "2026-12-29T06:37:58+00:00",
-      "title": "Qatari gas carrier struck by unidentified objects in Strait of Hormuz",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/29/chinas-wang-slams-us-attack-on-cuba-but-hails-historic-year-in-us-ties",
-      "at": "2026-12-29T06:31:25+00:00",
-      "title": "China’s Wang slams US attack on Cuba but hails ‘historic’ year in US ties",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/29/climate-change-linked-to-19-of-24-extreme-weather-events-in-2026-report",
-      "at": "2026-12-29T06:25:22+00:00",
-      "title": "Climate change linked to 19 of 24 extreme weather events in 2026: Report",
-      "summary": ""
-    },
-    {
-      "source": "France 24",
-      "desk": "Global",
-      "url": "https://www.france24.com/en/asia-pacific/20261229-bangladesh-accuses-indian-authorities-of-role-in-ousted-leader-hasina-s-return-bid",
-      "at": "2026-12-29T06:00:03+00:00",
-      "title": "Bangladesh accuses Indian authorities of role in ousted leader Hasina's return bid",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/29/storm-kills-at-least-three-on-us-east-coast-strands-drivers-in-heavy-snow",
-      "at": "2026-12-29T04:38:17+00:00",
-      "title": "Storm kills at least three on US East Coast, strands drivers in heavy snow",
-      "summary": ""
-    },
-    {
-      "source": "France 24 Europe",
-      "desk": "Europe",
-      "url": "https://www.france24.com/en/europe/20261229-russia-and-ukraine-set-to-swap-hundreds-more-pows-moscow-lawmaker-says",
-      "at": "2026-12-29T04:30:06+00:00",
-      "title": "Russia and Ukraine set to swap hundreds more POWs, Moscow lawmaker says",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents",
-      "at": "2026-12-29T03:57:13+00:00",
-      "title": "UK watchdog warns consumers against sharing bank logins with AI agents",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse",
-      "at": "2026-12-29T03:20:50+00:00",
-      "title": "At least two dead, several missing in western Germany building collapse",
-      "summary": ""
-    },
-    {
-      "source": "France 24",
-      "desk": "Global",
-      "url": "https://www.france24.com/en/americas/20261229-brazil-canada-and-mexico-urge-us-to-halt-further-strikes-on-cuba",
-      "at": "2026-12-29T02:25:03+00:00",
-      "title": "Brazil, Canada and Mexico urge US to halt further strikes on Cuba",
       "summary": ""
     },
     {
