@@ -51,6 +51,62 @@
     {
       "source": "Al Jazeera",
       "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/31/ex-panama-president-martinelli-sentenced-to-10-years-for-money-laundering",
+      "at": "2026-12-31T16:58:52+00:00",
+      "title": "Ex-Panama president Martinelli sentenced to 10 years for money laundering",
+      "summary": ""
+    },
+    {
+      "source": "France 24 Europe",
+      "desk": "Europe",
+      "url": "https://www.france24.com/en/europe/20261231-why-putin-finally-admitted-that-a-russian-cruise-missile-entered-nato-territory",
+      "at": "2026-12-31T16:26:03+00:00",
+      "title": "Why Putin finally admitted that a Russian cruise missile entered NATO territory",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners",
+      "at": "2026-12-31T16:05:31+00:00",
+      "title": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners",
+      "summary": ""
+    },
+    {
+      "source": "MIT News",
+      "desk": "AI",
+      "url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
+      "at": "2026-12-31T16:00:00+00:00",
+      "title": "AI-powered approach could unlock more powerful magnets for fusion energy",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/31/msf-france-president-calls-israels-unicef-board-seat-unacceptable",
+      "at": "2026-12-31T15:49:08+00:00",
+      "title": "MSF France president calls Israel’s UNICEF board seat ‘unacceptable’",
+      "summary": ""
+    },
+    {
+      "source": "DW",
+      "desk": "Global",
+      "url": "https://www.dw.com/en/after-us-airstrikes-an-uneasy-calm-in-havana/a-80325266",
+      "at": "2026-12-31T15:46:00+00:00",
+      "title": "After US airstrikes, an uneasy calm in Havana",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/31/palestinian-american-detained-by-israel-on-hunger-strike-says-family",
+      "at": "2026-12-31T15:44:30+00:00",
+      "title": "Palestinian-American detained by Israel on hunger strike, says family",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
       "url": "https://www.aljazeera.com/news/2026/12/31/why-was-jd-vance-missing-when-trump-announced-the-cuba-strikes",
       "at": "2026-12-31T13:42:20+00:00",
       "title": "Why was JD Vance missing when Trump announced the Cuba strikes?",
@@ -102,6 +158,14 @@
       "url": "https://news.un.org/en/story/2026/12/1169093",
       "at": "2026-12-31T12:00:00+00:00",
       "title": "General Assembly adopts trimmed $3.39 billion budget for 2027",
+      "summary": ""
+    },
+    {
+      "source": "UN News",
+      "desk": "Global",
+      "url": "https://news.un.org/en/story/2026/12/1169096",
+      "at": "2026-12-31T12:00:00+00:00",
+      "title": "Gaza and West Bank: Palestinians still facing death and violence",
       "summary": ""
     },
     {
@@ -689,14 +753,6 @@
       "summary": ""
     },
     {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground",
-      "at": "2026-12-30T09:10:03+00:00",
-      "title": "Russian attacks on Ukraine kill at least one, trap miners underground",
-      "summary": ""
-    },
-    {
       "source": "Istat",
       "desk": "Italy",
       "url": "https://www.istat.it/en/press-release/consumer-and-business-confidence-december-2026/",
@@ -705,59 +761,11 @@
       "summary": ""
     },
     {
-      "source": "DW",
-      "desk": "Global",
-      "url": "https://www.dw.com/en/how-has-20-years-in-the-eu-changed-bulgaria-and-romania/a-80264754",
-      "at": "2026-12-30T08:28:00+00:00",
-      "title": "How has 20 years in the EU changed Bulgaria and Romania?",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/30/dune-to-show-in-china-after-premiere-cancelled-over-dalai-lama-row",
-      "at": "2026-12-30T08:07:37+00:00",
-      "title": "Dune to show in China after premiere cancelled over Dalai Lama row",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/30/turkiye-says-russian-made-s-400-missile-systems-leave-the-country",
-      "at": "2026-12-30T08:06:36+00:00",
-      "title": "Turkiye says Russian-made S-400 missile systems have left the country",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/30/israel-considers-427-new-settlement-homes-in-occupied-west-bank",
-      "at": "2026-12-30T07:59:31+00:00",
-      "title": "Israel considers 427 new settlement homes in occupied West Bank",
-      "summary": ""
-    },
-    {
       "source": "France 24 Europe",
       "desk": "Europe",
       "url": "https://www.france24.com/en/europe/20261230-landmark-eu-anti-deforestation-law-takes-effect",
       "at": "2026-12-30T07:43:40+00:00",
       "title": "Landmark EU anti-deforestation law takes effect",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/30/residents-in-indias-lakshadweep-protest-as-cargo-curbs-empty-shop-shelves",
-      "at": "2026-12-30T06:05:55+00:00",
-      "title": "Residents in India’s Lakshadweep protest as cargo curbs empty shop shelves",
-      "summary": ""
-    },
-    {
-      "source": "France 24 Europe",
-      "desk": "Europe",
-      "url": "https://www.france24.com/en/europe/20261230-russian-missile-attack-hits-kyiv-hours-before-new-year-ceasefire",
-      "at": "2026-12-30T00:59:52+00:00",
-      "title": "Russian missile attack hits Kyiv hours before New Year ceasefire",
       "summary": ""
     },
     {
@@ -806,14 +814,6 @@
       "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
       "at": "2026-12-23T00:00:00+00:00",
       "title": "A Sonnet for Another Machine",
-      "summary": ""
-    },
-    {
-      "source": "MIT News",
-      "desk": "AI",
-      "url": "https://news.mit.edu/2026/mit-community-members-elected-national-academy-inventors-1222",
-      "at": "2026-12-22T20:15:00+00:00",
-      "title": "MIT community members elected to the National Academy of Inventors for 2026",
       "summary": ""
     },
     {
