@@ -51,6 +51,30 @@
     {
       "source": "Al Jazeera",
       "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/31/trump-taps-epa-chief-lee-zeldin-as-acting-us-ambassador-to-united-nations",
+      "at": "2026-12-31T22:27:48+00:00",
+      "title": "Trump taps EPA chief Lee Zeldin as acting US ambassador to United Nations",
+      "summary": ""
+    },
+    {
+      "source": "France 24 Europe",
+      "desk": "Europe",
+      "url": "https://www.france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire",
+      "at": "2026-12-31T21:51:20+00:00",
+      "title": "Russia and Ukraine swap hundreds more prisoners on first day of New Year ceasefire",
+      "summary": ""
+    },
+    {
+      "source": "DW",
+      "desk": "Global",
+      "url": "https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640",
+      "at": "2026-12-31T21:01:00+00:00",
+      "title": "Pakistan: Dozens killed as Baloch rebels target army post",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
       "url": "https://www.aljazeera.com/news/2026/12/31/lula-excludes-former-environment-minister-from-new-cabinet",
       "at": "2026-12-31T20:56:00+00:00",
       "title": "Lula excludes former environment minister from new cabinet",
@@ -241,6 +265,14 @@
       "summary": ""
     },
     {
+      "source": "UN News",
+      "desk": "Global",
+      "url": "https://news.un.org/en/story/2026/12/1169098",
+      "at": "2026-12-31T12:00:00+00:00",
+      "title": "World News in Brief: Escalating violence in Sudan’s Gedaref state, ‘Gruesome killings’ in Mozambique, UN peacekeepers in Lebanon begin withdrawal",
+      "summary": ""
+    },
+    {
       "source": "Al Jazeera",
       "desk": "Global",
       "url": "https://www.aljazeera.com/news/2026/12/31/turkiye-expects-return-to-f-35-programme-after-removal-of-s-400s",
@@ -350,6 +382,14 @@
       "url": "https://www.aljazeera.com/news/2026/12/31/israel-killed-one-palestinian-every-six-hours-in-2026-btselem-says",
       "at": "2026-12-31T06:48:30+00:00",
       "title": "Israel killed one Palestinian every six hours in 2026, B’Tselem says",
+      "summary": ""
+    },
+    {
+      "source": "France 24 Europe",
+      "desk": "Europe",
+      "url": "https://www.france24.com/en/europe/20261231-live-new-year-s-ceasefire-between-ukraine-and-russia-begins-as-us-monitors",
+      "at": "2026-12-31T06:31:38+00:00",
+      "title": "Russia-Ukraine New Year ceasefire largely holding despite accusations of violations",
       "summary": ""
     },
     {
@@ -721,51 +761,11 @@
       "summary": ""
     },
     {
-      "source": "DW",
-      "desk": "Global",
-      "url": "https://www.dw.com/en/pakistan-s-music-finds-listeners-beyond-political-borders/a-80320484",
-      "at": "2026-12-30T12:51:00+00:00",
-      "title": "Pakistan's music finds listeners beyond political borders",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/30/german-police-suspect-leverkusen-explosion-that-killed-eight-was-deliberate",
-      "at": "2026-12-30T12:49:36+00:00",
-      "title": "German police suspect Leverkusen explosion that killed eight was deliberate",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/30/why-is-israel-joining-unicefs-board-despite-killing-21000-children",
-      "at": "2026-12-30T12:23:20+00:00",
-      "title": "Why is Israel joining UNICEF’s board despite killing 21,000 children?",
-      "summary": ""
-    },
-    {
-      "source": "France 24 Europe",
-      "desk": "Europe",
-      "url": "https://www.france24.com/en/europe/20261230-turkey-removes-russian-s-400s-in-major-step-towards-ending-us-dispute",
-      "at": "2026-12-30T10:57:47+00:00",
-      "title": "Turkey removes Russian S-400s in major step towards ending US dispute",
-      "summary": ""
-    },
-    {
       "source": "Istat",
       "desk": "Italy",
       "url": "https://www.istat.it/en/press-release/consumer-and-business-confidence-december-2026/",
       "at": "2026-12-30T09:00:00+00:00",
       "title": "Consumer and business confidence – December 2026",
-      "summary": ""
-    },
-    {
-      "source": "France 24 Europe",
-      "desk": "Europe",
-      "url": "https://www.france24.com/en/europe/20261230-landmark-eu-anti-deforestation-law-takes-effect",
-      "at": "2026-12-30T07:43:40+00:00",
-      "title": "Landmark EU anti-deforestation law takes effect",
       "summary": ""
     },
     {
