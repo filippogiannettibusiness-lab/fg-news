@@ -49,6 +49,54 @@
   },
   "stories": [
     {
+      "source": "DW",
+      "desk": "Global",
+      "url": "https://www.dw.com/en/india-s-space-start-ups-struggle-to-lift-off-commercially/a-80325929",
+      "at": "2026-12-31T13:02:00+00:00",
+      "title": "India's space start-ups struggle to lift off commercially",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/31/yemeni-parties-demand-un-action-after-houthi-attack-kills-two-in-taiz",
+      "at": "2026-12-31T12:59:41+00:00",
+      "title": "Yemeni parties demand UN action after Houthi attack kills two in Taiz",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/31/iran-says-scientists-assassinated-how-israel-carried-out-killings-in-iran",
+      "at": "2026-12-31T12:12:55+00:00",
+      "title": "Tehran says scientists assassinated: Israel’s history of killings in Iran",
+      "summary": ""
+    },
+    {
+      "source": "UN News",
+      "desk": "Global",
+      "url": "https://news.un.org/en/story/2026/12/1169092",
+      "at": "2026-12-31T12:00:00+00:00",
+      "title": "Refugee and migrant deaths at sea rise despite fewer crossings",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/31/turkiye-expects-return-to-f-35-programme-after-removal-of-s-400s",
+      "at": "2026-12-31T11:29:04+00:00",
+      "title": "Turkiye expects return to F-35 programme after removal of S-400s",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/31/man-kills-9-year-old-roma-girl-in-hungary-after-alleged-racist-threats",
+      "at": "2026-12-31T11:28:13+00:00",
+      "title": "Man kills 9-year-old Roma girl in Hungary after alleged racist threats",
+      "summary": ""
+    },
+    {
       "source": "Al Jazeera",
       "desk": "Global",
       "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-journalist-killed-in-sudan-remembering-25-fallen-colleagues",
@@ -705,59 +753,11 @@
       "summary": ""
     },
     {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports",
-      "at": "2026-12-30T02:30:36+00:00",
-      "title": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/30/nigerian-presidential-candidate-pledges-to-restore-fuel-subsidies",
-      "at": "2026-12-30T02:19:40+00:00",
-      "title": "Nigerian presidential candidate pledges to restore fuel subsidies",
-      "summary": ""
-    },
-    {
-      "source": "France 24",
-      "desk": "Global",
-      "url": "https://www.france24.com/en/africa/20261230-opponents-of-congo-president-released-from-20-year-prison-sentence",
-      "at": "2026-12-30T02:12:03+00:00",
-      "title": "Opponents of Congo President released from 20 year prison sentence",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/30/us-arrests-businessman-with-alleged-ties-to-venezuelas-nicolas-maduro",
-      "at": "2026-12-30T01:13:25+00:00",
-      "title": "US arrests businessman with alleged ties to Venezuela’s Nicolas Maduro",
-      "summary": ""
-    },
-    {
       "source": "France 24 Europe",
       "desk": "Europe",
       "url": "https://www.france24.com/en/europe/20261230-russian-missile-attack-hits-kyiv-hours-before-new-year-ceasefire",
       "at": "2026-12-30T00:59:52+00:00",
       "title": "Russian missile attack hits Kyiv hours before New Year ceasefire",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/30/muslims-in-german-town-to-lose-prayer-space-after-afd-resolution",
-      "at": "2026-12-30T00:56:56+00:00",
-      "title": "Muslims in German town to lose prayer space after AfD resolution",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/30/keeps-hope-alive-a-year-of-seeking-accountability-for-us-foreign-policy",
-      "at": "2026-12-30T00:45:12+00:00",
-      "title": "‘Keeps hope alive’: A year of seeking accountability for US foreign policy",
       "summary": ""
     },
     {
