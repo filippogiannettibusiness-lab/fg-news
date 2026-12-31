@@ -51,6 +51,22 @@
     {
       "source": "Al Jazeera",
       "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/31/inside-the-us-exit-from-unesco-and-the-757m-left-unpaid",
+      "at": "2026-12-31T05:07:34+00:00",
+      "title": "Inside the US exit from UNESCO and the $757m left unpaid",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/31/starting-from-nothing-how-displaced-yemenis-are-rebuilding-their-lives",
+      "at": "2026-12-31T04:28:35+00:00",
+      "title": "Starting from nothing: How displaced Yemenis are rebuilding their lives",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
       "url": "https://www.aljazeera.com/news/2026/12/31/guterres-praises-unifil-mission-in-lebanon-as-peacekeepers-mandate-ends",
       "at": "2026-12-31T03:03:33+00:00",
       "title": "Guterres praises UNIFIL mission in Lebanon as peacekeepers’ mandate ends",
@@ -401,6 +417,14 @@
       "summary": ""
     },
     {
+      "source": "UN News",
+      "desk": "Global",
+      "url": "https://news.un.org/en/story/2026/12/1169091",
+      "at": "2026-12-30T12:00:00+00:00",
+      "title": "UN chief lays wreath in honour of fallen UN personnel and bids farewell to staff at the close of his tenure",
+      "summary": ""
+    },
+    {
       "source": "Al Jazeera",
       "desk": "Global",
       "url": "https://www.aljazeera.com/news/2026/12/30/uae-orders-trial-of-flydubai-co-pilot-for-attempted-murder-and-hijacking",
@@ -694,30 +718,6 @@
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
       "at": "2026-12-29T19:00:00+00:00",
       "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/29/india-says-bangladeshs-ousted-pm-hasina-wants-to-return-voluntarily",
-      "at": "2026-12-29T18:51:11+00:00",
-      "title": "India says Bangladesh’s ousted PM Hasina wants to return voluntarily",
-      "summary": ""
-    },
-    {
-      "source": "France 24",
-      "desk": "Global",
-      "url": "https://www.france24.com/en/americas/20261229-cuba-warns-un-security-council-that-us-strikes-threaten-regional-security",
-      "at": "2026-12-29T18:50:03+00:00",
-      "title": "Cuba warns UN Security Council that US strikes threaten regional security",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/29/at-least-69-die-in-sudans-rsf-run-prison-in-a-week-doctors-group-says",
-      "at": "2026-12-29T18:43:30+00:00",
-      "title": "At least 69 die in Sudan’s RSF-run prison in a week, doctors group says",
       "summary": ""
     },
     {
