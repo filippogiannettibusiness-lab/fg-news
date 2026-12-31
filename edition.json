@@ -1,53 +1,61 @@
 {
   "version": 1,
   "fx": {
-    "day": "2026-12-30",
-    "previous": "2026-12-29",
-    "checked": "2026-12-30T15:24:21.153388+00:00",
+    "day": "2026-12-31",
+    "previous": "2026-12-30",
+    "checked": "2026-12-31T15:24:04.104491+00:00",
     "quotes": [
       {
         "code": "USD",
-        "rate": "1.0597",
-        "pct": "-0.61"
+        "rate": "1.0585",
+        "pct": "-0.11"
       },
       {
         "code": "GBP",
-        "rate": "0.83448",
-        "pct": "+0.04"
+        "rate": "0.833",
+        "pct": "-0.18"
       },
       {
         "code": "JPY",
-        "rate": "172.23",
-        "pct": "-0.77"
+        "rate": "172.11",
+        "pct": "-0.07"
       },
       {
         "code": "CHF",
-        "rate": "0.921",
-        "pct": "-0.35"
+        "rate": "0.9209",
+        "pct": "-0.01"
       },
       {
         "code": "CAD",
-        "rate": "1.5303",
-        "pct": "-0.22"
+        "rate": "1.5278",
+        "pct": "-0.16"
       },
       {
         "code": "AUD",
-        "rate": "1.637",
-        "pct": "-0.09"
+        "rate": "1.633",
+        "pct": "-0.24"
       },
       {
         "code": "CNY",
-        "rate": "7.0598",
-        "pct": "-0.77"
+        "rate": "7.0565",
+        "pct": "-0.05"
       },
       {
         "code": "SEK",
-        "rate": "11.2325",
-        "pct": "-0.05"
+        "rate": "11.2275",
+        "pct": "-0.04"
       }
     ]
   },
   "stories": [
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/31/why-was-jd-vance-missing-when-trump-announced-the-cuba-strikes",
+      "at": "2026-12-31T13:42:20+00:00",
+      "title": "Why was JD Vance missing when Trump announced the Cuba strikes?",
+      "summary": ""
+    },
     {
       "source": "DW",
       "desk": "Global",
@@ -78,6 +86,22 @@
       "url": "https://news.un.org/en/story/2026/12/1169092",
       "at": "2026-12-31T12:00:00+00:00",
       "title": "Refugee and migrant deaths at sea rise despite fewer crossings",
+      "summary": ""
+    },
+    {
+      "source": "UN News",
+      "desk": "Global",
+      "url": "https://news.un.org/en/story/2026/12/1169094",
+      "at": "2026-12-31T12:00:00+00:00",
+      "title": "Gaza farmers slowly return to damaged fields",
+      "summary": ""
+    },
+    {
+      "source": "UN News",
+      "desk": "Global",
+      "url": "https://news.un.org/en/story/2026/12/1169093",
+      "at": "2026-12-31T12:00:00+00:00",
+      "title": "General Assembly adopts trimmed $3.39 billion budget for 2027",
       "summary": ""
     },
     {
@@ -726,30 +750,6 @@
       "url": "https://www.aljazeera.com/news/2026/12/30/residents-in-indias-lakshadweep-protest-as-cargo-curbs-empty-shop-shelves",
       "at": "2026-12-30T06:05:55+00:00",
       "title": "Residents in India’s Lakshadweep protest as cargo curbs empty shop shelves",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/30/sudans-year-of-war-in-numbers-drones-displacement-and-hunger",
-      "at": "2026-12-30T05:46:39+00:00",
-      "title": "Sudan’s year of war in numbers: Drones, displacement and hunger",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/30/north-korea-stole-record-7bn-in-crypto-in-2026-seoul-spy-agency-says",
-      "at": "2026-12-30T04:59:25+00:00",
-      "title": "North Korea stole record $7bn in crypto in 2026, Seoul spy agency says",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/30/two-f-16-fighter-jets-collide-on-tarmac-at-us-airport-in-arizona",
-      "at": "2026-12-30T04:01:48+00:00",
-      "title": "Two F-16 fighter jets collide on tarmac at US airport in Arizona",
       "summary": ""
     },
     {
