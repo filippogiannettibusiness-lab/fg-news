@@ -49,6 +49,54 @@
   },
   "stories": [
     {
+      "source": "France 24 Europe",
+      "desk": "Europe",
+      "url": "https://www.france24.com/en/europe/20261231-crans-montana-survivors-loved-ones-brace-for-first-anniversary-of-fire-tragedy",
+      "at": "2026-12-31T07:26:37+00:00",
+      "title": "Crans-Montana survivors, loved ones brace for first anniversary of fire tragedy",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/31/bus-crash-in-eastern-turkiye-kills-at-least-23-people-injures-25",
+      "at": "2026-12-31T07:17:31+00:00",
+      "title": "Bus crash in eastern Turkiye kills at least 23 people, injures 25",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/31/on-the-streets-of-sudan-hopes-of-unity-fade-as-war-barrels-into-2027",
+      "at": "2026-12-31T07:14:10+00:00",
+      "title": "On the streets of Sudan, hopes of unity fade as war barrels into 2027",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/31/trump-signs-order-banning-money-transfers-to-somalia-from-or-through-us",
+      "at": "2026-12-31T06:53:03+00:00",
+      "title": "Trump signs order banning money transfers to Somalia from or through US",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/31/israel-killed-one-palestinian-every-six-hours-in-2026-btselem-says",
+      "at": "2026-12-31T06:48:30+00:00",
+      "title": "Israel killed one Palestinian every six hours in 2026, B’Tselem says",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/31/ai-in-2027-what-experts-and-investment-banks-predict",
+      "at": "2026-12-31T05:52:50+00:00",
+      "title": "AI in 2027: What experts and investment banks predict",
+      "summary": ""
+    },
+    {
       "source": "Al Jazeera",
       "desk": "Global",
       "url": "https://www.aljazeera.com/news/2026/12/31/inside-the-us-exit-from-unesco-and-the-757m-left-unpaid",
@@ -673,59 +721,11 @@
       "summary": ""
     },
     {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/29/argentina-raises-price-of-golden-passport-offering-investors-citizenship",
-      "at": "2026-12-29T20:10:37+00:00",
-      "title": "Argentina raises price of ‘golden passport’ offering investors citizenship",
-      "summary": ""
-    },
-    {
-      "source": "DW",
-      "desk": "Global",
-      "url": "https://www.dw.com/en/after-sweeping-victories-serbia-s-student-list-must-now-get-to-work/a-80317128",
-      "at": "2026-12-29T20:04:00+00:00",
-      "title": "After sweeping victories, Serbia's Student List must now get to work",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/29/msf-suspends-south-sudan-clinics-after-staff-attacks",
-      "at": "2026-12-29T20:01:23+00:00",
-      "title": "MSF suspends South Sudan clinics after staff attacks",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law",
-      "at": "2026-12-29T19:15:05+00:00",
-      "title": "UN Security Council members spar over US strike on Cuba, international law",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/29/israel-joining-unicef-board-despite-killing-over-20000-children",
-      "at": "2026-12-29T19:13:28+00:00",
-      "title": "Israel joining UNICEF board despite killing over 20,000 children",
-      "summary": ""
-    },
-    {
       "source": "Federal Reserve",
       "desk": "Markets",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
       "at": "2026-12-29T19:00:00+00:00",
       "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
-      "summary": ""
-    },
-    {
-      "source": "France 24 Europe",
-      "desk": "Europe",
-      "url": "https://www.france24.com/en/europe/20261229-poland-tusk-warns-russian-attempts-divide-nato-airspace-violations",
-      "at": "2026-12-29T15:54:55+00:00",
-      "title": "Poland's Tusk warns of Russian attempts to divide NATO with airspace violations",
       "summary": ""
     },
     {
