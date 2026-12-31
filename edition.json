@@ -49,6 +49,30 @@
   },
   "stories": [
     {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/31/hezbollah-protesters-block-roads-near-lebanons-central-bank",
+      "at": "2026-12-31T08:36:54+00:00",
+      "title": "Hezbollah protesters block roads near Lebanon’s central bank",
+      "summary": ""
+    },
+    {
+      "source": "France 24",
+      "desk": "Global",
+      "url": "https://www.france24.com/en/middle-east/20261231-guterres-hails-un-peacekeepers-in-lebanon-before-mandate-expires",
+      "at": "2026-12-31T07:50:00+00:00",
+      "title": "Guterres hails UN peacekeepers in Lebanon before mandate's expiration",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir",
+      "at": "2026-12-31T07:46:48+00:00",
+      "title": "Dozens feared dead as avalanche hits India-administered Kashmir’s village",
+      "summary": ""
+    },
+    {
       "source": "France 24 Europe",
       "desk": "Europe",
       "url": "https://www.france24.com/en/europe/20261231-crans-montana-survivors-loved-ones-brace-for-first-anniversary-of-fire-tragedy",
@@ -166,6 +190,46 @@
       "url": "https://www.aljazeera.com/news/2026/12/31/why-does-gadarif-matter-in-sudans-war",
       "at": "2026-12-31T00:06:23+00:00",
       "title": "Why does Gadarif matter in Sudan’s war?",
+      "summary": ""
+    },
+    {
+      "source": "BIS",
+      "desk": "Markets",
+      "url": "https://www.bis.org/speeches/20261231-opening-remarks-economics-winter-workshop",
+      "at": "2026-12-31T00:00:00+00:00",
+      "title": "Opening remarks - Economics Winter Workshop",
+      "summary": ""
+    },
+    {
+      "source": "BIS",
+      "desk": "Markets",
+      "url": "https://www.bis.org/speeches/20261231-regulatory-perspectives-agentic-banking-commerce-and-new-payments-stack",
+      "at": "2026-12-31T00:00:00+00:00",
+      "title": "Regulatory perspectives on agentic banking, commerce and the new payments stack",
+      "summary": ""
+    },
+    {
+      "source": "BIS",
+      "desk": "Markets",
+      "url": "https://www.bis.org/speeches/20261231-economist-serving-policymaker",
+      "at": "2026-12-31T00:00:00+00:00",
+      "title": "The economist serving the policymaker",
+      "summary": ""
+    },
+    {
+      "source": "BIS",
+      "desk": "Markets",
+      "url": "https://www.bis.org/speeches/20261231-cross-currents-us-economy-and-outlook-monetary-policy",
+      "at": "2026-12-31T00:00:00+00:00",
+      "title": "Cross currents in the US economy and outlook for monetary policy",
+      "summary": ""
+    },
+    {
+      "source": "BIS",
+      "desk": "Markets",
+      "url": "https://www.bis.org/speeches/20261231-opening-remarks-policy-roundtable-discussion-federal-and-state-financial-regulators-and-industry-leaders",
+      "at": "2026-12-31T00:00:00+00:00",
+      "title": "Opening remarks - Policy Roundtable “A discussion with federal and state financial regulators and industry leaders”",
       "summary": ""
     },
     {
@@ -697,54 +761,6 @@
       "summary": ""
     },
     {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine",
-      "at": "2026-12-29T21:44:57+00:00",
-      "title": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says",
-      "at": "2026-12-29T21:06:31+00:00",
-      "title": "Over 5,700 people died trying to reach Spain this year, aid group says",
-      "summary": ""
-    },
-    {
-      "source": "DW",
-      "desk": "Global",
-      "url": "https://www.dw.com/en/by-attacking-cuba-what-is-trump-trying-to-achieve/a-80315816",
-      "at": "2026-12-29T21:04:00+00:00",
-      "title": "By attacking Cuba, what is Trump trying to achieve?",
-      "summary": ""
-    },
-    {
-      "source": "Federal Reserve",
-      "desk": "Markets",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
-      "at": "2026-12-29T19:00:00+00:00",
-      "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
-      "summary": ""
-    },
-    {
-      "source": "DW Business",
-      "desk": "Markets",
-      "url": "https://www.dw.com/en/5-global-economic-risks-in-2027/a-80260692",
-      "at": "2026-12-29T11:42:00+00:00",
-      "title": "5 global economic risks in 2027",
-      "summary": ""
-    },
-    {
-      "source": "DW Business",
-      "desk": "Markets",
-      "url": "https://www.dw.com/en/why-cuba-s-economy-is-collapsing/a-80303624",
-      "at": "2026-12-28T16:33:00+00:00",
-      "title": "Why Cuba's economy is collapsing",
-      "summary": ""
-    },
-    {
       "source": "Google DeepMind",
       "desk": "AI",
       "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
@@ -761,27 +777,11 @@
       "summary": ""
     },
     {
-      "source": "ECB",
-      "desk": "Markets",
-      "url": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
-      "at": "2026-12-24T07:00:00+00:00",
-      "title": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
-      "summary": ""
-    },
-    {
       "source": "MIT News",
       "desk": "AI",
       "url": "https://news.mit.edu/2026/samuel-madden-named-eecs-department-head-1223",
       "at": "2026-12-23T14:40:00+00:00",
       "title": "Samuel Madden named head of the Department of Electrical Engineering and Computer Science",
-      "summary": ""
-    },
-    {
-      "source": "DW Business",
-      "desk": "Markets",
-      "url": "https://www.dw.com/en/german-cities-turn-to-controversial-tax-to-bolster-budgets/a-80247514",
-      "at": "2026-12-23T13:33:00+00:00",
-      "title": "German cities turn to controversial tax to bolster budgets",
       "summary": ""
     },
     {
