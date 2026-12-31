@@ -51,6 +51,62 @@
     {
       "source": "Al Jazeera",
       "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/31/lula-excludes-former-environment-minister-from-new-cabinet",
+      "at": "2026-12-31T20:56:00+00:00",
+      "title": "Lula excludes former environment minister from new cabinet",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces",
+      "at": "2026-12-31T20:46:16+00:00",
+      "title": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/31/colombian-president-warns-of-intensified-offensive-after-new-drone-attack",
+      "at": "2026-12-31T20:34:16+00:00",
+      "title": "Colombian president warns of ‘intensified offensive’ after new drone attack",
+      "summary": ""
+    },
+    {
+      "source": "France 24",
+      "desk": "Global",
+      "url": "https://www.france24.com/en/americas/20261231-cuba-calls-for-respectful-dialogue-with-us-deploys-anti-aircraft-guns-in-havana",
+      "at": "2026-12-31T19:54:04+00:00",
+      "title": "Cuba calls for 'respectful' dialogue with US, deploys anti-aircraft guns in Havana",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/31/cuba-opposition-leader-released-after-57-hour-detention-ngo-says",
+      "at": "2026-12-31T19:42:42+00:00",
+      "title": "Cuba opposition leader released after 57-hour detention, NGO says",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/31/nothing-changed-in-israeli-violations-of-palestinian-rights-in-2026-un",
+      "at": "2026-12-31T19:25:01+00:00",
+      "title": "‘Nothing changed’ in Israeli violations of Palestinian rights in 2026: UN",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2026/12/31/in-rare-move-trump-administration-continues-tps-legal-status-for-ukraine",
+      "at": "2026-12-31T19:18:22+00:00",
+      "title": "In rare move, Trump administration continues TPS legal status for Ukraine",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
       "url": "https://www.aljazeera.com/news/2026/12/31/pressure-piles-on-lebanons-army-to-confront-hezbollah-keep-civil-peace",
       "at": "2026-12-31T18:13:52+00:00",
       "title": "Pressure piles on Lebanon’s army to confront Hezbollah, keep civil peace",
@@ -689,67 +745,11 @@
       "summary": ""
     },
     {
-      "source": "UN News",
-      "desk": "Global",
-      "url": "https://news.un.org/en/story/2026/12/1169089",
-      "at": "2026-12-30T12:00:00+00:00",
-      "title": "UN agencies assist 240 people rescued off southern Thailand amid trafficking concerns",
-      "summary": ""
-    },
-    {
-      "source": "UN News",
-      "desk": "Global",
-      "url": "https://news.un.org/en/story/2026/12/1169088",
-      "at": "2026-12-30T12:00:00+00:00",
-      "title": "UN upholds commitment to Lebanon as peacekeeping force prepares to withdraw",
-      "summary": ""
-    },
-    {
-      "source": "UN News",
-      "desk": "Global",
-      "url": "https://news.un.org/en/story/2026/12/1169090",
-      "at": "2026-12-30T12:00:00+00:00",
-      "title": "Ebola outbreak surpasses 14,000 cases and 7,000 deaths in DR Congo",
-      "summary": ""
-    },
-    {
-      "source": "UN News",
-      "desk": "Global",
-      "url": "https://news.un.org/en/story/2026/12/1169091",
-      "at": "2026-12-30T12:00:00+00:00",
-      "title": "UN chief lays wreath in honour of fallen UN personnel and bids farewell to staff at the close of his tenure",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/30/uae-orders-trial-of-flydubai-co-pilot-for-attempted-murder-and-hijacking",
-      "at": "2026-12-30T11:51:06+00:00",
-      "title": "UAE orders trial of flydubai co-pilot for attempted murder and hijacking",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/30/iraq-says-progress-made-in-al-zaidis-talks-with-iran-aligned-armed-group",
-      "at": "2026-12-30T11:28:25+00:00",
-      "title": "Iraq says progress made in al-Zaidi’s talks with Iran-aligned armed group",
-      "summary": ""
-    },
-    {
       "source": "France 24 Europe",
       "desk": "Europe",
       "url": "https://www.france24.com/en/europe/20261230-turkey-removes-russian-s-400s-in-major-step-towards-ending-us-dispute",
       "at": "2026-12-30T10:57:47+00:00",
       "title": "Turkey removes Russian S-400s in major step towards ending US dispute",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/30/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return",
-      "at": "2026-12-30T10:53:25+00:00",
-      "title": "Bangladesh launches security crackdown after Sheikh Hasina’s failed return",
       "summary": ""
     },
     {
