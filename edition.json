@@ -49,6 +49,54 @@
   },
   "stories": [
     {
+      "source": "France 24",
+      "desk": "Global",
+      "url": "https://www.france24.com/en/middle-east/20270101-israeli-strikes-in-gaza-kill-15-including-two-children-in-grisly-start-to-2027",
+      "at": "2027-01-01T13:34:34+00:00",
+      "title": "Israeli strikes in Gaza kill 15, including two children, in grisly start to 2027",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-meeting-with-five-regional-countries-why-it-matters",
+      "at": "2027-01-01T13:20:02+00:00",
+      "title": "Iran to host meeting with five regional countries: Why it matters",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2027/1/1/russia-bookends-ceasefires-with-attacks-so-ukraine-gets-no-respite",
+      "at": "2027-01-01T12:52:59+00:00",
+      "title": "Russia bookends ceasefires with attacks so Ukraine gets no respite",
+      "summary": ""
+    },
+    {
+      "source": "DW",
+      "desk": "Global",
+      "url": "https://www.dw.com/en/can-japan-break-china-s-grip-on-rare-earths/a-80330758",
+      "at": "2027-01-01T12:00:00+00:00",
+      "title": "Can Japan break China's grip on rare earths?",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2027/1/1/at-least-4-killed-in-flash-flooding-on-indonesias-sulawesi",
+      "at": "2027-01-01T11:50:58+00:00",
+      "title": "At least 4 killed in flash flooding on Indonesia’s Sulawesi",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2027/1/1/mandarin-first-in-xinjiang-what-chinas-new-rules-mean-for-uighur-language",
+      "at": "2027-01-01T11:49:00+00:00",
+      "title": "Mandarin-first in Xinjiang: What China’s new rules mean for Uighur language",
+      "summary": ""
+    },
+    {
       "source": "Al Jazeera",
       "desk": "Global",
       "url": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia",
@@ -657,14 +705,6 @@
       "summary": ""
     },
     {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/31/why-does-gadarif-matter-in-sudans-war",
-      "at": "2026-12-31T00:06:23+00:00",
-      "title": "Why does Gadarif matter in Sudan’s war?",
-      "summary": ""
-    },
-    {
       "source": "BIS",
       "desk": "Markets",
       "url": "https://www.bis.org/speeches/20261231-opening-remarks-economics-winter-workshop",
@@ -702,46 +742,6 @@
       "url": "https://www.bis.org/speeches/20261231-opening-remarks-policy-roundtable-discussion-federal-and-state-financial-regulators-and-industry-leaders",
       "at": "2026-12-31T00:00:00+00:00",
       "title": "Opening remarks - Policy Roundtable “A discussion with federal and state financial regulators and industry leaders”",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens",
-      "at": "2026-12-30T23:29:19+00:00",
-      "title": "Israeli president condemns racism after attacks on Palestinian citizens",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/30/a-sad-sick-joke-schumer-picks-pro-israel-fetterman-for-top-senate-panel",
-      "at": "2026-12-30T21:02:50+00:00",
-      "title": "‘A sad, sick joke’: Schumer picks pro-Israel Fetterman for top Senate panel",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/30/lawmakers-call-on-israel-to-release-palestinian-us-citizen-hatem-mohtaseb",
-      "at": "2026-12-30T20:55:39+00:00",
-      "title": "Lawmakers call on Israel to release Palestinian US citizen Hatem Mohtaseb",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/30/three-colombian-soldiers-killed-in-drone-attacks-blamed-on-rebel-group",
-      "at": "2026-12-30T20:41:40+00:00",
-      "title": "Three Colombian soldiers killed in drone attacks blamed on rebel group",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june",
-      "at": "2026-12-30T20:40:36+00:00",
-      "title": "Israeli strike in Tripoli marks first attack in northern Lebanon since June",
       "summary": ""
     },
     {
