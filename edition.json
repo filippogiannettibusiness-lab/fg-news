@@ -49,6 +49,30 @@
   },
   "stories": [
     {
+      "source": "DW",
+      "desk": "Global",
+      "url": "https://www.dw.com/en/europe-s-crucial-elections-what-to-expect-in-2027/a-80282488",
+      "at": "2027-01-01T16:14:00+00:00",
+      "title": "Europe's crucial elections: What to expect in 2027",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2027/1/1/cubas-castro-makes-first-address-since-us-attack",
+      "at": "2027-01-01T15:30:23+00:00",
+      "title": "Cuba’s Castro makes first address since US attack",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2027/1/1/tens-of-thousands-rally-in-istanbul-in-support-of-palestine",
+      "at": "2027-01-01T15:14:24+00:00",
+      "title": "Tens of thousands rally in Istanbul in support of Palestine",
+      "summary": ""
+    },
+    {
       "source": "Council of the EU",
       "desk": "Europe",
       "url": "https://www.consilium.europa.eu/en/press/press-releases/2027/01/01/weekly-schedule-of-president-antonio-costa/",
@@ -686,30 +710,6 @@
       "url": "https://www.aljazeera.com/news/2026/12/31/guterres-praises-unifil-mission-in-lebanon-as-peacekeepers-mandate-ends",
       "at": "2026-12-31T03:03:33+00:00",
       "title": "Guterres praises UNIFIL mission in Lebanon as peacekeepers’ mandate ends",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/31/indonesias-papua-trapped-in-a-spiral-of-violence-decades-after-dutch-rule",
-      "at": "2026-12-31T02:33:12+00:00",
-      "title": "Indonesia’s Papua ‘trapped in a spiral of violence’, decades after Dutch rule",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/31/brazil-supreme-court-justice-rejects-bolsonaros-sentence-reduction-request",
-      "at": "2026-12-31T02:27:02+00:00",
-      "title": "Brazil Supreme Court justice rejects Bolsonaro’s sentence reduction request",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/31/new-report-sheds-new-light-on-epstein-abuses-at-zorro-ranch-in-new-mexico",
-      "at": "2026-12-31T02:26:07+00:00",
-      "title": "New report sheds light on Epstein abuses at Zorro Ranch in New Mexico",
       "summary": ""
     },
     {
