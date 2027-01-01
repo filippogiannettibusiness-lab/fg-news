@@ -51,6 +51,22 @@
     {
       "source": "Al Jazeera",
       "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children",
+      "at": "2027-01-01T08:36:29+00:00",
+      "title": "Israeli attacks in Gaza kill 14, including two children",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-foreign-ministers-of-five-nations-for-regional-security-talks",
+      "at": "2027-01-01T08:07:19+00:00",
+      "title": "Iran to host foreign ministers of five nations for regional security talks",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
       "url": "https://www.aljazeera.com/news/2027/1/1/as-sudan-war-shifts-to-ethiopian-border-fears-of-a-wider-conflict-mount",
       "at": "2027-01-01T07:10:27+00:00",
       "title": "As Sudan war shifts to Ethiopian border, fears of a wider conflict mount",
@@ -742,22 +758,6 @@
       "url": "https://www.france24.com/en/americas/20261230-cuban-delcy-rodriguez-why-trump-will-struggle-repeat-his-venezuela-move",
       "at": "2026-12-30T17:00:07+00:00",
       "title": "Why Trump can't expect a repeat of Venezuela-style regime change in Cuba",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/30/cuban-president-says-us-claims-of-drone-threat-completely-ridiculous",
-      "at": "2026-12-30T16:57:55+00:00",
-      "title": "Cuban president says US claims of drone threat ‘completely ridiculous’",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/30/switzerland-offers-to-negotiate-us-cuba-crisis-as-european-criticism-grows",
-      "at": "2026-12-30T16:51:37+00:00",
-      "title": "Switzerland offers to negotiate US-Cuba crisis as European criticism grows",
       "summary": ""
     },
     {
