@@ -49,6 +49,30 @@
   },
   "stories": [
     {
+      "source": "Council of the EU",
+      "desk": "Europe",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2027/01/01/weekly-schedule-of-president-antonio-costa/",
+      "at": "2027-01-01T15:00:00+00:00",
+      "title": "Weekly schedule of President António Costa",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2027/1/1/lebanon-says-24-soldiers-security-personnel-wounded-by-protesters",
+      "at": "2027-01-01T14:47:35+00:00",
+      "title": "Lebanon says 24 soldiers, security personnel, wounded by protesters",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war",
+      "at": "2027-01-01T14:16:47+00:00",
+      "title": "Trump raises Canada car tariffs: Why it’s a major escalation of trade war",
+      "summary": ""
+    },
+    {
       "source": "France 24",
       "desk": "Global",
       "url": "https://www.france24.com/en/middle-east/20270101-israeli-strikes-in-gaza-kill-15-including-two-children-in-grisly-start-to-2027",
@@ -689,22 +713,6 @@
       "summary": ""
     },
     {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/31/un-calls-for-urgent-action-over-cuba-opposition-leaders-detention",
-      "at": "2026-12-31T01:25:51+00:00",
-      "title": "UN calls for ‘urgent action’ over Cuba opposition leader’s detention",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan",
-      "at": "2026-12-31T00:40:46+00:00",
-      "title": "Al Jazeera cameraman killed in drone strike on hotel in eastern Sudan",
-      "summary": ""
-    },
-    {
       "source": "BIS",
       "desk": "Markets",
       "url": "https://www.bis.org/speeches/20261231-opening-remarks-economics-winter-workshop",
@@ -750,14 +758,6 @@
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
       "at": "2026-12-30T19:00:00+00:00",
       "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
-      "summary": ""
-    },
-    {
-      "source": "France 24 Europe",
-      "desk": "Europe",
-      "url": "https://www.france24.com/en/europe/20261230-german-police-charge-man-murder-fire-triggers-apartment-collapse",
-      "at": "2026-12-30T17:56:06+00:00",
-      "title": "German police charge man with murder after fire triggers apartment collapse",
       "summary": ""
     },
     {
