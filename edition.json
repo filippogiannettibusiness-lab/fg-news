@@ -51,6 +51,46 @@
     {
       "source": "Al Jazeera",
       "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia",
+      "at": "2027-01-01T10:43:59+00:00",
+      "title": "Ukraine reports six civilians killed during new year truce with Russia",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2027/1/1/cuba-ready-for-serious-us-talks-after-attack-what-do-havana-trump-want",
+      "at": "2027-01-01T10:37:01+00:00",
+      "title": "Cuba ready for ‘serious’ US talks after attack: What do Havana, Trump want?",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2027/1/1/why-is-trump-invoking-a-cold-war-era-anti-communist-law-after-cuba-attack",
+      "at": "2027-01-01T10:31:00+00:00",
+      "title": "Why is Trump invoking a Cold War-era anti-communist law after Cuba attack?",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2027/1/1/groundbreaking-law-to-create-smoke-free-generation-in-the-uk-comes-into-force",
+      "at": "2027-01-01T09:41:06+00:00",
+      "title": "Groundbreaking law to create ‘smoke-free’ generation in the UK comes into force",
+      "summary": ""
+    },
+    {
+      "source": "France 24",
+      "desk": "Global",
+      "url": "https://www.france24.com/en/americas/20270101-raul-castro-says-cuba-can-overcome-as-trump-warns-castros-will-leave",
+      "at": "2027-01-01T08:45:27+00:00",
+      "title": "Raul Castro says Cuba can 'overcome' as Trump warns Castros will leave",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
       "url": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children",
       "at": "2027-01-01T08:36:29+00:00",
       "title": "Israeli attacks in Gaza kill 14, including two children",
@@ -86,6 +126,14 @@
       "url": "https://www.dw.com/en/turkey-lgbtq-community-under-pressure-expects-worse-in-2027/a-80066324",
       "at": "2027-01-01T06:00:00+00:00",
       "title": "Turkey: LGBTQ+ community under pressure expects worse in 2027",
+      "summary": ""
+    },
+    {
+      "source": "France 24",
+      "desk": "Global",
+      "url": "https://www.france24.com/en/asia-pacific/20270101-beijing-vows-countermeasures-after-trump-announces-15-year-ban-on-chinese-car-sales",
+      "at": "2027-01-01T05:44:02+00:00",
+      "title": "Beijing vows 'countermeasures' after Trump announces 15-year ban on Chinese car sales",
       "summary": ""
     },
     {
@@ -190,6 +238,14 @@
       "url": "https://www.aljazeera.com/news/2026/12/31/trump-taps-epa-chief-lee-zeldin-as-acting-us-ambassador-to-united-nations",
       "at": "2026-12-31T22:27:48+00:00",
       "title": "Trump taps EPA chief Lee Zeldin as acting US ambassador to United Nations",
+      "summary": ""
+    },
+    {
+      "source": "France 24",
+      "desk": "Global",
+      "url": "https://www.france24.com/en/americas/20261231-floods-mudslides-and-a-tornado-new-year-s-storms-cause-chaos-across-california",
+      "at": "2026-12-31T22:02:03+00:00",
+      "title": "Floods, mudslides and a tornado: New Year's storms cause chaos across California",
       "summary": ""
     },
     {
@@ -689,38 +745,6 @@
       "summary": ""
     },
     {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/30/greece-to-enforce-social-media-ban-for-under-15s-from-january-1",
-      "at": "2026-12-30T20:35:04+00:00",
-      "title": "Greece to enforce social media ban for under-15s from January 1",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says",
-      "at": "2026-12-30T20:26:15+00:00",
-      "title": "New Ukraine peace talks possible in January, Kremlin says",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/30/in-lebanons-capital-one-crisis-bleeds-into-the-next",
-      "at": "2026-12-30T19:59:29+00:00",
-      "title": "In Lebanon’s capital, one crisis bleeds into the next",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/30/netanyahu-denies-knowledge-of-israel-intel-sharing-on-iran-drones-in-cuba",
-      "at": "2026-12-30T19:08:05+00:00",
-      "title": "Netanyahu denies knowledge of Israel intel-sharing on Iran drones in Cuba",
-      "summary": ""
-    },
-    {
       "source": "Federal Reserve",
       "desk": "Markets",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
@@ -729,35 +753,11 @@
       "summary": ""
     },
     {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/30/trump-says-the-us-made-billions-in-venezuela-is-cuba-next",
-      "at": "2026-12-30T18:56:01+00:00",
-      "title": "Trump says the US made billions in Venezuela. Is Cuba next?",
-      "summary": ""
-    },
-    {
       "source": "France 24 Europe",
       "desk": "Europe",
       "url": "https://www.france24.com/en/europe/20261230-german-police-charge-man-murder-fire-triggers-apartment-collapse",
       "at": "2026-12-30T17:56:06+00:00",
       "title": "German police charge man with murder after fire triggers apartment collapse",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/30/spains-king-nominates-right-wing-leader-to-face-parliamentary-pm-vote",
-      "at": "2026-12-30T17:42:11+00:00",
-      "title": "Spain’s king nominates right-wing leader to face parliamentary PM vote",
-      "summary": ""
-    },
-    {
-      "source": "France 24",
-      "desk": "Global",
-      "url": "https://www.france24.com/en/americas/20261230-cuban-delcy-rodriguez-why-trump-will-struggle-repeat-his-venezuela-move",
-      "at": "2026-12-30T17:00:07+00:00",
-      "title": "Why Trump can't expect a repeat of Venezuela-style regime change in Cuba",
       "summary": ""
     },
     {
