@@ -51,6 +51,38 @@
     {
       "source": "Al Jazeera",
       "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends",
+      "at": "2027-01-01T20:18:34+00:00",
+      "title": "UN peacekeepers begin withdrawal from Lebanon after mandate ends",
+      "summary": ""
+    },
+    {
+      "source": "DW",
+      "desk": "Global",
+      "url": "https://www.dw.com/en/murder-of-9-year-old-roma-girl-shocks-hungary/a-80332706",
+      "at": "2027-01-01T20:03:00+00:00",
+      "title": "Murder of 9-year-old Roma girl shocks Hungary",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war",
+      "at": "2027-01-01T19:59:05+00:00",
+      "title": "Ethiopia’s PM accuses unnamed ‘external parties’ of exploiting Sudan war",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2027/1/1/venezuelan-opposition-leader-machado-calls-for-protests-demanding-elections",
+      "at": "2027-01-01T19:15:02+00:00",
+      "title": "Venezuelan opposition leader Machado calls for protests demanding elections",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
       "url": "https://www.aljazeera.com/news/2027/1/1/government-accuses-houthis-of-shelling-mosque-in-yemens-taiz",
       "at": "2027-01-01T18:19:04+00:00",
       "title": "Government accuses Houthis of shelling mosque in Yemen’s Taiz",
@@ -673,43 +705,11 @@
       "summary": ""
     },
     {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir",
-      "at": "2026-12-31T07:46:48+00:00",
-      "title": "Dozens feared dead as avalanche hits India-administered Kashmir’s village",
-      "summary": ""
-    },
-    {
       "source": "France 24 Europe",
       "desk": "Europe",
       "url": "https://www.france24.com/en/europe/20261231-crans-montana-survivors-loved-ones-brace-for-first-anniversary-of-fire-tragedy",
       "at": "2026-12-31T07:26:37+00:00",
       "title": "Crans-Montana survivors, loved ones brace for first anniversary of fire tragedy",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/31/bus-crash-in-eastern-turkiye-kills-at-least-23-people-injures-25",
-      "at": "2026-12-31T07:17:31+00:00",
-      "title": "Bus crash in eastern Turkiye kills at least 23 people, injures 25",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/31/on-the-streets-of-sudan-hopes-of-unity-fade-as-war-barrels-into-2027",
-      "at": "2026-12-31T07:14:10+00:00",
-      "title": "On the streets of Sudan, hopes of unity fade as war barrels into 2027",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/31/trump-signs-order-banning-money-transfers-to-somalia-from-or-through-us",
-      "at": "2026-12-31T06:53:03+00:00",
-      "title": "Trump signs order banning money transfers to Somalia from or through US",
       "summary": ""
     },
     {
