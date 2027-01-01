@@ -51,9 +51,41 @@
     {
       "source": "Al Jazeera",
       "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2027/1/1/as-sudan-war-shifts-to-ethiopian-border-fears-of-a-wider-conflict-mount",
+      "at": "2027-01-01T07:10:27+00:00",
+      "title": "As Sudan war shifts to Ethiopian border, fears of a wider conflict mount",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2027/1/1/disarmament-drive-deepens-rift-between-iraqi-pm-and-dominant-shia-alliance",
+      "at": "2027-01-01T07:04:16+00:00",
+      "title": "Iraqi PM’s rift with key Shia alliance deepens amid disarmament push",
+      "summary": ""
+    },
+    {
+      "source": "DW",
+      "desk": "Global",
+      "url": "https://www.dw.com/en/turkey-lgbtq-community-under-pressure-expects-worse-in-2027/a-80066324",
+      "at": "2027-01-01T06:00:00+00:00",
+      "title": "Turkey: LGBTQ+ community under pressure expects worse in 2027",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
       "url": "https://www.aljazeera.com/news/2027/1/1/california-supreme-court-blocks-newsoms-bid-to-commute-all-death-sentences",
       "at": "2027-01-01T04:47:57+00:00",
       "title": "California Supreme Court blocks Newsom’s bid to commute all death sentences",
+      "summary": ""
+    },
+    {
+      "source": "France 24 Europe",
+      "desk": "Europe",
+      "url": "https://www.france24.com/en/europe/20270101-survivors-bereaved-mark-anniversary-of-deadly-crans-montana-bar-fire",
+      "at": "2027-01-01T03:16:07+00:00",
+      "title": "Survivors, bereaved mark anniversary of deadly Crans-Montana bar fire",
       "summary": ""
     },
     {
@@ -726,38 +758,6 @@
       "url": "https://www.aljazeera.com/news/2026/12/30/switzerland-offers-to-negotiate-us-cuba-crisis-as-european-criticism-grows",
       "at": "2026-12-30T16:51:37+00:00",
       "title": "Switzerland offers to negotiate US-Cuba crisis as European criticism grows",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/30/south-korean-regulator-blocks-navers-11b-purchase-of-crypto-exchange",
-      "at": "2026-12-30T16:23:27+00:00",
-      "title": "South Korean regulator blocks Naver’s $11b purchase of crypto exchange",
-      "summary": ""
-    },
-    {
-      "source": "DW",
-      "desk": "Global",
-      "url": "https://www.dw.com/en/emirati-business-women-hit-new-record-in-2026-―-despite-gender-bias/a-80062393",
-      "at": "2026-12-30T16:04:00+00:00",
-      "title": "Emirati business women hit new record in 2026 ― despite gender bias",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/30/how-close-iraq-getting-control-over-iran-aligned-kataib-hezbollah",
-      "at": "2026-12-30T15:56:32+00:00",
-      "title": "How close is Iraq to gaining control over Iran-aligned Kataib Hezbollah?",
-      "summary": ""
-    },
-    {
-      "source": "France 24 Europe",
-      "desk": "Europe",
-      "url": "https://www.france24.com/en/europe/20261230-russia-and-ukraine-swap-350-pows-each-ahead-brief-new-year-ceasefire",
-      "at": "2026-12-30T14:12:25+00:00",
-      "title": "Russia and Ukraine swap 350 POWs each ahead of brief New Year ceasefire",
       "summary": ""
     },
     {
