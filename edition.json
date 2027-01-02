@@ -49,6 +49,38 @@
   },
   "stories": [
     {
+      "source": "DW",
+      "desk": "Global",
+      "url": "https://www.dw.com/en/who-is-mojtaba-khamenei-and-what-role-did-he-play-in-iran/a-80336259",
+      "at": "2027-01-02T19:01:00+00:00",
+      "title": "Who is Mojtaba Khamenei and what role did he play in Iran?",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2027/1/2/mojtaba-khamenei-irans-supreme-leader-trump-claims-killed-by-us-israel",
+      "at": "2027-01-02T18:05:07+00:00",
+      "title": "Mojtaba Khamenei: Iran’s supreme leader Trump claims ‘killed’ by US, Israel",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2027/1/2/trump-claims-irans-supreme-leader-mojtaba-khamenei-killed-in-strikes",
+      "at": "2027-01-02T17:55:42+00:00",
+      "title": "Trump claims Iran’s Supreme Leader Mojtaba Khamenei killed in strikes",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2027/1/2/nine-killed-in-bangladesh-clashes-after-ousted-pm-hasinas-failed-return",
+      "at": "2027-01-02T17:11:44+00:00",
+      "title": "Nine killed in Bangladesh clashes after ousted PM Hasina’s failed return",
+      "summary": ""
+    },
+    {
       "source": "Al Jazeera",
       "desk": "Global",
       "url": "https://www.aljazeera.com/news/2027/1/2/republicans-slow-to-back-new-iran-strikes-as-democrats-set-to-lead-congress",
@@ -678,38 +710,6 @@
       "url": "https://www.aljazeera.com/news/2027/1/1/european-leaders-address-war-economic-challenges-in-new-year-messages",
       "at": "2027-01-01T01:05:39+00:00",
       "title": "European leaders address war, economic challenges in New Year messages",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2027/1/1/betting-on-the-cuba-strike-what-we-know",
-      "at": "2027-01-01T00:58:06+00:00",
-      "title": "Betting on the Cuba strike: What we know",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2027/1/1/kenya-aid-cuts-deepen-refugee-hunger",
-      "at": "2027-01-01T00:32:37+00:00",
-      "title": "Kenya aid cuts deepen refugee hunger",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent",
-      "at": "2027-01-01T00:17:15+00:00",
-      "title": "US raises tariffs on Canadian autos from 25 to 35 percent",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps",
-      "at": "2027-01-01T00:16:17+00:00",
-      "title": "Iranian foreign minister says Tehran ‘ready for war’ as US mulls next steps",
       "summary": ""
     },
     {
