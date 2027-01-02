@@ -49,6 +49,46 @@
   },
   "stories": [
     {
+      "source": "DW",
+      "desk": "Global",
+      "url": "https://www.dw.com/en/from-asylum-rules-to-citizenship-how-europe-has-changed-for-migrants/a-80218212",
+      "at": "2027-01-02T08:52:00+00:00",
+      "title": "From asylum rules to citizenship: How Europe has changed for migrants",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes",
+      "at": "2027-01-02T08:42:48+00:00",
+      "title": "Alerts issued as Iran attacks Gulf nations in response to US-Israel strikes",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2027/1/2/iraq-and-lebanon-is-irans-regional-influence-at-a-turning-point",
+      "at": "2027-01-02T08:09:05+00:00",
+      "title": "Iraq and Lebanon: Is Iran’s regional influence at a turning point?",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2027/1/2/who-was-saeed-jalili-top-iranian-official-confirmed-dead-in-strikes",
+      "at": "2027-01-02T08:01:11+00:00",
+      "title": "Who was Saeed Jalili, top Iranian official confirmed dead in strikes?",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2027/1/2/us-israeli-brutal-aggression-wont-force-iran-into-surrender-pezeshkian",
+      "at": "2027-01-02T07:40:24+00:00",
+      "title": "US-Israeli ‘brutal aggression’ won’t force Iran into surrender: Pezeshkian",
+      "summary": ""
+    },
+    {
       "source": "Al Jazeera",
       "desk": "Global",
       "url": "https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran",
@@ -670,46 +710,6 @@
       "url": "https://www.dw.com/en/after-us-airstrikes-an-uneasy-calm-in-havana/a-80325266",
       "at": "2026-12-31T15:46:00+00:00",
       "title": "After US airstrikes, an uneasy calm in Havana",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/31/palestinian-american-detained-by-israel-on-hunger-strike-says-family",
-      "at": "2026-12-31T15:44:30+00:00",
-      "title": "Palestinian-American detained by Israel on hunger strike, says family",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/31/why-was-jd-vance-missing-when-trump-announced-the-cuba-strikes",
-      "at": "2026-12-31T13:42:20+00:00",
-      "title": "Why was JD Vance missing when Trump announced the Cuba strikes?",
-      "summary": ""
-    },
-    {
-      "source": "DW",
-      "desk": "Global",
-      "url": "https://www.dw.com/en/india-s-space-start-ups-struggle-to-lift-off-commercially/a-80325929",
-      "at": "2026-12-31T13:02:00+00:00",
-      "title": "India's space start-ups struggle to lift off commercially",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/31/yemeni-parties-demand-un-action-after-houthi-attack-kills-two-in-taiz",
-      "at": "2026-12-31T12:59:41+00:00",
-      "title": "Yemeni parties demand UN action after Houthi attack kills two in Taiz",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/31/iran-says-scientists-assassinated-how-israel-carried-out-killings-in-iran",
-      "at": "2026-12-31T12:12:55+00:00",
-      "title": "Tehran says scientists assassinated: Israel’s history of killings in Iran",
       "summary": ""
     },
     {
