@@ -49,6 +49,46 @@
   },
   "stories": [
     {
+      "source": "France 24",
+      "desk": "Global",
+      "url": "https://www.france24.com/en/middle-east/20270102-gbu-43-what-is-the-mother-of-all-bombs-used-in-iran",
+      "at": "2027-01-02T11:05:05+00:00",
+      "title": "GBU-43: What is the 'mother of all bombs' used in Iran?",
+      "summary": ""
+    },
+    {
+      "source": "Council of the EU",
+      "desk": "Europe",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2027/01/02/statement-by-president-costa-and-president-von-der-leyen-on-the-situation-in-the-middle-east/",
+      "at": "2027-01-02T10:00:00+00:00",
+      "title": "Statement by President Costa and President von der Leyen on the situation in the Middle East",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2027/1/2/colombias-president-says-strike-on-drug-trafficking-group-kills-31",
+      "at": "2027-01-02T09:48:13+00:00",
+      "title": "Colombia’s president says strike on drug trafficking group kills 31",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2027/1/2/lebanon-president-warns-country-cannot-be-drawn-into-new",
+      "at": "2027-01-02T09:43:48+00:00",
+      "title": "Lebanon president warns country cannot be drawn into new ‘confrontation’",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2027/1/2/iran-pledges-military-response-after-new-us-israel-attacks-on-key-officials",
+      "at": "2027-01-02T09:03:12+00:00",
+      "title": "Iran pledges military response after new US-Israel attacks on key officials",
+      "summary": ""
+    },
+    {
       "source": "DW",
       "desk": "Global",
       "url": "https://www.dw.com/en/from-asylum-rules-to-citizenship-how-europe-has-changed-for-migrants/a-80218212",
@@ -126,6 +166,14 @@
       "url": "https://www.france24.com/en/middle-east/20270102-us-and-israel-launch-strikes-on-iran-tehran-responds-with-missiles",
       "at": "2027-01-02T02:04:40+00:00",
       "title": "US and Israel launch strikes on Iran, Tehran responds with missiles",
+      "summary": ""
+    },
+    {
+      "source": "France 24",
+      "desk": "Global",
+      "url": "https://www.france24.com/en/middle-east/20270102-middle-east-war-reignites-with-major-us-israeli-strikes-iran-retaliation",
+      "at": "2027-01-02T01:12:03+00:00",
+      "title": "Middle East war reignites with major US, Israeli strikes, Iran retaliation",
       "summary": ""
     },
     {
@@ -649,43 +697,11 @@
       "summary": ""
     },
     {
-      "source": "Al Jazeera",
+      "source": "DW",
       "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/31/pressure-piles-on-lebanons-army-to-confront-hezbollah-keep-civil-peace",
-      "at": "2026-12-31T18:13:52+00:00",
-      "title": "Pressure piles on Lebanon’s army to confront Hezbollah, keep civil peace",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/31/world-welcomes-2027-with-fireworks-music-and-traditional-ceremonies",
-      "at": "2026-12-31T18:01:29+00:00",
-      "title": "World welcomes 2027 with fireworks, music and traditional ceremonies",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/31/ex-panama-president-martinelli-sentenced-to-10-years-for-money-laundering",
-      "at": "2026-12-31T16:58:52+00:00",
-      "title": "Ex-Panama president Martinelli sentenced to 10 years for money laundering",
-      "summary": ""
-    },
-    {
-      "source": "France 24 Europe",
-      "desk": "Europe",
-      "url": "https://www.france24.com/en/europe/20261231-why-putin-finally-admitted-that-a-russian-cruise-missile-entered-nato-territory",
-      "at": "2026-12-31T16:26:03+00:00",
-      "title": "Why Putin finally admitted that a Russian cruise missile entered NATO territory",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners",
-      "at": "2026-12-31T16:05:31+00:00",
-      "title": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners",
+      "url": "https://www.dw.com/en/india-s-space-start-ups-struggle-to-lift-off-commercially/a-80325929",
+      "at": "2026-12-31T18:22:00+00:00",
+      "title": "India's space start-ups struggle to lift off commercially",
       "summary": ""
     },
     {
@@ -694,22 +710,6 @@
       "url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
       "at": "2026-12-31T16:00:00+00:00",
       "title": "AI-powered approach could unlock more powerful magnets for fusion energy",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/31/msf-france-president-calls-israels-unicef-board-seat-unacceptable",
-      "at": "2026-12-31T15:49:08+00:00",
-      "title": "MSF France president calls Israel’s UNICEF board seat ‘unacceptable’",
-      "summary": ""
-    },
-    {
-      "source": "DW",
-      "desk": "Global",
-      "url": "https://www.dw.com/en/after-us-airstrikes-an-uneasy-calm-in-havana/a-80325266",
-      "at": "2026-12-31T15:46:00+00:00",
-      "title": "After US airstrikes, an uneasy calm in Havana",
       "summary": ""
     },
     {
