@@ -51,6 +51,14 @@
     {
       "source": "Al Jazeera",
       "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran",
+      "at": "2027-01-02T06:01:19+00:00",
+      "title": "Democrats pledge congressional push against new US-Israeli attacks on Iran",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
       "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far",
       "at": "2027-01-02T04:35:53+00:00",
       "title": "US and Israel attack Iran again: What we know so far",
@@ -342,6 +350,14 @@
       "url": "https://www.france24.com/en/americas/20270101-raul-castro-says-cuba-can-overcome-as-trump-warns-castros-will-leave",
       "at": "2027-01-01T08:45:27+00:00",
       "title": "Raul Castro says Cuba can 'overcome' as Trump warns Castros will leave",
+      "summary": ""
+    },
+    {
+      "source": "DW",
+      "desk": "Global",
+      "url": "https://www.dw.com/en/us-raises-tariffs-on-canadian-vehicles-auto-parts/a-80329986",
+      "at": "2027-01-01T08:37:00+00:00",
+      "title": "US raises tariffs on Canadian vehicles, auto parts",
       "summary": ""
     },
     {
@@ -694,22 +710,6 @@
       "url": "https://www.aljazeera.com/news/2026/12/31/iran-says-scientists-assassinated-how-israel-carried-out-killings-in-iran",
       "at": "2026-12-31T12:12:55+00:00",
       "title": "Tehran says scientists assassinated: Israel’s history of killings in Iran",
-      "summary": ""
-    },
-    {
-      "source": "UN News",
-      "desk": "Global",
-      "url": "https://news.un.org/en/story/2026/12/1169092",
-      "at": "2026-12-31T12:00:00+00:00",
-      "title": "Refugee and migrant deaths at sea rise despite fewer crossings",
-      "summary": ""
-    },
-    {
-      "source": "UN News",
-      "desk": "Global",
-      "url": "https://news.un.org/en/story/2026/12/1169094",
-      "at": "2026-12-31T12:00:00+00:00",
-      "title": "Gaza farmers slowly return to damaged fields",
       "summary": ""
     },
     {
