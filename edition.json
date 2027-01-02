@@ -51,6 +51,22 @@
     {
       "source": "Al Jazeera",
       "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far",
+      "at": "2027-01-02T04:35:53+00:00",
+      "title": "US and Israel attack Iran again: What we know so far",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2027/1/2/us-israel-strikes-target-irans-supreme-leader-and-other-officials-reports",
+      "at": "2027-01-02T03:52:07+00:00",
+      "title": "US-Israel strikes target Iran’s supreme leader and other officials",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
       "url": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power",
       "at": "2027-01-02T02:06:00+00:00",
       "title": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
@@ -694,22 +710,6 @@
       "url": "https://news.un.org/en/story/2026/12/1169094",
       "at": "2026-12-31T12:00:00+00:00",
       "title": "Gaza farmers slowly return to damaged fields",
-      "summary": ""
-    },
-    {
-      "source": "UN News",
-      "desk": "Global",
-      "url": "https://news.un.org/en/story/2026/12/1169093",
-      "at": "2026-12-31T12:00:00+00:00",
-      "title": "General Assembly adopts trimmed $3.39 billion budget for 2027",
-      "summary": ""
-    },
-    {
-      "source": "UN News",
-      "desk": "Global",
-      "url": "https://news.un.org/en/story/2026/12/1169096",
-      "at": "2026-12-31T12:00:00+00:00",
-      "title": "Gaza and West Bank: Palestinians still facing death and violence",
       "summary": ""
     },
     {
