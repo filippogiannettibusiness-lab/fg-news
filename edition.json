@@ -49,11 +49,35 @@
   },
   "stories": [
     {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2027/1/2/trump-says-easier-to-defeat-iran-than-do-a-deal-but-what-would-it-take",
+      "at": "2027-01-02T12:36:43+00:00",
+      "title": "Trump says ‘easier to defeat Iran than do a deal’ – but what would it take?",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2027/1/2/world-reacts-to-renewed-us-israeli-attacks-on-iran",
+      "at": "2027-01-02T11:19:59+00:00",
+      "title": "World reacts to renewed US-Israeli attacks on Iran",
+      "summary": ""
+    },
+    {
       "source": "France 24",
       "desk": "Global",
       "url": "https://www.france24.com/en/middle-east/20270102-gbu-43-what-is-the-mother-of-all-bombs-used-in-iran",
       "at": "2027-01-02T11:05:05+00:00",
       "title": "GBU-43: What is the 'mother of all bombs' used in Iran?",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2027/1/2/new-wave-of-us-iran-strikes-disrupts-air-travel-across-middle-east",
+      "at": "2027-01-02T10:43:57+00:00",
+      "title": "New wave of US-Iran strikes disrupts air travel across Middle East",
       "summary": ""
     },
     {
@@ -678,30 +702,6 @@
       "url": "https://www.aljazeera.com/news/2026/12/31/cuba-opposition-leader-released-after-57-hour-detention-ngo-says",
       "at": "2026-12-31T19:42:42+00:00",
       "title": "Cuba opposition leader released after 57-hour detention, NGO says",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/31/nothing-changed-in-israeli-violations-of-palestinian-rights-in-2026-un",
-      "at": "2026-12-31T19:25:01+00:00",
-      "title": "‘Nothing changed’ in Israeli violations of Palestinian rights in 2026: UN",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/31/in-rare-move-trump-administration-continues-tps-legal-status-for-ukraine",
-      "at": "2026-12-31T19:18:22+00:00",
-      "title": "In rare move, Trump administration continues TPS legal status for Ukraine",
-      "summary": ""
-    },
-    {
-      "source": "DW",
-      "desk": "Global",
-      "url": "https://www.dw.com/en/india-s-space-start-ups-struggle-to-lift-off-commercially/a-80325929",
-      "at": "2026-12-31T18:22:00+00:00",
-      "title": "India's space start-ups struggle to lift off commercially",
       "summary": ""
     },
     {
