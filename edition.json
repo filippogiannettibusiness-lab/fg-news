@@ -51,6 +51,22 @@
     {
       "source": "Al Jazeera",
       "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power",
+      "at": "2027-01-02T02:06:00+00:00",
+      "title": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
+      "summary": ""
+    },
+    {
+      "source": "France 24",
+      "desk": "Global",
+      "url": "https://www.france24.com/en/middle-east/20270102-us-and-israel-launch-strikes-on-iran-tehran-responds-with-missiles",
+      "at": "2027-01-02T02:04:40+00:00",
+      "title": "US and Israel launch strikes on Iran, Tehran responds with missiles",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
       "url": "https://www.aljazeera.com/news/2027/1/2/ugandas-mount-elgon-families-fight-to-keep-their-land",
       "at": "2027-01-02T00:55:24+00:00",
       "title": "Uganda’s Mount Elgon families fight to keep their land",
@@ -694,22 +710,6 @@
       "url": "https://news.un.org/en/story/2026/12/1169096",
       "at": "2026-12-31T12:00:00+00:00",
       "title": "Gaza and West Bank: Palestinians still facing death and violence",
-      "summary": ""
-    },
-    {
-      "source": "UN News",
-      "desk": "Global",
-      "url": "https://news.un.org/en/story/2026/12/1169098",
-      "at": "2026-12-31T12:00:00+00:00",
-      "title": "World News in Brief: Escalating violence in Sudan’s Gedaref state, ‘Gruesome killings’ in Mozambique, UN peacekeepers in Lebanon begin withdrawal",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/31/turkiye-expects-return-to-f-35-programme-after-removal-of-s-400s",
-      "at": "2026-12-31T11:29:04+00:00",
-      "title": "Turkiye expects return to F-35 programme after removal of S-400s",
       "summary": ""
     },
     {
