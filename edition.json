@@ -49,6 +49,46 @@
   },
   "stories": [
     {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2027/1/2/ugandas-mount-elgon-families-fight-to-keep-their-land",
+      "at": "2027-01-02T00:55:24+00:00",
+      "title": "Uganda’s Mount Elgon families fight to keep their land",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends",
+      "at": "2027-01-01T23:37:25+00:00",
+      "title": "Missile alerts issued across Ukraine after New Year ceasefire ends",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2027/1/1/celebration-and-fear-collide-on-cubas-revolutionary-anniversary",
+      "at": "2027-01-01T23:32:57+00:00",
+      "title": "Celebration and fear collide on Cuba’s revolutionary anniversary",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities",
+      "at": "2027-01-01T23:14:56+00:00",
+      "title": "US and Israel launch joint attack on Iran, Tehran retaliates with missiles",
+      "summary": ""
+    },
+    {
+      "source": "Al Jazeera",
+      "desk": "Global",
+      "url": "https://www.aljazeera.com/news/2027/1/1/uk-migrant-crossings-fall-to-lowest-level-in-six-years-in-2026",
+      "at": "2027-01-01T22:52:42+00:00",
+      "title": "UK migrant crossings fall to lowest level in six years in 2026",
+      "summary": ""
+    },
+    {
       "source": "France 24 Europe",
       "desk": "Europe",
       "url": "https://www.france24.com/en/europe/20270101-russia-ukraine-accuse-each-other-violations-fragile-new-year-ceasefire-ends",
@@ -670,46 +710,6 @@
       "url": "https://www.aljazeera.com/news/2026/12/31/turkiye-expects-return-to-f-35-programme-after-removal-of-s-400s",
       "at": "2026-12-31T11:29:04+00:00",
       "title": "Turkiye expects return to F-35 programme after removal of S-400s",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/31/man-kills-9-year-old-roma-girl-in-hungary-after-alleged-racist-threats",
-      "at": "2026-12-31T11:28:13+00:00",
-      "title": "Man kills 9-year-old Roma girl in Hungary after alleged racist threats",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-journalist-killed-in-sudan-remembering-25-fallen-colleagues",
-      "at": "2026-12-31T10:37:01+00:00",
-      "title": "Al Jazeera journalist killed in Sudan: Remembering 25 fallen colleagues",
-      "summary": ""
-    },
-    {
-      "source": "Al Jazeera",
-      "desk": "Global",
-      "url": "https://www.aljazeera.com/news/2026/12/31/at-least-4400-died-or-missing-at-sea-in-2026-un-refugee-agency-says",
-      "at": "2026-12-31T09:50:37+00:00",
-      "title": "At least 4,400 died or missing at sea in 2026, UN Refugee Agency says",
-      "summary": ""
-    },
-    {
-      "source": "DW",
-      "desk": "Global",
-      "url": "https://www.dw.com/en/ban-on-czech-beer-government-looks-to-restrict-alcohol-sales/a-80321081",
-      "at": "2026-12-31T09:48:00+00:00",
-      "title": "Ban on Czech beer? Government looks to restrict alcohol sales",
-      "summary": ""
-    },
-    {
-      "source": "France 24",
-      "desk": "Global",
-      "url": "https://www.france24.com/en/americas/20261231-ten-events-that-defined-2026-war-in-iran-french-student-protests-and-the-us-midterms-blunami",
-      "at": "2026-12-31T09:39:46+00:00",
-      "title": "Ten events that defined 2026: War in Iran, French student protests and the US midterms 'blunami'",
       "summary": ""
     },
     {
